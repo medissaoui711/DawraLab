@@ -226,9 +226,9 @@ Target **WCAG 2.2 AA** for text and essential controls. Contrast figures below a
 | Light primary text `#101B2D` | `#F6F8FB` | 16.22:1 | AAA |
 | Light primary teal `#006F68` | `#FFFFFF` | 6.05:1 | AA / AAA for normal text |
 | Light muted text `#64748B` | `#FFFFFF` | 4.76:1 | AA |
-| Dark primary text `#F4F7FB` | `#0B1220` | 17.0:1 (approx.) | AAA |
-| Dark muted text `#B7C4D6` | `#0B1220` | 10:1 (approx.) | AAA |
-| Dark primary teal `#45D6C8` | `#0B1220` | 10:1 (approx.) | AAA |
+| Dark primary text `#F4F7FB` | `#0B1220` | 17.42:1 | AAA |
+| Dark muted text `#B7C4D6` | `#0B1220` | 10.59:1 | AAA |
+| Dark primary teal `#45D6C8` | `#0B1220` | 10.44:1 | AAA |
 | Amber `#F4B942` | Dark surface `#101B2D` | 9.75:1 | AAA |
 | Accent `#00B8A9` | Dark text `#101B2D` | 6.93:1 | AA |
 
