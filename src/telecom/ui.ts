@@ -19,14 +19,14 @@ import {
 import { useI18n, type Lang } from '@/i18n'
 import { arTelecom } from '@/i18n/telecom/ar'
 import { enTelecom } from '@/i18n/telecom/en'
-import { faTelecom } from '@/i18n/telecom/fa'
+import { frTelecom } from '@/i18n/telecom/fr'
 import type { TelecomBook } from '@/i18n/telecom/types'
 import { LENGTH, type Form, type PartData, type PartKind } from './parts'
 import { radioOf, type Gen, type Tech } from './radio'
 
 /* What every section of the Telecom Lab shares: its words, numbers, colours and icons. */
 
-const BOOKS: Record<Lang, TelecomBook> = { en: enTelecom, fa: faTelecom, ar: arTelecom }
+const BOOKS: Record<Lang, TelecomBook> = { ar: arTelecom, en: enTelecom, fr: frTelecom }
 
 export function useTelecomBook() {
   const { lang, dir } = useI18n()
