@@ -2,7 +2,6 @@
 @import "tw-animate-css";
 @import "shadcn/tailwind.css";
 @import "@fontsource-variable/geist";
-@import "@fontsource-variable/vazirmatn";
 @import "@xyflow/react/dist/style.css" layer(base);
 
 /* the agent skill folder holds large script files with no app classes in them */
@@ -54,8 +53,7 @@
 }
 
 :root {
-    /* the logo's two colours: bulb red for actions, filament orange for focus and highlights;
-       the greys lean warm so they sit with both */
+    /* DawraLab identity: deep olive, sand, matte gold and warm neutral text. */
     --background: #0F140F;
     --foreground: #F5F0E6;
     --card: #171F16;
@@ -98,7 +96,7 @@
     --popover: #171F16;
     --popover-foreground: #F5F0E6;
     --primary: #C9A227;
-    --primary-foreground: oklch(0.99 0 0);
+    --primary-foreground: #0F140F;
     --secondary: #E8DCC3;
     --secondary-foreground: #1A2E1A;
     --muted: #222A20;
@@ -117,11 +115,11 @@
     --sidebar: #111811;
     --sidebar-foreground: #F5F0E6;
     --sidebar-primary: #C9A227;
-    --sidebar-primary-foreground: oklch(0.99 0 0);
+    --sidebar-primary-foreground: #0F140F;
     --sidebar-accent: #1A2E1A;
     --sidebar-accent-foreground: #F5F0E6;
     --sidebar-border: #394536;
-    --sidebar-ring: oklch(0.79 0.16 78);
+    --sidebar-ring: #C9A227;
 }
 
 @layer base {
@@ -167,13 +165,13 @@
 }
 
 html[lang='ar'] {
-  --app-font: 'Vazirmatn Variable', 'Geist Variable', sans-serif;
+  --app-font: 'Noto Sans Arabic', 'Tahoma', sans-serif;
 }
 
 /* Arabic interface typography, without changing Latin-script content. */
 @layer base {
   [lang='ar'] {
-    font-family: 'Vazirmatn Variable', 'Geist Variable', sans-serif;
+    font-family: 'Noto Sans Arabic', 'Tahoma', sans-serif;
   }
 }
 
@@ -2250,5 +2248,5 @@ html[lang='ar'] {
 }
 
 /* Script-specific typography: Arabic is RTL; Latin scripts remain LTR. */
-html[lang="ar"], html[lang="ar"] body { font-family: 'Vazirmatn Variable', 'Noto Sans Arabic', sans-serif; }
+html[lang="ar"], html[lang="ar"] body { font-family: 'Noto Sans Arabic', 'Tahoma', sans-serif; }
 html[lang="en"], html[lang="fr"], html[lang="en"] body, html[lang="fr"] body { font-family: 'Geist Variable', sans-serif; }
