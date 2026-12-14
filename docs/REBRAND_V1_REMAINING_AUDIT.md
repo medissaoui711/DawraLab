@@ -2,7 +2,7 @@
 
 **Status:** In progress; not approved for merge or release  
 **Branch:** `rebrand-v1`  
-**Branch head before this audit update:** `5d618cc1cd3aa1f2382cd05f92396a92baffa56e`  
+**Latest code-change commit before this audit update:** `90a4d3275fb02466507ff4ade7e4a0643879ea3d`  
 **Main branch:** unchanged by this work
 
 ## French localization progress
@@ -51,8 +51,23 @@ All eight English/French locale pairs have matching string-literal counts. Remai
 - `index.html` — repaired a malformed inline-script closing sequence (`</script>ipt>`) that could invalidate the document, and changed the Apple touch icon to the existing 180×180 PNG asset with an explicit MIME type and size. A source-level check confirms balanced script tags and absence of the malformed suffix.
 - `README.ar.md` — corrected the logo alternative text to describe the circuit-node-wave mark, removed a misleading “Live demo” badge that linked only to the repository, corrected the GitHub Issues URL, aligned the opening product description with the broader circuits-and-robotics positioning, and fixed a nested table-cell markup error. Source-level checks confirm matching opening/closing `td` and `tr` counts.
 - `src/i18n/pipeline/fr.ts` — translated the remaining user-facing “Workflow” and “Runner” labels and explanatory copy into French.
-- `README.fr.md`, `src/components/AboutDialog.tsx`, `src/i18n/index.ts`, `src/i18n/hydraulics/fr.ts`, `src/i18n/power/fr.ts` and `src/i18n/ai/fr.ts` were inspected. No further obvious incomplete French copy was identified in this pass.
+- `README.fr.md`, `src/components/AboutDialog.tsx`, `src/i18n/index.ts`, `src/i18n/hydraulics/fr.ts`, `src/i18n/power/fr.ts` and `src/i18n/ai/fr.ts` were inspected; no additional obvious incomplete user-facing French copy was identified in those files.
 - GitHub code-search requests for `circuitlab.app`, `sbc.om`, `CircuitLab`, `Persian` and `fa-IR` returned zero matches, but GitHub marked those search results incomplete; this is not treated as a definitive repository-wide clean scan.
+
+
+
+## Further French localization corrections
+
+A source review after the previous string-count comparison found English copy still present in the French learning and workshop dictionaries. These were actual user-facing omissions, not technical vocabulary:
+
+- `src/i18n/toolbox/fr.ts` — translated the remaining dynamic counters, search/quiz feedback, starter-kit labels and instructional steps across hand tools, soldering accessories, protective equipment, ESD, continuity and current measurement, USB metering, temperature measurement, logic probes and signal analysis. The exact-string replacement pass updated 90 occurrences.
+- `src/i18n/learn/fr.ts` — translated the remaining learning explanations for line/pressure/pulse sensors, switches, joysticks, battery sources, meters, displays, circuit components, logic gates, microcontrollers, industrial controllers and communications modules. Dynamic resistor colour-code output was also localized. The exact-string replacement passes updated 212 occurrences.
+- `src/i18n/telecom/fr.ts` — translated the remaining call setup narration, signal-quality and amplifier diagnostics, modulation metrics, reference labels and download-time example (11 occurrences).
+- `src/i18n/fr.ts` — translated the remaining logic-output status labels and ready-made-project count description (9 occurrences).
+
+A follow-up English-phrase scan of these four French dictionaries no longer found untranslated instructional paragraphs. Remaining matches are French prose containing common scan keywords, technical identifiers/abbreviations, or source comments. This is a heuristic source scan, not a linguistic certification.
+
+The English/French file pairs were fetched again after these changes. A delimiter-based lexical comparison reported equal quoted/template-literal counts for all eight pairs; because this is not a TypeScript AST/key comparison, it is evidence of preserved lexical shape only, not proof of key-level parity or runtime validity.
 
 ## Remaining release blockers
 
@@ -60,9 +75,9 @@ All eight English/French locale pairs have matching string-literal counts. Remai
 
 The four main locale files have received extensive translation work, but no application render, locale-switching test, native-speaker review or full key-by-key structural diff has been performed. Review the French copy in context, including dynamic template strings and UI overflow, before marking localization complete.
 
-### 2. PWA icon compatibility
+### 2. PWA installation and icon verification
 
-The HTML points to `/apple-touch-icon.svg`, while `public/apple-touch-icon.png` remains in the repository. iOS home-screen icon behavior has not been tested. Confirm the supported icon format and verify the final asset before changing or removing the existing PNG.
+`index.html` now references the existing `/apple-touch-icon.png` asset with `image/png` and a 180×180 declaration. The web manifest references the DawraLab SVG icon and maskable icon, both present in the repository. Actual installation, icon rendering across browsers, and offline behavior have not been tested.
 
 ### 3. Repository-wide legacy-reference verification
 
