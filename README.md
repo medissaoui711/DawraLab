@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-  <b>English</b> · <a href="README.fr.md">الفرنسية</a> · <a href="README.ar.md">العربية</a>
+  <b>English</b> · <a href="README.fr.md">Français</a> · <a href="README.ar.md">العربية</a>
 </p>
 
 <p align="center">
@@ -51,8 +51,8 @@
       Arduino, ESP32, Raspberry Pi, micro:bit, bare AVR chips, a car ECU and a factory PLC. Each one shows the real code for what you chose: Arduino C++, AVR C, MicroPython, Python or PLC Structured Text.
     </td>
     <td width="50%" valign="top">
-      <a href="docs/images/persian.jpg"><img src="docs/images/persian.jpg" alt="DawraLab in French, with the whole app mirrored right to left"></a>
-      <b>English, الفرنسية and العربية</b><br>
+      <a href="docs/images/lesson.jpg"><img src="docs/images/lesson.jpg" alt="DawraLab in French, with the whole app mirrored right to left"></a>
+      <b>English, French and Arabic</b><br>
       Every word in all three languages. In Arabic only the whole app mirrors right to left, with a font made for each script.
     </td>
   </tr>
@@ -145,13 +145,10 @@
 
 ## Three languages
 
-DawraLab is built in **English, Arabic only** from the ground up, so a child in Tehran, Muscat or London gets the same app in their own words.
+DawraLab offers Arabic, English and French language options. Arabic is the default language and the only RTL locale; English and French use LTR.
 
-- **Everything in all three:** the board, all 111 parts and their lessons, 213 example projects, 15 missions, the Toolbox and its quiz, and every tip and warning.
+- **Language selection:** choose Arabic, English or French from the application toolbar.
 - **Real right-to-left:** in Arabic only the whole app mirrors, from the panels and menus to the sliders and arrow keys, while formulas like V = A × Ω still read correctly.
-- **A font made for each script,** and French digits where French children expect them.
-- **Search that understands you:** Arabic and French spellings of the same letter (ي / ی, ك / ک) find the same thing.
-- **An AI that speaks your language:** the AI board understands requests in any of the three and answers in the app's language.
 
 ## Talk to the AI board
 
@@ -195,7 +192,7 @@ Ideas, bug reports and pull requests are welcome.
 
 - **Found a bug or have an idea?** [Open an issue](https://github.com/medissaoui711/DawraLabissues), with a screenshot if you can.
 - **Want to add something?** [Adding things](docs/DEVELOPMENT.md#adding-things) lists the steps for a new part or a new language. Example projects live in `src/circuit/presets.ts`.
-- **Before a pull request,** run `npm test`, `npm run lint` and `npm run build`, and add any new words to all three dictionaries in `src/i18n/` (English, Arabic only).
+- **Before a pull request,** run `npm test`, `npm run lint` and `npm run build`, and add any new words to all three dictionaries in `src/i18n/` (English, Arabic and French).
 
 If DawraLab helps a child you know, a ⭐ on GitHub helps other people find it.
 
