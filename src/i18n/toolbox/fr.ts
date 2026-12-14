@@ -845,7 +845,7 @@ export const frToolbox: ToolboxBook = {
     coinCells: {
       name: 'Piles bouton',
       short: 'Petites piles rondes',
-      use: 'Coin cells are small, flat batteries. They give 3 volts and are used in watches, remote controls, tiny LED lights and the clocks on boards.',
+      use: 'Les piles bouton sont de petites piles plates qui fournissent 3 volts. Elles sont utilisées dans les montres, les télécommandes, les minuscules éclairages à DEL et les horloges intégrées aux cartes électroniques.',
       steps: [
         'Repérez le signe + sur la face plate de la pile.',
         'Insérez-la dans son support en orientant le + selon les indications du support.',
