@@ -1,17 +1,17 @@
 <p align="center">
-  <a href="https://github.com/medissaoui711/DawraLab"><img src="public/logo.svg" width="96" alt="شعار DawraLab: مصباح أحمر بفتيل برتقالي"></a>
+  <a href="https://github.com/medissaoui711/DawraLab"><img src="public/logo.svg" width="96" alt="شعار DawraLab: دائرة كهربائية وعقدة وموجة"></a>
 </p>
 
 <h1 align="center">DawraLab</h1>
 
 <p align="center" dir="rtl">
-  <b>محاكٍ ثلاثي الأبعاد للدوائر الكهربائية للأطفال، يعمل داخل المتصفح.</b><br>
+  <b>مختبر ثلاثي الأبعاد للدوائر الكهربائية والروبوتات، يعمل مباشرةً داخل المتصفح.</b><br>
   اسحب القطع إلى اللوحة، وصِلها بالأسلاك، وشاهد المصابيح تضيء والمحركات تدور والشاشات تنبض بالحياة.<br>
   ثم قل للوحة الذكاء الاصطناعي ماذا تفعل، بكلماتك أنت.
 </p>
 
 <p align="center">
-  <a href="https://github.com/medissaoui711/DawraLab"><img src="https://img.shields.io/badge/%E2%96%B6%EF%B8%8E%20Live%20demo-github.com/medissaoui711/DawraLab-e11d48?style=for-the-badge" alt="افتح النسخة الحيّة على github.com/medissaoui711/DawraLab"></a>
+  <a href="https://github.com/medissaoui711/DawraLab"><img src="https://img.shields.io/badge/GitHub-DawraLab-1A2E1A?style=for-the-badge&logo=github" alt="مستودع DawraLab على GitHub"></a>
   <a href="https://github.com/medissaoui711/DawraLab"><img src="https://img.shields.io/github/stars/medissaoui711/DawraLab?style=for-the-badge&logo=github&label=Star%20on%20GitHub&color=24292f" alt="امنح DawraLab نجمة على GitHub"></a>
 </p>
 
@@ -31,7 +31,7 @@
 
 <div dir="rtl">
 
-## لماذا يحبّه الأطفال
+## لماذا يختاره المتعلمون
 
 <table dir="rtl">
   <tr>
@@ -184,7 +184,7 @@ npm run dev      # http://localhost:5173
 
 الأفكار وتقارير الأخطاء وطلبات الدمج (Pull Requests) مرحَّب بها.
 
-- **وجدت خطأً أو لديك فكرة؟** [افتح Issue](https://github.com/medissaoui711/DawraLabissues)، ومعها لقطة شاشة إن أمكن.
+- **وجدت خطأً أو لديك فكرة؟** [افتح Issue](https://github.com/medissaoui711/DawraLab/issues)، ومعها لقطة شاشة إن أمكن.
 - **تريد إضافة شيء؟** يعرض قسم [Adding things](docs/DEVELOPMENT.md#adding-things) خطوات إضافة قطعة أو لغة جديدة. والمشاريع الجاهزة موجودة في `src/circuit/presets.ts`.
 - **قبل طلب الدمج** شغّل `npm test` و`npm run lint` و`npm run build`، وأضف أي كلمات جديدة إلى القواميس الثلاثة في `src/i18n/` (الإنجليزية والفرنسية والعربية).
 
