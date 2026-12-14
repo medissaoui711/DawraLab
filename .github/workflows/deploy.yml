@@ -95,7 +95,7 @@ jobs:
               echo "The first public release of DawraLab: a circuit simulator for kids in Arabic, English and French."
             fi
             echo
-            echo "Live at https://circuitlab.app"
+
           } > notes.md
           gh release create "$VERSION" --target "$GITHUB_SHA" --title "DawraLab $VERSION" --notes-file notes.md
 
