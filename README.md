@@ -197,4 +197,4 @@ If DawraLab helps a child you know, a ⭐ on GitHub helps other people find it.
 
 ## About
 
-DawraLab is a product of **DawraLab** · [sbc.om](https://sbc.om) · released under the [MIT License](LICENSE).
+DawraLab is an independently redesigned project · released under the [MIT License](LICENSE).
