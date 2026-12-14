@@ -42,7 +42,7 @@ export const enAi: AiBook = {
       { text: 'Download one (it is big, so it takes a while):', command: `ollama pull ${SUGGESTED_MODEL}` },
       { text: 'Then press Try again.' },
     ],
-    websiteNote: 'Using Circuit Lab on a website? Ollama has to allow that website first.',
+    websiteNote: 'Using DawraLab on a website? Ollama has to allow that website first.',
     copy: 'Copy',
     copied: 'Copied',
   },
