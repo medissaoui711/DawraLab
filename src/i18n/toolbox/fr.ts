@@ -190,7 +190,7 @@ export const frToolbox: ToolboxBook = {
   },
   tools: {
     multimeter: {
-      name: 'Multimeter',
+      name: 'Multimètre',
       short: 'Mesure les volts, les ampères et les ohms',
       use: 'Un multimètre regroupe plusieurs appareils de mesure. Il indique la tension fournie par une pile (volts), l’intensité du courant (ampères) et la résistance d’un composant (ohms). Il peut aussi émettre un bip lorsque deux points sont reliés.',
       steps: [
@@ -283,7 +283,7 @@ export const frToolbox: ToolboxBook = {
       fact: 'On les appelle aussi pinces alligator, car leurs dents ressemblent à la mâchoire d’un crocodile ou d’un alligator.',
     },
     solderingIron: {
-      name: 'Soldering iron',
+      name: 'Fer à souder',
       short: 'Fait fondre l’étain pour assembler le métal',
       use: 'Un fer à souder possède une panne métallique très chaude. Elle fait fondre l’alliage de soudure qui relie la patte d’un composant à une carte. En refroidissant, la jonction devient solide et conductrice.',
       steps: [
@@ -297,7 +297,7 @@ export const frToolbox: ToolboxBook = {
       fact: 'Les premiers fers à souder n’étaient pas électriques. On chauffait un bloc de cuivre au feu et il fallait travailler rapidement avant qu’il ne refroidisse.',
     },
     solder: {
-      name: 'Solder',
+      name: 'Fil de soudure',
       short: 'Fil métallique qui fond et assemble',
       use: 'L’alliage de soudure est un fil métallique tendre qui fond lorsqu’il chauffe, puis durcit en quelques secondes. Il maintient les composants en place et permet au courant de passer de l’un à l’autre.',
       steps: [
@@ -311,7 +311,7 @@ export const frToolbox: ToolboxBook = {
       fact: 'La plupart des alliages de soudure actuels ne contiennent pas de plomb. Ils sont principalement composés d’étain, avec un peu d’argent et de cuivre, et fondent vers 220 °C.',
     },
     helpingHands: {
-      name: 'Helping hands',
+      name: 'Troisième main',
       short: 'Maintient votre montage et l’agrandit',
       use: 'Les troisièmes mains sont des supports lourds munis de pinces et d’une loupe. Elles maintiennent une carte ou des fils immobiles afin de libérer vos deux mains pour le fer et la soudure.',
       steps: [
@@ -324,7 +324,7 @@ export const frToolbox: ToolboxBook = {
       fact: 'Les makers l’appellent une « troisième main », car elle remplace la main supplémentaire dont tout le monde aurait besoin.',
     },
     hotGlue: {
-      name: 'Hot glue gun',
+      name: 'Pistolet à colle chaude',
       short: 'Colle rapidement les éléments',
       use: 'Un pistolet à colle chaude fait fondre des bâtons de colle. La colle chaude fixe les composants, maintient les fils et recouvre le métal nu. Elle est idéale pour les robots en carton.',
       steps: [
@@ -338,7 +338,7 @@ export const frToolbox: ToolboxBook = {
       fact: 'La colle chaude est en réalité un plastique. Elle fond sous l’effet de la chaleur puis durcit en environ une minute : inutile d’attendre un long séchage !',
     },
     heatShrink: {
-      name: 'Heat-shrink tube',
+      name: 'Gaine thermorétractable',
       short: 'Plastique rétractable protecteur',
       use: 'La gaine thermorétractable est un tube en plastique qui se resserre lorsqu’on le chauffe. Elle recouvre la jonction entre deux fils et l’isole afin qu’aucune partie métallique nue ne touche un autre élément.',
       steps: [
@@ -352,7 +352,7 @@ export const frToolbox: ToolboxBook = {
       fact: 'La plupart des gaines se rétractent jusqu’à la moitié de leur diamètre. Certains modèles spéciaux peuvent atteindre le quart !',
     },
     wireStripper: {
-      name: 'Wire stripper',
+      name: 'Pince à dénuder',
       short: 'Retire l’isolant des fils',
       use: 'Une pince à dénuder retire l’isolant en plastique à l’extrémité d’un fil sans couper le conducteur métallique. Le métal dénudé permet d’établir le contact avec les autres composants.',
       steps: [
@@ -366,7 +366,7 @@ export const frToolbox: ToolboxBook = {
       fact: 'De nombreux fils contiennent de fins brins de cuivre torsadés. Ce type de conducteur multibrin est souple et résiste mieux aux pliages répétés.',
     },
     sideCutters: {
-      name: 'Side cutters',
+      name: 'Pince coupante',
       short: 'Coupe les fils et les pattes',
       use: 'Une pince coupante raccourcit les fils et coupe les longues pattes des composants après la soudure. Ses petites mâchoires tranchantes permettent de couper au ras de la carte.',
       steps: [
@@ -379,8 +379,8 @@ export const frToolbox: ToolboxBook = {
       fact: 'Contrairement aux ciseaux dont les lames se croisent, les arêtes de la pince se rejoignent et compriment le fil jusqu’à le sectionner.',
     },
     pliers: {
-      name: 'Needle-nose pliers',
-      short: 'Hold, bend and reach',
+      name: 'Pince à bec long',
+      short: 'Maintient, plie et atteint les zones étroites',
       use: 'La pince à bec long possède des mâchoires fines et allongées. Elle maintient de petits composants, plie les pattes et les fils, et atteint les espaces trop étroits pour les doigts.',
       steps: [
         'Hold the handles in your palm.',
@@ -392,8 +392,8 @@ export const frToolbox: ToolboxBook = {
       fact: 'Une pince fonctionne comme un levier, à la manière d’une balançoire. Ses longs manches amplifient considérablement la force exercée au niveau des mâchoires.',
     },
     tweezers: {
-      name: 'Tweezers',
-      short: 'Pick up tiny parts',
+      name: 'Brucelles',
+      short: 'Saisit les composants minuscules',
       use: 'Les brucelles saisissent et positionnent les composants trop petits pour les doigts. Elles peuvent aussi maintenir une pièce immobile pendant la soudure.',
       steps: [
         'Hold the tweezers like a pencil.',
@@ -405,8 +405,8 @@ export const frToolbox: ToolboxBook = {
       fact: 'Certains composants d’un téléphone sont plus petits qu’un grain de sel. Des robots les positionnent à l’aide de minuscules buses à vide.',
     },
     screwdrivers: {
-      name: 'Screwdrivers',
-      short: 'Turn small screws',
+      name: 'Tournevis',
+      short: 'Tourne les petites vis',
       use: 'Les petits tournevis servent à ouvrir les boîtiers de piles et les jouets, ainsi qu’à fixer les cartes dans leur boîtier. Une pointe plate s’adapte à une fente et une pointe cruciforme à une empreinte en croix.',
       steps: [
         'Pick the tip that fits the screw head exactly.',
@@ -418,8 +418,8 @@ export const frToolbox: ToolboxBook = {
       fact: 'La vis à empreinte cruciforme est souvent appelée vis Phillips, du nom d’Henry Phillips, qui l’a popularisée il y a environ 90 ans.',
     },
     benchSupply: {
-      name: 'Bench power supply',
-      short: 'Power you can choose',
+      name: 'Alimentation de laboratoire',
+      short: 'Alimentation réglable',
       use: 'Une alimentation de laboratoire fournit à votre circuit la tension exacte que vous choisissez. Elle possède aussi une limitation de courant qui protège le montage en cas d’erreur.',
       steps: [
         'Turn the V knob to the volts you need, like 5 V.',
@@ -432,7 +432,7 @@ export const frToolbox: ToolboxBook = {
       fact: 'Lorsque le réglage A est bas, même un court-circuit ne devrait pas endommager vos composants : l’alimentation limite automatiquement le courant.',
     },
     batteryHolder: {
-      name: 'Battery holder',
+      name: 'Porte-piles',
       short: 'Maintient les piles et fournit deux fils',
       use: 'Un porte-piles maintient plusieurs piles en place et fournit deux fils : rouge pour le + et noir pour le −. C’est le moyen le plus simple d’alimenter vos premiers projets.',
       steps: [
@@ -446,8 +446,8 @@ export const frToolbox: ToolboxBook = {
       fact: 'Les tensions des piles montées en série s’additionnent. Deux piles AA fournissent 3 V et quatre fournissent 6 V.',
     },
     usbPower: {
-      name: 'USB power',
-      short: 'Safe 5 volts from a cable',
+      name: 'Alimentation USB',
+      short: 'Fournit une tension sûre de 5 V par câble',
       use: 'Une batterie externe ou un chargeur USB de téléphone fournit 5 V par l’intermédiaire d’un câble USB. Cette tension convient à un Arduino, aux rubans de DEL et à de nombreux petits projets.',
       steps: [
         'Find a cable that fits your board.',
@@ -460,8 +460,8 @@ export const frToolbox: ToolboxBook = {
       fact: 'La tension nominale d’un port USB standard est de 5 volts.',
     },
     desolderPump: {
-      name: 'Desoldering pump',
-      short: 'Sucks up melted solder',
+      name: 'Pompe à dessouder',
+      short: 'Aspire l’étain fondu',
       use: 'Une pompe à dessouder permet de retirer une soudure. Elle aspire rapidement l’étain fondu afin que vous puissiez enlever un composant et recommencer.',
       steps: [
         'Push the plunger down until it clicks.',
@@ -474,7 +474,7 @@ export const frToolbox: ToolboxBook = {
       fact: 'Sa pointe est fabriquée dans un matériau antiadhésif, comme celui de certaines poêles, afin que l’étain chaud ne s’y colle pas.',
     },
     solderWick: {
-      name: 'Solder wick',
+      name: 'Tresse à dessouder',
       short: 'Tresse de cuivre qui absorbe l’étain',
       use: 'La tresse à dessouder est une bande plate de fins fils de cuivre tressés. Chauffée, elle absorbe l’étain fondu comme une éponge absorbe l’eau.',
       steps: [
@@ -488,7 +488,7 @@ export const frToolbox: ToolboxBook = {
       fact: 'La tresse attire elle-même l’étain, comme un papier absorbant qui aspire un liquide. Ce phénomène s’appelle la capillarité.',
     },
     tipCleaner: {
-      name: 'Tip cleaner',
+      name: 'Nettoyeur de panne',
       short: 'Laine de laiton pour une panne propre',
       use: 'Un nettoyeur de panne contient de la laine de laiton souple. Enfoncez-y la panne chaude pour retirer les résidus d’étain et les saletés : elle reste propre et transmet mieux la chaleur.',
       steps: [
@@ -501,8 +501,8 @@ export const frToolbox: ToolboxBook = {
       fact: 'Une panne propre et brillante transmet mieux la chaleur qu’une panne noire et sale. La laine de laiton la nettoie sans la refroidir, contrairement à une éponge humide.',
     },
     safetyGlasses: {
-      name: 'Safety glasses',
-      short: 'Protect your eyes',
+      name: 'Lunettes de protection',
+      short: 'Protège vos yeux',
       use: 'Les lunettes de protection préservent vos yeux des morceaux de fil projetés, des éclaboussures d’étain chaud et des fragments qui se détachent. Elles sont fabriquées dans un plastique résistant qui ne se brise pas facilement.',
       steps: [
         'Put them on before you start.',
@@ -514,7 +514,7 @@ export const frToolbox: ToolboxBook = {
       fact: 'Elles sont fabriquées en polycarbonate, le même plastique résistant que celui utilisé pour les visières des casques d’astronautes.',
     },
     fumeFan: {
-      name: 'Fume extractor',
+      name: 'Extracteur de fumées',
       short: 'Un ventilateur qui aspire les fumées',
       use: 'Un extracteur de fumées est un ventilateur équipé d’un filtre. Il éloigne de votre visage les fumées de soudure et les retient dans le filtre.',
       steps: [
@@ -527,8 +527,8 @@ export const frToolbox: ToolboxBook = {
       fact: 'Le filtre noir est composé de charbon actif, rempli de millions de pores minuscules qui retiennent les fumées.',
     },
     heatMat: {
-      name: 'Heat-proof mat',
-      short: 'Protects your table',
+      name: 'Tapis résistant à la chaleur',
+      short: 'Protège votre établi',
       use: 'Un tapis résistant à la chaleur est un tapis en silicone destiné à l’établi. Il protège la table de la chaleur et des rayures ; ses petits compartiments empêchent les vis de rouler et de se perdre.',
       steps: [
         'Lay it flat on your table.',
@@ -540,7 +540,7 @@ export const frToolbox: ToolboxBook = {
       fact: 'De nombreux tapis en silicone résistent à environ 500 °C, soit près du double de la température d’un four domestique !',
     },
     antiStatic: {
-      name: 'Anti-static strap',
+      name: 'Bracelet antistatique',
       short: 'Protège les puces contre l’électricité statique',
       use: 'Un bracelet antistatique se porte au poignet et se relie à la terre par un fil et une pince. Il évacue progressivement l’électricité statique de votre corps afin qu’une décharge n’endommage pas les petites puces d’une carte.',
       steps: [
@@ -553,7 +553,7 @@ export const frToolbox: ToolboxBook = {
       fact: 'Une décharge électrostatique devient perceptible autour de 3 000 volts. Les composants peuvent être endommagés par des décharges bien plus faibles, imperceptibles pour vous.',
     },
     continuityTester: {
-      name: 'Continuity tester',
+      name: 'Testeur de continuité',
       short: 'Émet un bip lorsqu’un circuit est continu',
       use: 'Un testeur de continuité vérifie qu’un chemin électrique relie deux points. Si la liaison est continue, il émet un bip et son voyant s’allume. Si le circuit est interrompu, il reste silencieux.',
       steps: [
@@ -566,7 +566,7 @@ export const frToolbox: ToolboxBook = {
       fact: 'Les électriciens utilisent cette méthode pour vérifier les longs câbles dans les murs. L’absence de bip indique une coupure quelque part dans le câble.',
     },
     clampMeter: {
-      name: 'Clamp meter',
+      name: 'Pince ampèremétrique',
       short: 'Mesure le courant sans contact',
       use: 'Une pince ampèremétrique mesure le courant dans un fil sans toucher le métal. Ses mâchoires s’ouvrent et se referment autour d’un seul conducteur pour détecter le champ magnétique créé par le courant.',
       steps: [
@@ -579,7 +579,7 @@ export const frToolbox: ToolboxBook = {
       fact: 'Tout fil parcouru par un courant est entouré d’un champ magnétique invisible. La pince mesure ce champ, et non le fil lui-même.',
     },
     usbMeter: {
-      name: 'USB power meter',
+      name: 'Wattmètre USB',
       short: 'Affiche la tension et le courant d’un câble USB',
       use: 'Un wattmètre USB se place entre un chargeur et un câble. Son écran indique la tension fournie par le chargeur et l’intensité consommée par votre projet.',
       steps: [
@@ -592,7 +592,7 @@ export const frToolbox: ToolboxBook = {
       fact: 'Un câble long et fin peut provoquer une chute de tension. Le wattmètre vous aide à repérer un câble défectueux !',
     },
     irThermometer: {
-      name: 'IR thermometer',
+      name: 'Thermomètre infrarouge',
       short: 'Mesure la température à distance',
       use: 'Un thermomètre infrarouge mesure la température sans contact. Il détecte le rayonnement thermique invisible émis par les objets. Il est utile pour vérifier si un moteur, une puce ou une batterie chauffe excessivement.',
       steps: [
@@ -605,7 +605,7 @@ export const frToolbox: ToolboxBook = {
       fact: 'Tout objet émet un rayonnement thermique, même les glaçons. Nos yeux ne le voient pas, mais certains serpents peuvent le détecter.',
     },
     logicProbe: {
-      name: 'Logic probe',
+      name: 'Sonde logique',
       short: 'Indique si une broche est à l’état HAUT ou BAS',
       use: 'Une sonde logique indique l’état d’une broche numérique. Le voyant rouge signifie HAUT (actif), le vert signifie BAS (inactif) et le jaune indique une commutation très rapide.',
       steps: [
@@ -618,7 +618,7 @@ export const frToolbox: ToolboxBook = {
       fact: 'Les ordinateurs utilisent deux états logiques, HAUT et BAS, représentés par 1 et 0. Toutes les photos et tous les jeux numériques sont constitués de ces bits.',
     },
     logicAnalyzer: {
-      name: 'Logic analyzer',
+      name: 'Analyseur logique',
       short: 'Enregistre plusieurs signaux simultanément',
       use: 'Un analyseur logique enregistre simultanément plusieurs signaux numériques et les affiche sur un ordinateur. Les makers l’utilisent pour observer les échanges entre les circuits intégrés.',
       steps: [
@@ -631,7 +631,7 @@ export const frToolbox: ToolboxBook = {
       fact: 'Il peut effectuer des millions d’échantillons par seconde et capturer ainsi des signaux beaucoup trop rapides pour être observés à l’œil nu.',
     },
     tapeMeasure: {
-      name: 'Ruler and tape measure',
+      name: 'Règle et mètre ruban',
       short: 'Mesurer des longueurs',
       use: 'Une règle mesure les petits objets, comme une carte ou un composant. Un mètre ruban se déroule pour mesurer les grandes longueurs, par exemple un fil reliant la tête à la queue de votre robot.',
       steps: [
@@ -644,7 +644,7 @@ export const frToolbox: ToolboxBook = {
       fact: 'Le crochet métallique à l’extrémité du ruban possède volontairement un léger jeu. Il coulisse un peu pour que la mesure reste juste lorsque vous poussez ou tirez.',
     },
     loupe: {
-      name: 'Magnifier',
+      name: 'Loupe',
       short: 'Agrandit les objets minuscules',
       use: 'Une loupe agrandit les petits objets. Les makers l’utilisent pour lire les références sur les puces, examiner les anneaux d’une résistance et vérifier la qualité d’une soudure.',
       steps: [
@@ -657,7 +657,7 @@ export const frToolbox: ToolboxBook = {
       fact: 'Certaines loupes agrandissent les objets jusqu’à dix fois. Les bijoutiers utilisent des modèles similaires pour examiner de minuscules diamants.',
     },
     dupont: {
-      name: 'Dupont connectors',
+      name: 'Connecteurs Dupont',
       short: 'Connecteurs en plastique pour fils à broches',
       use: 'Les connecteurs Dupont sont les petites fiches noires placées à l’extrémité des fils de connexion. Ils permettent de brancher et de débrancher facilement les fils sur les broches.',
       steps: [
@@ -670,7 +670,7 @@ export const frToolbox: ToolboxBook = {
       fact: 'Un connecteur à plusieurs trous maintient les fils dans le bon ordre et permet de les brancher tous en une seule fois sans erreur.',
     },
     headerPins: {
-      name: 'Header pins',
+      name: 'Barrettes de broches',
       short: 'Rangées de broches pour les connexions',
       use: 'Les barrettes de broches sont des rangées de contacts métalliques montés dans une bande plastique. Elles se soudent sur les petites cartes afin de les connecter à une plaque d’essai ou à des fils de liaison.',
       steps: [
@@ -683,7 +683,7 @@ export const frToolbox: ToolboxBook = {
       fact: 'L’espacement standard entre les broches est de 2,54 mm, soit un dixième de pouce. Cette dimension est compatible avec les plaques d’essai du monde entier.',
     },
     perfboard: {
-      name: 'Perfboard',
+      name: 'Carte perforée',
       short: 'Une carte perforée pour un montage durable',
       use: 'Une carte perforée comporte des trous entourés de pastilles de cuivre. Une fois votre circuit validé sur la plaque d’essai, vous pouvez le transférer sur cette carte et souder les composants pour obtenir un montage durable. La carte à bandes possède de longues pistes de cuivre.',
       steps: [
@@ -697,7 +697,7 @@ export const frToolbox: ToolboxBook = {
       fact: 'Les trous sont espacés de 2,54 mm, comme sur une plaque d’essai. Vous pouvez donc transférer votre circuit d’une carte à l’autre, trou par trou.',
     },
     pcb: {
-      name: 'Printed circuit board',
+      name: 'Circuit imprimé',
       short: 'Une carte avec des pistes conductrices intégrées',
       use: 'Un circuit imprimé (PCB) comporte de fines pistes de cuivre qui remplacent les fils. On en trouve dans presque tous les appareils : téléphones, jouets, lave-linge et ordinateurs.',
       steps: [
@@ -710,7 +710,7 @@ export const frToolbox: ToolboxBook = {
       fact: 'La couleur verte ne correspond pas au matériau de la carte : il s’agit d’un vernis épargne qui protège les pistes de cuivre.',
     },
     screwTerminal: {
-      name: 'Screw terminal',
+      name: 'Bornier à vis',
       short: 'Maintient les fils avec une petite vis',
       use: 'Un bornier à vis maintient fermement un fil à l’aide d’une petite vis. Il est pratique pour les fils que vous pourriez vouloir remplacer, comme ceux d’une pile ou d’un moteur.',
       steps: [
@@ -724,7 +724,7 @@ export const frToolbox: ToolboxBook = {
       fact: 'À l’intérieur, une petite plaque métallique remonte lorsque vous tournez la vis et serre le fil. C’est pourquoi la vis ne coupe pas le conducteur.',
     },
     wireSpool: {
-      name: 'Hook-up wire',
+      name: 'Fil de raccordement',
       short: 'Fil en bobine à couper à la longueur voulue',
       use: 'Le fil de raccordement est vendu en bobine : vous pouvez couper exactement la longueur nécessaire. Les makers utilisent généralement le rouge pour le +, le noir pour le − et d’autres couleurs pour les signaux.',
       steps: [
@@ -737,7 +737,7 @@ export const frToolbox: ToolboxBook = {
       fact: 'Un fil rigide possède une seule âme métallique épaisse et conserve la forme qu’on lui donne. Un fil multibrin est composé de nombreux brins fins et convient mieux aux éléments mobiles.',
     },
     crimper: {
-      name: 'Crimping tool',
+      name: 'Pince à sertir',
       short: 'Sertit des embouts métalliques sur les fils',
       use: 'Une pince à sertir comprime fermement un embout métallique autour d’un fil. La connexion est solide et conduit l’électricité sans soudure ni chaleur.',
       steps: [
@@ -750,7 +750,7 @@ export const frToolbox: ToolboxBook = {
       fact: 'Un sertissage correct comprime tellement le métal que l’air ne pénètre pas. Cela limite l’oxydation et permet à la connexion de durer des années.',
     },
     electricalTape: {
-      name: 'Electrical tape',
+      name: 'Ruban isolant',
       short: 'Ruban souple pour isoler les fils',
       use: 'Le ruban isolant est une bande plastique souple et extensible. Il recouvre les fils dénudés et les maintient ensemble. Il empêche le passage du courant électrique.',
       steps: [
@@ -763,7 +763,7 @@ export const frToolbox: ToolboxBook = {
       fact: 'Les électriciens enroulent parfois un petit morceau de ruban coloré près de l’extrémité d’un fil pour l’identifier.',
     },
     cuttingMat: {
-      name: 'Cutting mat',
+      name: 'Tapis de découpe',
       short: 'Surface sûre pour découper',
       use: 'Un tapis de découpe protège la table lorsque vous utilisez un cutter. Sa surface souple se referme après chaque coupe et sa grille vous aide à découper droit.',
       steps: [
@@ -776,7 +776,7 @@ export const frToolbox: ToolboxBook = {
       fact: 'On parle de tapis auto-cicatrisant parce que les entailles se referment d’elles-mêmes, un peu comme la peau.',
     },
     hobbyKnife: {
-      name: 'Hobby knife',
+      name: 'Cutter de précision',
       short: 'Petit couteau très tranchant',
       use: 'Un cutter de précision possède une petite lame très tranchante. Il permet de découper avec précision le carton, le papier et les plastiques fins, par exemple pour créer une fenêtre d’écran dans un robot en carton.',
       steps: [
@@ -790,7 +790,7 @@ export const frToolbox: ToolboxBook = {
       fact: 'Lorsque la pointe s’émousse, remplacez la lame. Une lame bien affûtée est plus sûre, car elle nécessite moins de pression.',
     },
     miniSaw: {
-      name: 'Mini saw',
+      name: 'Mini-scie',
       short: 'Coupe le bois, le plastique et le métal',
       use: 'Une mini-scie possède une lame fine munie de petites dents. Elle coupe les baguettes en bois, les tuyaux en plastique, les fines tiges métalliques et les cartes trop épaisses pour une pince coupante.',
       steps: [
@@ -803,7 +803,7 @@ export const frToolbox: ToolboxBook = {
       fact: 'Ses dents sont orientées vers l’avant : elle coupe donc lorsque vous poussez. Les scies japonaises fonctionnent à l’inverse et coupent lorsque vous tirez.',
     },
     file: {
-      name: 'Needle files',
+      name: 'Limes aiguilles',
       short: 'Lisse les bords rugueux',
       use: 'Les limes sont des outils métalliques recouverts de petites stries. Elles lissent les bords rugueux et permettent d’agrandir légèrement les trous. Les modèles fins sont appelés limes aiguilles.',
       steps: [
@@ -817,7 +817,7 @@ export const frToolbox: ToolboxBook = {
       fact: 'Une lime coupe uniquement lorsqu’on la pousse vers l’avant. La frotter dans les deux sens accélère simplement son usure.',
     },
     handDrill: {
-      name: 'Mini drill',
+      name: 'Mini-perceuse',
       short: 'Perce de petits trous',
       use: 'Une mini-perceuse fait tourner très rapidement un petit foret. Elle permet de percer des cartes, des boîtiers en plastique et du bois, par exemple pour installer une DEL ou un interrupteur.',
       steps: [
@@ -830,7 +830,7 @@ export const frToolbox: ToolboxBook = {
       fact: 'Les plus petits forets ont un diamètre proche de celui d’un cheveu.',
     },
     pcbVise: {
-      name: 'Board holder',
+      name: 'Support de carte',
       short: 'Maintient une carte immobile',
       use: 'Un support de carte est un petit étau. Ses mâchoires maintiennent la carte par les bords afin qu’elle reste immobile pendant la soudure, le perçage ou le limage. Vous pouvez la retourner sans la retirer.',
       steps: [
@@ -843,7 +843,7 @@ export const frToolbox: ToolboxBook = {
       fact: 'La vis transforme une petite rotation de vos doigts en une forte pression, comme le couvercle d’un bocal.',
     },
     coinCells: {
-      name: 'Coin cells',
+      name: 'Piles bouton',
       short: 'Petites piles rondes',
       use: 'Coin cells are small, flat batteries. They give 3 volts and are used in watches, remote controls, tiny LED lights and the clocks on boards.',
       steps: [
@@ -856,7 +856,7 @@ export const frToolbox: ToolboxBook = {
       fact: 'La référence CR2032 indique ses dimensions : 20 mm de diamètre et 3,2 mm d’épaisseur.',
     },
     charger: {
-      name: 'Battery charger',
+      name: 'Chargeur de piles',
       short: 'Recharge les piles',
       use: 'Un chargeur restitue de l’énergie aux piles rechargeables. Vous pouvez les utiliser des centaines de fois et jeter ainsi beaucoup moins de piles.',
       steps: [
@@ -870,7 +870,7 @@ export const frToolbox: ToolboxBook = {
       fact: 'Une pile AA rechargeable fournit 1,2 V, légèrement moins qu’une pile ordinaire, mais elle peut être rechargée des centaines de fois.',
     },
     wallAdapter: {
-      name: 'Wall adapter',
+      name: 'Adaptateur secteur',
       short: 'Convertit le secteur en basse tension',
       use: 'Un adaptateur secteur transforme la tension dangereuse de la prise murale en basse tension, par exemple 5, 9 ou 12 V. Sa fiche ronde s’adapte à l’entrée d’alimentation de nombreuses cartes.',
       steps: [
@@ -883,7 +883,7 @@ export const frToolbox: ToolboxBook = {
       fact: 'Les anciens adaptateurs étaient de lourds blocs de fer et de cuivre. Les modèles récents sont légers, car un petit circuit électronique commute des milliers de fois par seconde.',
     },
     flux: {
-      name: 'Flux pen',
+      name: 'Stylo à flux',
       short: 'Facilite l’écoulement de la soudure',
       use: 'Le flux est un liquide qui nettoie le métal pendant la soudure. L’étain s’écoule ainsi plus facilement et adhère mieux. Un stylo à flux en dépose une fine couche exactement à l’endroit souhaité.',
       steps: [
@@ -896,7 +896,7 @@ export const frToolbox: ToolboxBook = {
       fact: 'De nombreux flux contiennent de la colophane, une résine collante issue des pins. Les violonistes en appliquent également sur leur archet !',
     },
     alcoholBrush: {
-      name: 'Cleaning alcohol and brush',
+      name: 'Alcool de nettoyage et brosse',
       short: 'Nettoie une carte',
       use: 'Après la soudure, des résidus bruns et collants de flux peuvent rester sur la carte. L’alcool isopropylique et une petite brosse permettent de les retirer et de retrouver une carte propre.',
       steps: [
@@ -909,7 +909,7 @@ export const frToolbox: ToolboxBook = {
       fact: 'L’alcool isopropylique sèche rapidement et ne laisse pas d’eau, ce qui convient au nettoyage des cartes électroniques.',
     },
     hotAir: {
-      name: 'Hot-air station',
+      name: 'Station à air chaud',
       short: 'Souffle de l’air très chaud',
       use: 'Une station à air chaud souffle un jet d’air à très haute température. Elle fait fondre la soudure sous les petites puces sans broches afin de les retirer ou de les installer. Elle sert également à rétracter les gaines thermorétractables.',
       steps: [
@@ -922,7 +922,7 @@ export const frToolbox: ToolboxBook = {
       fact: 'Après l’arrêt, la station continue à souffler de l’air frais pendant un moment afin de refroidir la poignée en toute sécurité.',
     },
     gloves: {
-      name: 'Work gloves',
+      name: 'Gants de travail',
       short: 'Protège vos mains',
       use: 'Les gants de travail protègent vos mains des arêtes coupantes, du métal rugueux et des échardes lorsque vous coupez, sciez ou transportez des objets. Certains modèles protègent également de la chaleur.',
       steps: [
@@ -935,7 +935,7 @@ export const frToolbox: ToolboxBook = {
       fact: 'Certains gants anti-coupure sont fabriqués avec une fibre très résistante également utilisée dans les gilets pare-balles.',
     },
     esdMat: {
-      name: 'Anti-static mat',
+      name: 'Tapis antistatique',
       short: 'Surface de travail antistatique pour les puces',
       use: 'Un tapis antistatique recouvre votre table. Il évacue progressivement l’électricité statique des cartes et des puces posées dessus. Votre bracelet antistatique peut y être relié.',
       steps: [
@@ -948,7 +948,7 @@ export const frToolbox: ToolboxBook = {
       fact: 'Le tapis n’est ni métallique ni en plastique ordinaire. Il dissipe lentement l’électricité statique, car les décharges brusques peuvent endommager les puces.',
     },
     firstAid: {
-      name: 'First-aid kit',
+      name: 'Trousse de premiers secours',
       short: 'Pour les petites coupures et brûlures',
       use: 'Une trousse de premiers secours contient des pansements, des bandages et d’autres fournitures pour les petits accidents, comme une coupure ou une brûlure légère. Chaque atelier doit en posséder une, rangée dans un endroit connu de tous.',
       steps: [
@@ -961,7 +961,7 @@ export const frToolbox: ToolboxBook = {
       fact: 'L’eau courante fraîche est le meilleur premier geste en cas de brûlure. N’utilisez ni glace, ni beurre, ni dentifrice.',
     },
     extinguisher: {
-      name: 'Fire extinguisher',
+      name: 'Extincteur',
       short: 'Éteint les petits incendies',
       use: 'Un extincteur permet d’éteindre un début d’incendie avant qu’il ne se propage. Chaque atelier devrait en avoir un fixé au mur près de la porte, dans un endroit visible.',
       steps: [
@@ -974,7 +974,7 @@ export const frToolbox: ToolboxBook = {
       fact: 'Le petit manomètre situé sur le dessus indique si l’extincteur est prêt. L’aiguille doit se trouver dans la zone verte.',
     },
     usbCable: {
-      name: 'USB cable',
+      name: 'Câble USB',
       short: 'Transporte l’alimentation et le programme',
       use: 'Un câble USB relie votre carte à un ordinateur. Il fournit l’alimentation à la carte et transporte votre programme depuis l’ordinateur.',
       steps: [
@@ -987,7 +987,7 @@ export const frToolbox: ToolboxBook = {
       fact: 'Certains câbles servent uniquement à la recharge et ne transmettent aucune donnée. Si l’ordinateur ne détecte pas votre carte, essayez d’abord un autre câble.',
     },
     laptop: {
-      name: 'Computer with a code editor',
+      name: 'Ordinateur avec éditeur de code',
       short: 'Où vous écrivez votre programme',
       use: 'Vous écrivez votre code sur un ordinateur dans un éditeur de code, comme l’IDE Arduino. Celui-ci vérifie votre programme et l’envoie à la carte par le câble USB.',
       steps: [
@@ -1000,7 +1000,7 @@ export const frToolbox: ToolboxBook = {
       fact: 'Avant que votre programme soit transféré dans la carte, un compilateur transforme votre code en instructions binaires compréhensibles par la puce.',
     },
     usbSerial: {
-      name: 'USB-to-serial adapter',
+      name: 'Adaptateur USB-série',
       short: 'Permet à l’ordinateur de communiquer avec une puce',
       use: 'Certaines cartes et puces ne possèdent pas de port USB. Un adaptateur USB-série permet à l’ordinateur de communiquer avec elles par deux fils, TX et RX, pour envoyer un programme ou lire des messages.',
       steps: [
@@ -1013,7 +1013,7 @@ export const frToolbox: ToolboxBook = {
       fact: 'TX signifie « transmettre » et RX « recevoir ». Les fils sont croisés parce que l’émetteur d’un côté doit être relié au récepteur de l’autre.',
     },
     programmer: {
-      name: 'Programmer',
+      name: 'Programmateur',
       short: 'Programme directement une puce',
       use: 'Un programmateur transfère directement un programme dans une puce, même neuve, sans port USB ni programme préinstallé. Il se connecte aux broches de programmation de la carte à l’aide d’une nappe plate.',
       steps: [
@@ -1026,7 +1026,7 @@ export const frToolbox: ToolboxBook = {
       fact: 'Les nouvelles puces Arduino reçoivent leur premier petit programme, appelé chargeur d’amorçage (bootloader), à l’aide d’un programmateur de ce type.',
     },
     sdCard: {
-      name: 'Memory card',
+      name: 'Carte mémoire',
       short: 'Stocke les fichiers de vos projets',
       use: 'Une carte mémoire stocke des fichiers : sons, images ou mesures enregistrées par un capteur. Un Raspberry Pi peut même conserver tout son système sur une carte microSD.',
       steps: [
@@ -1040,7 +1040,7 @@ export const frToolbox: ToolboxBook = {
       fact: 'Une carte microSD est plus petite qu’un ongle, mais elle peut contenir des milliers de chansons.',
     },
     partsBox: {
-      name: 'Parts box',
+      name: 'Boîte de rangement',
       short: 'Un compartiment pour chaque composant',
       use: 'Une boîte de rangement comporte de nombreux petits compartiments. Placez chaque type de composant dans son propre compartiment pour retrouver rapidement la bonne résistance, DEL ou vis.',
       steps: [
@@ -1053,7 +1053,7 @@ export const frToolbox: ToolboxBook = {
       fact: 'De nombreux makers considèrent qu’un établi bien rangé est le meilleur outil qui soit, car on ne perd jamais de temps à chercher ses affaires.',
     },
     labelMaker: {
-      name: 'Label maker',
+      name: 'Étiqueteuse',
       short: 'Imprime des étiquettes',
       use: 'Une étiqueteuse imprime de petites étiquettes autocollantes. Les makers étiquettent les boîtes, les tiroirs, les câbles et les deux extrémités des longs fils pour que tout soit facile à identifier.',
       steps: [
@@ -1066,7 +1066,7 @@ export const frToolbox: ToolboxBook = {
       fact: 'Dans les grands bâtiments, les techniciens étiquettent les deux extrémités de chaque câble réseau. Il peut y en avoir des milliers !',
     },
     magneticTray: {
-      name: 'Magnetic tray',
+      name: 'Plateau magnétique',
       short: 'Empêche les vis de rouler',
       use: 'Un plateau magnétique est un récipient métallique doté d’un aimant puissant en dessous. Les vis, écrous et rondelles y restent fixés au lieu de rouler ou de tomber au sol.',
       steps: [
@@ -1079,7 +1079,7 @@ export const frToolbox: ToolboxBook = {
       fact: 'Seuls certains métaux, comme le fer et l’acier, sont attirés par un aimant. Les vis en laiton et en aluminium ne le sont pas.',
     },
     staticBags: {
-      name: 'Anti-static bags',
+      name: 'Sachets antistatiques',
       short: 'Protège les cartes des décharges électrostatiques',
       use: 'Les sachets antistatiques protègent les cartes et les puces des décharges électrostatiques pendant leur stockage ou leur expédition. Les modèles gris métallisés forment un écran protecteur.',
       steps: [
@@ -1092,7 +1092,7 @@ export const frToolbox: ToolboxBook = {
       fact: 'Le sachet gris contient une couche métallique si fine qu’elle reste translucide. Elle suffit à protéger son contenu des décharges.',
     },
     cableTies: {
-      name: 'Cable ties',
+      name: 'Colliers de serrage',
       short: 'Maintient les fils regroupés',
       use: 'Les colliers de serrage sont des liens en plastique qui regroupent proprement les fils. Un robot bien organisé est plus facile à réparer et ses câbles risquent moins de s’accrocher.',
       steps: [
