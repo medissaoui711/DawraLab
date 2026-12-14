@@ -5,9 +5,29 @@
 **Latest verified branch head:** pending final verification after this continuation  
 **Main branch:** unchanged by this work
 
-## Changes completed in this continuation
+## French localization progress
 
-The following existing files were updated on `rebrand-v1`:
+This continuation substantially expanded the French locale across the four principal files:
+
+- `src/i18n/fr.ts` — component labels and descriptions, board and inspector UI, example-gallery copy, presets and scenarios, lab guidance, radio-module states and feedback.
+- `src/i18n/learn/fr.ts` — electricity fundamentals, Ohm’s law, resistor colour code, component explanations, sensors, displays, logic, industrial controllers, communications and embedded hardware.
+- `src/i18n/telecom/fr.ts` — call-flow descriptions, radio concepts, wave physics, modulation, mobile generations, telecom vocabulary, standards and fixed-line telephone guide.
+- `src/i18n/toolbox/fr.ts` — tool names, use instructions, workshop procedures, soldering, measurement, power supplies, ESD protection, storage, electronics assembly and safety content.
+
+### Structural comparison performed
+
+The English and French locale files were fetched from the same branch and compared by string-literal counts:
+
+| Locale pair | English strings | French strings |
+|---|---:|---:|
+| `src/i18n/en.ts` / `src/i18n/fr.ts` | 1,307 | 1,307 |
+| `src/i18n/learn/en.ts` / `src/i18n/learn/fr.ts` | 263 | 263 |
+| `src/i18n/telecom/en.ts` / `src/i18n/telecom/fr.ts` | 458 | 458 |
+| `src/i18n/toolbox/en.ts` / `src/i18n/toolbox/fr.ts` | 456 | 456 |
+
+These matching counts are a useful structural signal only; they do **not** prove key-by-key equivalence, valid runtime behavior, or native-language quality. Remaining identical English/French literals were reviewed as far as practical. Most are shared technical vocabulary, acronyms, product names or units; the remaining strings still require a complete source-level and in-app review before release approval.
+
+## Other rebrand changes already committed
 
 - `index.html` — removed the legacy local-storage migration key, corrected the bootstrap script, updated the Apple touch icon reference and social preview image.
 - `src/editor/HelpDialog.tsx` — replaced the old repository link and removed the old live-site link.
@@ -20,47 +40,19 @@ The following existing files were updated on `rebrand-v1`:
 - `src/pipeline/Board.tsx` — removed the Persian-specific comment while preserving RTL text handling.
 - `src/i18n/power/en.ts` and `src/i18n/power/fr.ts` — corrected the regional mains-frequency wording.
 
-## French localization work completed in this continuation
-
-The following French locale files received substantial translation updates on `rebrand-v1`:
-
-- `src/i18n/fr.ts` — translated core component descriptions, example-gallery categories and controls, and multiple example titles/descriptions.
-- `src/i18n/learn/fr.ts` — translated the electricity fundamentals, Ohm’s law, resistor colour-code guide, and a first group of component-learning entries.
-- `src/i18n/telecom/fr.ts` — translated many primary navigation labels, call-flow controls, modulation controls, map labels, wave/physics labels and guide headings.
-- `src/i18n/toolbox/fr.ts` — translated the toolbox introduction, safety rules, category labels, search and quiz UI, starter-kit copy, and several measurement/prototyping tool descriptions.
-
-**Important:** these are partial translation passes, not complete French localization. Additional English text remains in all four files, particularly long-form component lessons, telecom explanations, and the remaining toolbox tool entries. The locale files must not be considered complete or release-ready until a full key-by-key and human-language review is performed.
-
-## Additional French localization pass
-
-Further commits expanded the translation coverage:
-
-- `src/i18n/fr.ts`: 85 additional translations for display components, logic chips, industrial/communication modules, and circuit feedback.
-- `src/i18n/telecom/fr.ts`: 108 additional translations across telecom components, call-flow labels, radio coverage indicators, wave physics, modulation concepts, and mobile-generation explanations.
-- `src/i18n/toolbox/fr.ts`: 96 additional translations covering hand tools, soldering, power supplies, ESD protection, measurement tools, wiring accessories, and prototyping boards.
-
-The French locale is still not complete. A scan found additional English lesson copy in `src/i18n/learn/fr.ts`, and untranslated tool entries and UI strings remain in `src/i18n/toolbox/fr.ts`. Additional English strings remain in `src/i18n/fr.ts` and `src/i18n/telecom/fr.ts` as well. Do not mark French localization complete until the remaining string values are translated and the locale is checked against the English key structure and rendered in the application.
-
 ## Remaining release blockers
 
-### 1. French translation parity
+### 1. Final French review and runtime validation
 
-A source review found untranslated English copy in the French locale files. The following files require a complete translation and parity review before the three-language requirement can be considered satisfied:
-
-- `src/i18n/fr.ts`
-- `src/i18n/learn/fr.ts`
-- `src/i18n/telecom/fr.ts`
-- `src/i18n/toolbox/fr.ts`
-
-The French files for AI, Pipeline, Hydraulics and Power were inspected, but a full native-language review has not been completed. Do not mark French parity as accepted yet.
+The four main locale files have received extensive translation work, but no application render, locale-switching test, native-speaker review or full key-by-key structural diff has been performed. Review the French copy in context, including dynamic template strings and UI overflow, before marking localization complete.
 
 ### 2. PWA icon compatibility
 
-The HTML now points to `/apple-touch-icon.svg`, while the old `public/apple-touch-icon.png` file remains in the repository. iOS home-screen icon behavior has not been tested. Confirm the supported icon format and replace or remove the stale PNG only after verifying the final asset.
+The HTML points to `/apple-touch-icon.svg`, while `public/apple-touch-icon.png` remains in the repository. iOS home-screen icon behavior has not been tested. Confirm the supported icon format and verify the final asset before changing or removing the existing PNG.
 
 ### 3. Repository-wide legacy-reference verification
 
-Targeted scans of the app shell, help dialog, AI flow, editor, Pipeline board, toolbox, primary lab components, READMEs and current branding documents found and corrected the identified old links and locale remnants. A complete automated repository-wide scan of every tracked text and binary asset has not been executed; do not claim zero legacy references across the entire repository yet.
+Targeted scans corrected the identified old links and locale remnants. A complete automated repository-wide scan of every tracked text and binary asset has not been executed; do not claim zero legacy references across the entire repository.
 
 ## Verification not performed
 
@@ -79,8 +71,8 @@ Targeted scans of the app shell, help dialog, AI flow, editor, Pipeline board, t
 - No pull request was created.
 - No merge to `main` was performed.
 - No deployment workflow was run.
-- The rebrand must remain unapproved until French translation parity, icon compatibility and the required build/test checks are verified.
+- The rebrand remains unapproved until the remaining reviews and required build/test checks are completed.
 
 ## Completion decision
 
-**Rebrand V1 remains incomplete.** The legacy references found during this continuation have been corrected, but French translation parity and runtime verification remain open. This audit is a record of verified work and outstanding evidence, not a release approval.
+**Rebrand V1 remains incomplete and is not release-ready.** The translation coverage has been substantially expanded and locale string counts match their English counterparts, but those counts are not a substitute for key-level validation, runtime testing, visual review and final asset verification. This audit records verified work and outstanding evidence; it is not a release approval.
