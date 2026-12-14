@@ -293,7 +293,6 @@ export function TopBar() {
           </ToolButton>
           <LanguageMenu />
           <ThemeToggle />
-          <AboutDialog />
           <HelpDialog />
         </div>
         <MoreMenu
@@ -301,6 +300,7 @@ export function TopBar() {
           onClear={() => setPending({ kind: 'clear' })}
           onHelp={() => setHelpOpen(true)}
         />
+        <AboutDialog />
         <HelpDialog open={helpOpen} onOpenChange={setHelpOpen} withTrigger={false} />
       </div>
 
