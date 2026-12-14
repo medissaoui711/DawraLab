@@ -53,7 +53,7 @@ The intended position is: **a free 3D circuit laboratory combining learning and 
 
 ## 2. Logo exploration — three original directions
 
-All directions below are original DawraLab concepts. They do not reuse CircuitLab marks, third-party logos, stock vectors, or unlicensed visual assets.
+All directions below are original DawraLab concepts. They do not reuse third-party logos, stock vectors, or unlicensed visual assets.
 
 ### Direction A — Circuit Orbit (selected for this draft)
 
@@ -105,7 +105,7 @@ The following original SVG source assets are included in `branding/assets/`:
 
 ### Prohibited use
 
-- Do not recreate or imitate CircuitLab branding or any third-party mark.
+- Do not recreate or imitate any third-party brand identity or mark.
 - Do not add gradients, glow, bevels, shadows, 3D extrusion, outlines or animation to the logo.
 - Do not recolor individual nodes arbitrarily.
 - Do not place the logo over busy circuit screenshots or low-contrast imagery.

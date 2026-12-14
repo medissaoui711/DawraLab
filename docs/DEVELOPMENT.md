@@ -32,7 +32,7 @@ One-time setup:
 
 ## AI board internals
 
-How it works: `src/ai/plan.ts` follows the wires from each pin (through resistors, switches and transistors) to the part it drives, reads the sensor on `IN`, and sends that, the rules and the chat so far to `POST /api/chat` with a JSON schema (`src/ai/ollama.ts`). The model may only answer with a list of pin programs the simulator already has (on, blink, fade, follow the sensor …); the app checks every one before it sets the pins, so the simulation stays the same as when a child picks the programs by hand. The details panel then shows which pins changed and the Arduino code for the new program. The Ollama address and the model are saved in the browser (`circuit-lab:ai`), with each board's chat.
+How it works: `src/ai/plan.ts` follows the wires from each pin (through resistors, switches and transistors) to the part it drives, reads the sensor on `IN`, and sends that, the rules and the chat so far to `POST /api/chat` with a JSON schema (`src/ai/ollama.ts`). The model may only answer with a list of pin programs the simulator already has (on, blink, fade, follow the sensor …); the app checks every one before it sets the pins, so the simulation stays the same as when a child picks the programs by hand. The details panel then shows which pins changed and the Arduino code for the new program. The Ollama address and the model are saved in the browser (`dawralab:ai`), with each board's chat.
 
 The dev server (`localhost:5173`) can call Ollama directly, because Ollama allows `localhost` pages by default. A copy of DawraLab on a **website** has to be allowed first: quit Ollama and start it with that site's address, for example
 
@@ -119,7 +119,7 @@ A second page that shows how a GitHub Actions workflow runs, drawn as a circuit:
 - `src/pipeline/parse.ts` reads workflow YAML (with line ranges for every job and step); `expr.ts` evaluates `${{ }}` and `if:` the way GitHub does (case-insensitive `==`, status functions, implicit `success() &&`); `trigger.ts` decides whether an event passes the `on:` filters.
 - `simulate.ts` works out the whole run at once from the event, the steps set to fail, the step outputs and the approvals given: every job, matrix copy and step with its start and end second. The page only asks what is happening at second *t*, so the clock can play, pause and be dragged on the timeline. Jobs start when their `needs` finish; a failed step skips the rest of its job, a failed job skips the jobs that need it, a failed matrix copy cancels its sisters (fail-fast), protected environments wait for approval.
 - `runner.ts` makes up step durations and log lines from what each step says (`npm ci`, `actions/checkout` …). Nothing is executed.
-- The first example is this repository's own `.github/workflows/deploy.yml`, imported as text, so the page always shows the real release pipeline. Readers can paste their own workflow; it stays in the browser (`circuit-lab:pipelines`).
+- The first example is this repository's own `.github/workflows/deploy.yml`, imported as text, so the page always shows the real release pipeline. Readers can paste their own workflow; it stays in the browser (`dawralab:pipelines`).
 - Words live in `src/i18n/pipeline/` (en, fa, ar); workflow names, steps and logs stay as written. The engine is tested in `src/pipeline/simulate.test.ts`.
 
 ## 3D rendering

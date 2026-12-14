@@ -189,7 +189,7 @@ Built with React 19, TypeScript, Vite, React Flow, three.js (React Three Fiber),
 
 Ideas, bug reports and pull requests are welcome.
 
-- **Found a bug or have an idea?** [Open an issue](https://github.com/medissaoui711/DawraLabissues), with a screenshot if you can.
+- **Found a bug or have an idea?** [Open an issue](https://github.com/medissaoui711/DawraLab/issues), with a screenshot if you can.
 - **Want to add something?** [Adding things](docs/DEVELOPMENT.md#adding-things) lists the steps for a new part or a new language. Example projects live in `src/circuit/presets.ts`.
 - **Before a pull request,** run `npm test`, `npm run lint` and `npm run build`, and add any new words to all three dictionaries in `src/i18n/` (English, Arabic and French).
 
