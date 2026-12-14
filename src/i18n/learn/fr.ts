@@ -458,8 +458,8 @@ export const frLearn: LearnBook = {
         'White paper sends the light back up. A black line soaks it up, so no light comes back and S turns on.',
         'Put two of them under a robot, one each side of a black line, and the robot can follow the line all by itself.',
       ],
-      like: 'It is like walking along a path while you watch your feet.',
-      fact: 'Schools all over the world hold races for little robot cars that follow a black line.',
+      like: 'C’est comme suivre un chemin en regardant où vous posez les pieds.',
+      fact: 'Dans le monde entier, des écoles organisent des courses de petits robots capables de suivre une ligne noire.',
     },
     forceSensor: {
       about: [
@@ -467,8 +467,8 @@ export const frLearn: LearnBook = {
         'Press harder and the signal on S gets bigger. It can tell a soft touch from a hard squeeze.',
         'It feels how hard you press, but it is not a kitchen scale: its numbers are only rough.',
       ],
-      like: 'It is like a sponge: the harder you squeeze it, the more water comes out.',
-      fact: 'Some electronic drum pads have press sensors inside, so hitting harder plays a louder drum.',
+      like: 'C’est comme une éponge : plus vous la pressez fort, plus l’eau s’en échappe.',
+      fact: 'Certains pads de batterie électronique contiennent des capteurs de pression : plus vous frappez fort, plus le son du tambour est puissant.',
     },
     pulseSensor: {
       about: [
@@ -476,8 +476,8 @@ export const frLearn: LearnBook = {
         'The sensor shines its green light into your finger and measures how much comes back. With every beat the light dips, and S jumps up.',
         'Slide the heart rate to try a slow, resting heart or a fast one after running. A child’s heart often beats 70 to 110 times a minute.',
       ],
-      like: 'It is like watching waves pass a boat, but the waves are your blood.',
-      fact: 'Smart watches measure your pulse in just this way, with the little green lights on their back.',
+      like: 'C’est comme observer les vagues qui passent près d’un bateau, sauf que les vagues sont celles de votre sang.',
+      fact: 'Les montres connectées mesurent votre pouls de cette manière, grâce aux petites lumières vertes situées à l’arrière.',
     },
     knockSensor: {
       about: [
@@ -485,8 +485,8 @@ export const frLearn: LearnBook = {
         'Each touch closes a tiny switch, so S turns on.',
         'Use it to make a secret knock lock, or a box that knows when someone moves it.',
       ],
-      like: 'It is like a jelly that wobbles when you tap the table.',
-      fact: 'Some car alarms have a shake sensor that sounds the alarm when someone bumps the car.',
+      like: 'C’est comme une gelée qui tremble lorsque vous tapez sur la table.',
+      fact: 'Certaines alarmes de voiture possèdent un capteur de vibration qui déclenche l’alarme lorsqu’un véhicule est heurté.',
     },
     slideSwitch: {
       about: [
@@ -494,8 +494,8 @@ export const frLearn: LearnBook = {
         'Slide the knob and COM jumps from A to B. One of the two paths is always on.',
         'Two of them can switch one stair light from the top and from the bottom. Join A to A and B to B between the switches. Then flip either one, and the light changes!',
       ],
-      like: 'It is like the points on a railway that send the train down one track or the other.',
-      fact: 'Almost every house with stairs has a pair of these switches: one at the top and one at the bottom.',
+      like: 'C’est comme un aiguillage ferroviaire qui dirige le train sur l’une ou l’autre voie.',
+      fact: 'Presque toutes les maisons avec un escalier possèdent deux de ces interrupteurs : un en haut et un en bas.',
     },
     microSwitch: {
       about: [
@@ -503,8 +503,8 @@ export const frLearn: LearnBook = {
         'COM touches NC (normally closed) until you press. Then it jumps over to NO (normally open).',
         'Robots use them as bumpers to feel a wall, and machines use them to know when a door is shut.',
       ],
-      like: 'It is like the button inside a fridge door that turns the light off when you close it.',
-      fact: 'The click of a computer mouse comes from a micro switch under each button.',
+      like: 'C’est comme le bouton situé dans la porte d’un réfrigérateur, qui éteint la lumière lorsque vous la fermez.',
+      fact: 'Le clic d’une souris d’ordinateur provient d’un micro-interrupteur placé sous chaque bouton.',
     },
     joystick: {
       about: [
@@ -512,8 +512,8 @@ export const frLearn: LearnBook = {
         'Join + and −. X gives more volts as you push right, and Y gives more volts as you push up. In the middle each one gives half.',
         'Join X to a servo or to a board’s input, and the stick controls it.',
       ],
-      like: 'It is like steering a car and pressing its pedals, all with one thumb.',
-      fact: 'The thumb sticks on game controllers work just like this one.',
+      like: 'C’est comme diriger une voiture et appuyer sur ses pédales avec un seul pouce.',
+      fact: 'Les joysticks des manettes de jeu fonctionnent exactement de cette manière.',
     },
     lemon: {
       about: [
@@ -521,8 +521,8 @@ export const frLearn: LearnBook = {
         'One lemon gives about 0.9 V. Join the copper of one lemon to the nail of the next, and the volts add up: three lemons make about 2.7 V.',
         'Lemons can only give a tiny current. That is enough to make a red LED glow, but never enough for a lamp or a motor.',
       ],
-      like: 'It is like a team of very weak pushers: one can’t do much, but in a row they push much harder.',
-      fact: 'You can make a battery from potatoes, apples or even pickles. The metals do the work: the fruit just lets the charges travel.',
+      like: 'C’est comme une équipe de personnes peu fortes : chacune pousse faiblement, mais ensemble elles exercent une force bien plus importante.',
+      fact: 'Vous pouvez fabriquer une pile avec des pommes de terre, des pommes ou même des cornichons. Ce sont les métaux qui produisent l’énergie ; le fruit permet simplement aux charges de circuler.',
     },
     coinCell: {
       about: [
@@ -530,8 +530,8 @@ export const frLearn: LearnBook = {
         'It holds a lot of energy for its size, but it can only let it out slowly. A big load pulls its volts right down.',
         'So it can light an LED for days, but it can’t spin a motor. Keep coin cells away from little children: swallowing one is very dangerous.',
       ],
-      like: 'It is like a juice box with a very thin straw: lots inside, but it only comes out slowly.',
-      fact: 'The name CR2032 tells you its size: 20 mm across and 3.2 mm thick.',
+      like: 'C’est comme une brique de jus munie d’une paille très fine : elle contient beaucoup de liquide, mais celui-ci ne sort que lentement.',
+      fact: 'La référence CR2032 indique ses dimensions : 20 mm de diamètre et 3,2 mm d’épaisseur.',
     },
     dynamo: {
       about: [
@@ -539,8 +539,8 @@ export const frLearn: LearnBook = {
         'The faster you turn the crank, the more volts it makes. Stop turning and the power stops too.',
         'Gears inside make the little motor spin much faster than your hand does.',
       ],
-      like: 'It is like a bicycle light that only shines while you pedal.',
-      fact: 'Big power stations work the same way, but steam, wind or water turns their giant generators instead of a hand.',
+      like: 'C’est comme une lampe de vélo qui ne s’allume que lorsque vous pédalez.',
+      fact: 'Les grandes centrales électriques fonctionnent selon le même principe, mais leurs générateurs sont entraînés par la vapeur, le vent ou l’eau plutôt que par une manivelle.',
     },
     powerBank: {
       about: [
@@ -548,8 +548,8 @@ export const frLearn: LearnBook = {
         'Its lights show how full it is. It gives 2 A at most: if a part tries to take more, it holds the current back to stay safe.',
         'It is a handy, safe way to power a board like the Arduino away from a computer.',
       ],
-      like: 'It is like a water bottle you fill at home and drink from on a trip.',
-      fact: 'Most power banks have lithium cells inside, the same kind that power phones and electric cars.',
+      like: 'C’est comme une bouteille d’eau que vous remplissez chez vous pour l’emporter en voyage.',
+      fact: 'La plupart des batteries externes contiennent des cellules au lithium, du même type que celles qui alimentent les téléphones et les voitures électriques.',
     },
     voltmeter: {
       about: [
@@ -558,8 +558,8 @@ export const frLearn: LearnBook = {
         'It has a huge resistance, about 10,000,000 Ω, so almost no current goes through it and it doesn’t change your circuit.',
         'Don’t put it inside the loop: its huge resistance would stop the current.',
       ],
-      like: 'It is like a pressure gauge on a water pipe: it tells how hard the water pushes without letting any out.',
-      fact: 'A fresh AA battery reads about 1.5 V or a little more, and a tired one reads less. A voltmeter can tell you which batteries are still good.',
+      like: 'C’est comme un manomètre installé sur une conduite d’eau : il mesure la pression sans laisser sortir l’eau.',
+      fact: 'Une pile AA neuve affiche environ 1,5 V, parfois un peu plus. Une pile usée affiche une tension plus faible. Un voltmètre permet de vérifier lesquelles sont encore utilisables.',
     },
     ammeter: {
       about: [
@@ -568,7 +568,7 @@ export const frLearn: LearnBook = {
         'It has almost no resistance, about 0.01 Ω, so it doesn’t slow the current down.',
         'Never connect it straight across a battery: with almost no resistance, a huge current would flow, just like a short circuit.',
       ],
-      like: 'It is like a water meter on a pipe: every drop has to go through it, so it can count the flow.',
+      like: 'C’est comme un compteur d’eau installé sur une conduite : toute l’eau le traverse, ce qui lui permet de mesurer le débit.',
       fact: 'The amp is named after André-Marie Ampère, a French scientist who studied electricity and magnets about 200 years ago.',
     },
     segment: {
@@ -577,8 +577,8 @@ export const frLearn: LearnBook = {
         'Every bar is an LED, so each one needs about 2 V, a small current of about 10 to 20 mA, and a resistor.',
         'Showing an 8 lights all 7 bars, so it uses about 7 times the current of a single bar.',
       ],
-      like: 'It is like making numbers out of matchsticks: move the sticks and you get a different number.',
-      fact: 'Microwave clocks, alarm clocks and petrol pumps often use 7-segment displays. Many have a tiny dot as an 8th LED for the decimal point.',
+      like: 'C’est comme former des chiffres avec des allumettes : déplacez les bâtonnets et vous obtenez un autre chiffre.',
+      fact: 'Les horloges de four à micro-ondes, les réveils et les pompes à essence utilisent souvent des afficheurs à sept segments. Beaucoup possèdent un huitième voyant pour le point décimal.',
     },
     lcd: {
       about: [
@@ -586,8 +586,8 @@ export const frLearn: LearnBook = {
         'Its letters are made of tiny dots of liquid crystal. They don’t make light: they work like tiny shutters that block it. A backlight LED behind them makes the screen glow.',
         'The screen part needs only about 1 mA. The backlight uses much more, often tens of milliamps. It usually runs on 5 V and is controlled by a board.',
       ],
-      like: 'It is like a window with lots of tiny blinds: each one closes to make a dark dot in front of the light.',
-      fact: 'Many calculators use an LCD without a backlight. It needs so little power that a tiny solar cell or battery can run it for years.',
+      like: 'C’est comme une fenêtre munie de nombreux petits volets : chacun se ferme pour former un point sombre devant la lumière.',
+      fact: 'De nombreuses calculatrices utilisent un écran LCD sans rétroéclairage. Sa consommation est si faible qu’une minuscule cellule solaire ou une pile peut l’alimenter pendant des années.',
     },
     oled: {
       about: [
@@ -595,8 +595,8 @@ export const frLearn: LearnBook = {
         'A small 128 × 64 OLED has 8,192 pixels.',
         'Each lit pixel uses a tiny bit of current, so a screen full of white dots uses more amps than a mostly black one. Black pixels are simply off.',
       ],
-      like: 'It is like a mosaic picture made of tiny glowing lights instead of tiles.',
-      fact: 'Many phones and smartwatches have OLED screens. A black background saves battery there, because black pixels are switched off.',
+      like: 'C’est comme une mosaïque composée de minuscules lumières plutôt que de carreaux.',
+      fact: 'De nombreux téléphones et montres connectées possèdent un écran OLED. Un fond noir économise la batterie, car les pixels noirs sont éteints.',
     },
     tft: {
       about: [
@@ -604,8 +604,8 @@ export const frLearn: LearnBook = {
         'TFT means thin-film transistor: each tiny colour dot has its own transistor that switches it on and off.',
         'It needs a backlight made of LEDs, so it uses more current than a small OLED, often about 50 to 100 mA.',
       ],
-      like: 'It is like a giant paint box with only red, green and blue, mixed in millions of tiny dots.',
-      fact: 'Put a drop of water on a phone screen and look closely: it works like a magnifying glass, and you may see the tiny red, green and blue dots!',
+      like: 'C’est comme une immense boîte de peinture contenant uniquement du rouge, du vert et du bleu, mélangés en millions de minuscules points.',
+      fact: 'Déposez une goutte d’eau sur l’écran d’un téléphone et regardez de près : elle agit comme une loupe et vous pourrez peut-être distinguer les minuscules points rouges, verts et bleus !',
     },
     matrix: {
       about: [
@@ -613,8 +613,8 @@ export const frLearn: LearnBook = {
         'Each dot is an LED that needs about 20 mA. If all 64 dots of an 8 × 8 grid were fully on at once, that would be more than 1 A!',
         'So the board lights one row at a time, so fast that your eyes see the whole picture. Bigger signs still need a strong power supply.',
       ],
-      like: 'It is like a stadium crowd doing a wave: each person stands up for a moment, and the picture seems to move.',
-      fact: 'The scrolling signs in shops, buses and train stations are LED dot-matrix boards. The letters don’t really move: dots just switch on and off in turn.',
+      like: 'C’est comme une ola dans un stade : chaque personne se lève un instant et l’image semble se déplacer.',
+      fact: 'Les enseignes défilantes des magasins, des bus et des gares sont des matrices de DEL. Les lettres ne se déplacent pas réellement : les points s’allument et s’éteignent successivement.',
     },
     ledwall: {
       about: [
@@ -622,8 +622,8 @@ export const frLearn: LearnBook = {
         'Outdoor screens must be very bright to be seen in sunshine, and brighter means more amps.',
         'With so many LEDs, a big wall can use thousands of watts, as much as several kettles boiling at once. Real ones run on mains power, so only trained electricians install them.',
       ],
-      like: 'It is like a giant TV made of building bricks: each brick is a panel, and you can snap on more to make it bigger.',
-      fact: 'From far away you see a smooth picture, but up close you can see every single LED. Your eyes and brain blend the dots together.',
+      like: 'C’est comme un immense téléviseur construit avec des briques : chaque brique est un panneau et vous pouvez en ajouter pour agrandir l’écran.',
+      fact: 'De loin, l’image paraît uniforme ; de près, on distingue chaque DEL. Vos yeux et votre cerveau fusionnent les points pour former l’image.',
     },
     powerSupply: {
       about: [
@@ -631,8 +631,8 @@ export const frLearn: LearnBook = {
         'It also has a current limit. If a part tries to take more amps than the limit, the supply holds the current there and its CC light comes on. That stops LEDs from burning out!',
         'Its little screen shows two numbers: the volts it pushes, and the amps flowing out.',
       ],
-      like: 'It is like a water tap you can turn up and down, with a safety valve that never lets too much water rush out.',
-      fact: 'CV means “constant voltage” and CC means “constant current”. Real power supplies switch between them all by themselves, just like this one.',
+      like: 'C’est comme un robinet que vous pouvez ouvrir plus ou moins, muni d’une soupape qui empêche un débit excessif.',
+      fact: 'CV signifie « tension constante » et CC « courant constant ». Les véritables alimentations passent automatiquement de l’un à l’autre, comme celle-ci.',
     },
     potentiometer: {
       about: [
@@ -640,8 +640,8 @@ export const frLearn: LearnBook = {
         'Join A to + and B to −. Then W gives a voltage in between: turn one way for 0 V, the other way for the full voltage.',
         'This is called a voltage divider. It is perfect for telling a board’s input, or a servo, how far to go.',
       ],
-      like: 'It is like a playground slide: the higher you stand on it, the more push you have.',
-      fact: 'The volume knob on a radio and the joysticks on game controllers are potentiometers!',
+      like: 'C’est comme un toboggan : plus vous vous placez haut, plus la poussée est importante.',
+      fact: 'Le bouton de volume d’une radio et les joysticks des manettes de jeu sont des potentiomètres !',
     },
     relay: {
       about: [
@@ -649,8 +649,8 @@ export const frLearn: LearnBook = {
         'The coil needs about 4 V (about 55 mA), but the switch can carry big currents for lamps and motors. So a small current switches a big one.',
         'The coil and the switch are not joined by any wire. They can even use two different batteries.',
       ],
-      like: 'It is like asking a strong friend to open a heavy door for you: you only tap them on the shoulder.',
-      fact: 'The very first computers were built from thousands of clicking relays. They were loud!',
+      like: 'C’est comme demander à un ami très fort d’ouvrir une porte lourde à votre place : vous n’avez qu’à lui tapoter l’épaule.',
+      fact: 'Les tout premiers ordinateurs étaient constitués de milliers de relais qui claquaient bruyamment !',
     },
     rgbLed: {
       about: [
@@ -658,8 +658,8 @@ export const frLearn: LearnBook = {
         'Light each color through its own resistor. Red and green make yellow, red and blue make pink, and all three make white!',
         'Each little LED still works one way only, and needs a resistor, just like a normal LED.',
       ],
-      like: 'It is like mixing paint, but with light: three colors can make almost any color you like.',
-      fact: 'Every dot on a phone or TV screen is made of tiny red, green and blue lights, just like this one.',
+      like: 'C’est comme mélanger des peintures, mais avec de la lumière : trois couleurs permettent d’en créer presque toutes les autres.',
+      fact: 'Chaque point de l’écran d’un téléphone ou d’un téléviseur est composé de minuscules lumières rouges, vertes et bleues, comme celle-ci.',
     },
     speaker: {
       about: [
@@ -667,8 +667,8 @@ export const frLearn: LearnBook = {
         'More power makes it louder. Pick a low, middle or high note on its card.',
         'It is only 8 Ω, so it takes a lot of current. Too much power makes it hot, and on 9 V it can break.',
       ],
-      like: 'It is like a drum that plays itself: the cone is the drum skin, and electricity is the drummer.',
-      fact: 'A speaker can work backwards: shout into one and it makes a tiny current. That is how a microphone works!',
+      like: 'C’est comme un tambour qui joue tout seul : la membrane est la peau du tambour et l’électricité est le musicien.',
+      fact: 'Un haut-parleur peut fonctionner à l’envers : si vous criez dedans, il produit un faible courant. C’est le principe de fonctionnement d’un microphone !',
     },
     vibration: {
       about: [
@@ -676,8 +676,8 @@ export const frLearn: LearnBook = {
         'It wants about 3 V. It shakes the same whichever way round you join it.',
         'Too many volts make it shake wildly and get hot.',
       ],
-      like: 'It is like a washing machine dancing across the floor when all the clothes are on one side.',
-      fact: 'Phones, game controllers and smart watches all have one inside to buzz in your hand.',
+      like: 'C’est comme un lave-linge qui se déplace sur le sol lorsque tout le linge s’accumule d’un seul côté.',
+      fact: 'Les téléphones, les manettes de jeu et les montres connectées en possèdent un pour vibrer dans votre main.',
     },
     electromagnet: {
       about: [
@@ -685,8 +685,8 @@ export const frLearn: LearnBook = {
         'More current makes a stronger magnet. Swap the wires, and its north (N) and south (S) ends swap too.',
         'The coil has only a little resistance, so it takes a lot of current and gets hot if you give it too much.',
       ],
-      like: 'It is like a magnet with an on and off switch.',
-      fact: 'Giant electromagnets in scrapyards lift whole cars, then drop them when the power is turned off.',
+      like: 'C’est comme un aimant doté d’un interrupteur marche-arrêt.',
+      fact: 'Les énormes électroaimants des casses automobiles soulèvent des voitures entières, puis les relâchent lorsque l’alimentation est coupée.',
     },
     regulator: {
       about: [
@@ -694,8 +694,8 @@ export const frLearn: LearnBook = {
         'Join IN to + (7 to 12 V) and GND to −, and take 5 V from OUT. It needs about 2 V more on IN than it gives out.',
         'The extra volts turn into heat. With a big current it gets hot, so real ones often sit on a metal heatsink.',
       ],
-      like: 'It is like a dam on a river: however much water arrives, the same calm amount flows out.',
-      fact: 'The 7805 is one of the most used chips ever. The “05” in its name means 5 volts.',
+      like: 'C’est comme un barrage sur une rivière : quelle que soit la quantité d’eau entrante, le débit sortant reste constant.',
+      fact: 'Le 7805 est l’un des circuits intégrés les plus utilisés. Le nombre « 05 » dans sa référence indique une tension de sortie de 5 volts.',
     },
     notGate: {
       about: [
@@ -703,8 +703,8 @@ export const frLearn: LearnBook = {
         'Logic chips need power on + and −. An input counts as on when it has more than half of the supply voltage.',
         'An input that is not joined to anything counts as off.',
       ],
-      like: 'It is like a friend who always says the opposite: you say “yes”, they say “no”.',
-      fact: 'Computers have billions of tiny gates like this inside, each switching billions of times a second.',
+      like: 'C’est comme un ami qui répond toujours le contraire : vous dites « oui », il dit « non ».',
+      fact: 'Les ordinateurs contiennent des milliards de petites portes logiques de ce type, chacune commutant des milliards de fois par seconde.',
     },
     andGate: {
       about: [
@@ -712,8 +712,8 @@ export const frLearn: LearnBook = {
         'Join two switches from + to A and B. Only when both switches are on does the LED on Y light up.',
         'Like every logic chip, it needs power on + and −.',
       ],
-      like: 'It is like a door with two locks: you need both keys to open it.',
-      fact: 'A washing machine uses AND: it only starts when the door is shut AND you press start.',
+      like: 'C’est comme une porte équipée de deux serrures : il faut les deux clés pour l’ouvrir.',
+      fact: 'Un lave-linge utilise une porte ET : il ne démarre que si la porte est fermée ET si vous appuyez sur démarrer.',
     },
     orGate: {
       about: [
@@ -721,8 +721,8 @@ export const frLearn: LearnBook = {
         'Join two buttons from + to A and B: pressing either one lights the LED on Y.',
         'Like every logic chip, it needs power on + and −.',
       ],
-      like: 'It is like a house with two doorbells, front and back: either one rings the bell.',
-      fact: 'The light inside a car uses OR: it turns on when any door is open.',
+      like: 'C’est comme une maison avec deux sonnettes, à l’avant et à l’arrière : l’une ou l’autre peut faire retentir la sonnette.',
+      fact: 'L’éclairage intérieur d’une voiture utilise une porte OU : il s’allume dès qu’une porte est ouverte.',
     },
     xorGate: {
       about: [
@@ -730,8 +730,8 @@ export const frLearn: LearnBook = {
         'If both are on, or both are off, Y stays off.',
         'Like every logic chip, it needs power on + and −.',
       ],
-      like: 'It is like the light switches at the top and bottom of the stairs: flip either one to change the light.',
-      fact: 'Computers use XOR gates to add numbers together.',
+      like: 'C’est comme les interrupteurs situés en haut et en bas d’un escalier : actionnez l’un ou l’autre pour changer l’état de la lumière.',
+      fact: 'Les ordinateurs utilisent des portes XOR pour effectuer des additions.',
     },
     timer555: {
       about: [
@@ -739,8 +739,8 @@ export const frLearn: LearnBook = {
         'Give it power: at least 4.5 V on + and −. Then join an LED with a resistor to OUT, and pick slow, medium or fast.',
         'Its OUT pin can give up to 200 mA, enough for a buzzer or a small lamp.',
       ],
-      like: 'It is like a little drummer who keeps the beat without anyone telling them to.',
-      fact: 'The 555 was first made in 1971 and is still made today. Billions of them have been built!',
+      like: 'C’est comme un petit batteur qui garde le rythme sans qu’on ait besoin de lui donner des instructions.',
+      fact: 'Le circuit 555 a été créé en 1971 et il est toujours fabriqué aujourd’hui. Des milliards d’exemplaires ont été produits !',
     },
     oscilloscope: {
       about: [
@@ -748,8 +748,8 @@ export const frLearn: LearnBook = {
         'Join + to the spot you want to watch, and − to the battery −. It only listens, so it does not change your circuit.',
         'Each box on the screen is one step of volts up or down. The number in the corner tells you how many volts.',
       ],
-      like: 'It is like the heart monitor in a hospital, but for electricity.',
-      fact: 'Engineers use oscilloscopes to see signals that change millions of times a second, much too fast for our eyes.',
+      like: 'C’est comme un moniteur cardiaque d’hôpital, mais pour les signaux électriques.',
+      fact: 'Les ingénieurs utilisent des oscilloscopes pour observer des signaux qui changent des millions de fois par seconde, bien trop rapidement pour nos yeux.',
     },
     zener: {
       about: [
@@ -757,8 +757,8 @@ export const frLearn: LearnBook = {
         'Above 5.1 V it lets just enough through to hold the volts there. So a resistor and a Zener turn 9 V or 12 V into a steady 5.1 V.',
         'Always put a resistor before it. Without one, too much current flows and it burns out.',
       ],
-      like: 'It is like the overflow hole in a bathtub: the water can never get higher than the hole.',
-      fact: 'Zener diodes are named after Clarence Zener, the scientist who explained how they work.',
+      like: 'C’est comme le trop-plein d’une baignoire : l’eau ne peut pas dépasser le niveau de l’orifice.',
+      fact: 'Les diodes Zener portent le nom de Clarence Zener, le scientifique qui a expliqué leur fonctionnement.',
     },
     pnp: {
       about: [
@@ -766,8 +766,8 @@ export const frLearn: LearnBook = {
         'It turns on when a small current flows out of B (base), toward − through a resistor. Then a big current flows from E to C.',
         'So the NPN switches the − side of a part, and the PNP switches the + side.',
       ],
-      like: 'It is like a tap that opens when you pull the handle down instead of pushing it up.',
-      fact: 'Many circuits use an NPN and a PNP as a pair, one pushing and one pulling, like two kids on a seesaw.',
+      like: 'C’est comme un robinet qui s’ouvre lorsque vous abaissez la poignée au lieu de la relever.',
+      fact: 'De nombreux circuits utilisent un transistor NPN et un PNP en paire : l’un pousse et l’autre tire, comme deux enfants sur une balançoire.',
     },
     mosfet: {
       about: [
@@ -775,8 +775,8 @@ export const frLearn: LearnBook = {
         'The gate is like a tiny capacitor: it takes almost no current, so a board pin can switch a big motor with it.',
         'With only 2 or 3 V on G it is half on. Then it gets hot, so give G enough volts.',
       ],
-      like: 'It is like a garden hose with a squeeze clip: press the clip a little, and water flows; press it all the way, and it gushes.',
-      fact: 'A computer chip has billions of tiny MOSFETs inside. They are the most made thing in the whole world!',
+      like: 'C’est comme un tuyau d’arrosage muni d’une pince : appuyez légèrement et l’eau coule ; appuyez complètement et le débit devient très important.',
+      fact: 'Une puce informatique contient des milliards de minuscules MOSFET. Ce sont parmi les composants les plus fabriqués au monde !',
     },
     optocoupler: {
       about: [
@@ -784,7 +784,7 @@ export const frLearn: LearnBook = {
         'The two sides are joined only by light, never by a wire. So one circuit can switch another with no electric path between them.',
         'Its LED needs a resistor, just like any LED.',
       ],
-      like: 'It is like flashing a torch at a friend across the street to tell them to start.',
+      like: 'C’est comme faire un signal lumineux avec une lampe torche à un ami de l’autre côté de la rue pour lui dire de commencer.',
       fact: 'Optocouplers keep people safe inside chargers: the high voltage from the wall never touches the part you can hold.',
     },
     laser: {
