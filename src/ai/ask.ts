@@ -30,9 +30,9 @@ import { useAiChat, type ChatTurn } from './store'
 const controllers = new Map<string, AbortController>()
 const turnId = () => crypto.randomUUID().slice(0, 8)
 
-const langOf = (lang: string | undefined): Lang => (lang === 'fa' || lang === 'ar' ? lang : 'en')
+const langOf = (lang: string | undefined): Lang => (lang === 'ar' || lang === 'fr' ? lang : 'en')
 
-/** A part's name in the app's language, with its colour: "ال‌ای‌دی قرمز". */
+/** A part's name in the app's language, with its colour. */
 export function localPartName(lang: Lang, data: PartData): string {
   const t = DICTIONARIES[lang]
   const name = t.parts[data.type]?.name ?? data.type
