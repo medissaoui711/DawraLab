@@ -1,6 +1,6 @@
-# Circuit Lab: developer notes
+# DawraLab: developer notes
 
-How to run, publish and change Circuit Lab. For what the app does, see the [README](../README.md).
+How to run, publish and change DawraLab. For what the app does, see the [README](../README.md).
 
 ## Getting started
 
@@ -13,15 +13,15 @@ npm run build    # type-check + production build
 
 Requires Node.js 22.12 or later (the Animate UI CLI needs it).
 
-## Publishing (circuitlab.app)
+## Publishing (github.com/medissaoui711/DawraLab)
 
 Every push to `main` runs [`.github/workflows/deploy.yml`](../.github/workflows/deploy.yml): it installs, type-checks, builds, runs all tests and publishes `dist/` to GitHub Pages. `public/CNAME` holds the domain.
 
 One-time setup:
 
-- **GitHub:** Settings → Pages → Source: **GitHub Actions**, custom domain `circuitlab.app`, then **Enforce HTTPS** once the certificate is ready.
+- **GitHub:** Settings → Pages → Source: **GitHub Actions**, custom domain `github.com/medissaoui711/DawraLab`, then **Enforce HTTPS** once the certificate is ready.
 - **DNS** at the domain registrar:
-  - `A` records for `circuitlab.app` → `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
+  - `A` records for `github.com/medissaoui711/DawraLab` → `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
   - `AAAA` records → `2606:50c0:8000::153`, `2606:50c0:8001::153`, `2606:50c0:8002::153`, `2606:50c0:8003::153`
   - `CNAME` for `www` → `milad-raeisi.github.io`
 - **Recommended:** verify the domain under your GitHub profile → Settings → Pages, so no one else can claim it.
@@ -34,7 +34,7 @@ One-time setup:
 
 How it works: `src/ai/plan.ts` follows the wires from each pin (through resistors, switches and transistors) to the part it drives, reads the sensor on `IN`, and sends that, the rules and the chat so far to `POST /api/chat` with a JSON schema (`src/ai/ollama.ts`). The model may only answer with a list of pin programs the simulator already has (on, blink, fade, follow the sensor …); the app checks every one before it sets the pins, so the simulation stays the same as when a child picks the programs by hand. The details panel then shows which pins changed and the Arduino code for the new program. The Ollama address and the model are saved in the browser (`circuit-lab:ai`), with each board's chat.
 
-The dev server (`localhost:5173`) can call Ollama directly, because Ollama allows `localhost` pages by default. A copy of Circuit Lab on a **website** has to be allowed first: quit Ollama and start it with that site's address, for example
+The dev server (`localhost:5173`) can call Ollama directly, because Ollama allows `localhost` pages by default. A copy of DawraLab on a **website** has to be allowed first: quit Ollama and start it with that site's address, for example
 
 ```bash
 OLLAMA_ORIGINS="https://your-site.example" ollama serve
