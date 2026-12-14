@@ -1,5 +1,6 @@
 import { create } from 'zustand'
 import { persist } from 'zustand/middleware'
+import { dawraStorage } from '@/store/dawraStorage'
 import type { WireColor } from '@/circuit/types'
 import type { Lang } from '@/i18n'
 
@@ -37,6 +38,6 @@ export const useSettings = create<SettingsState>()(
         set((s) => (s.completed.includes(id) ? s : { completed: [...s.completed, id] })),
       resetMissions: () => set({ completed: [] }),
     }),
-    { name: 'dawralab:settings', version: 2 },
+    { name: 'dawralab:settings', version: 2, storage: dawraStorage },
   ),
 )

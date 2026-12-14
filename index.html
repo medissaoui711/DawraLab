@@ -40,7 +40,7 @@
     <script>
       // Apply the saved theme and language before the app renders (no flash).
       try {
-        var saved = JSON.parse(localStorage.getItem('dawralab:settings') || '{}').state || {}
+        var settingsRaw = localStorage.getItem('dawralab:settings')\n        if (!settingsRaw) {\n          settingsRaw = localStorage.getItem('circuit-lab:settings')\n          if (settingsRaw) localStorage.setItem('dawralab:settings', settingsRaw)\n        }\n        var saved = JSON.parse(settingsRaw || '{}').state || {}
         var root = document.documentElement
         if (saved.theme === 'dark') root.classList.add('dark')
         if (saved.lang === 'ar' || saved.lang === 'en' || saved.lang === 'fr') {
