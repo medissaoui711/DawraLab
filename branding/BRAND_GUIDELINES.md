@@ -163,11 +163,12 @@ The palette is designed around deep olive green, warm sand, and restrained matte
 
 ### Typeface choices
 
-- **Latin:** Inter (SIL Open Font License 1.1). Use for Latin UI, numerals, technical labels and English documentation.
-- **Arabic:** Noto Sans Arabic (SIL Open Font License 1.1). Use for Arabic UI, headings, body text and Arabic numerals when the locale requests them.
-- **Fallbacks:** `Inter, "Noto Sans Arabic", system-ui, sans-serif` for mixed text; for Arabic-first contexts, `"Noto Sans Arabic", Inter, system-ui, sans-serif`.
+- **Latin (current implementation):** Geist Variable, loaded locally through `@fontsource-variable/geist` and imported by `src/index.css`.
+- **Arabic (current implementation):** the CSS requests Noto Sans Arabic and falls back to Tahoma and generic sans-serif. A Noto Sans Arabic font package or font binary is not currently declared in `package.json`; actual rendering therefore depends on font availability on the user's device.
+- **Design-system requirement:** select and bundle a licensed Arabic font if consistent cross-device Arabic typography is required. Preserve its upstream license and notices with the shipped font assets.
+- **Fallbacks in the current CSS:** `'Geist Variable', sans-serif` for Latin and `'Noto Sans Arabic', 'Tahoma', sans-serif` for Arabic.
 
-Do not fetch fonts from an external CDN at runtime as a required dependency. If fonts are self-hosted in a later implementation, include the exact upstream OFL license and notices with the font files. Font availability and font assets are not changed in this phase.
+The implementation currently uses Geist Variable rather than the previously proposed Inter. This section records the observed implementation and the remaining Arabic font-delivery gap; it does not claim a final typographic approval.
 
 ### Type scale
 
