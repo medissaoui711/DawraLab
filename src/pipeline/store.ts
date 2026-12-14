@@ -1,5 +1,6 @@
 import { create } from 'zustand'
 import { persist } from 'zustand/middleware'
+import { dawraStorage } from '@/store/dawraStorage'
 import { exampleById, EXAMPLES, type ExampleId } from './examples'
 import { parseWorkflow } from './parse'
 import {
@@ -245,7 +246,8 @@ export const useLab = create<LabState>()(
       }
     },
     {
-      name: 'circuit-lab:pipelines',
+      name: 'dawralab:pipelines',
+      storage: dawraStorage,
       version: 1,
       // the workflow on the board, the reader's own YAML and the speed; every visit starts a fresh run
       partialize: (s) => ({ exampleId: s.exampleId, custom: s.custom, speed: s.speed }),

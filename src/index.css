@@ -2,7 +2,6 @@
 @import "tw-animate-css";
 @import "shadcn/tailwind.css";
 @import "@fontsource-variable/geist";
-@import "@fontsource-variable/vazirmatn";
 @import "@xyflow/react/dist/style.css" layer(base);
 
 /* the agent skill folder holds large script files with no app classes in them */
@@ -54,74 +53,73 @@
 }
 
 :root {
-    /* the logo's two colours: bulb red for actions, filament orange for focus and highlights;
-       the greys lean warm so they sit with both */
-    --background: oklch(0.993 0.003 80);
-    --foreground: oklch(0.2 0.015 40);
-    --card: oklch(1 0 0);
-    --card-foreground: oklch(0.2 0.015 40);
-    --popover: oklch(1 0 0);
-    --popover-foreground: oklch(0.2 0.015 40);
-    --primary: oklch(0.581 0.238 29.2);
-    --primary-foreground: oklch(0.99 0 0);
-    --secondary: oklch(0.962 0.012 75);
-    --secondary-foreground: oklch(0.3 0.04 45);
-    --muted: oklch(0.962 0.007 75);
-    --muted-foreground: oklch(0.5 0.02 50);
-    --accent: oklch(0.96 0.035 80);
-    --accent-foreground: oklch(0.32 0.07 50);
+    /* DawraLab identity: deep olive, sand, matte gold and warm neutral text. */
+    --background: #0F140F;
+    --foreground: #F5F0E6;
+    --card: #171F16;
+    --card-foreground: #F5F0E6;
+    --popover: #171F16;
+    --popover-foreground: #F5F0E6;
+    --primary: #C9A227;
+    --primary-foreground: #0F140F;
+    --secondary: #E8DCC3;
+    --secondary-foreground: #1A2E1A;
+    --muted: #222A20;
+    --muted-foreground: #B8B09A;
+    --accent: #1A2E1A;
+    --accent-foreground: #F5F0E6;
     --destructive: oklch(0.577 0.245 27.325);
-    --border: oklch(0.915 0.01 70);
-    --input: oklch(0.9 0.012 70);
-    --ring: oklch(0.787 0.164 78.1);
+    --border: #394536;
+    --input: #394536;
+    --ring: #C9A227;
     --chart-1: oklch(0.87 0 0);
     --chart-2: oklch(0.556 0 0);
     --chart-3: oklch(0.439 0 0);
     --chart-4: oklch(0.371 0 0);
     --chart-5: oklch(0.269 0 0);
     --radius: 0.375rem;
-    --sidebar: oklch(0.993 0.003 80);
-    --sidebar-foreground: oklch(0.2 0.015 40);
-    --sidebar-primary: oklch(0.581 0.238 29.2);
-    --sidebar-primary-foreground: oklch(0.99 0 0);
-    --sidebar-accent: oklch(0.96 0.03 80);
-    --sidebar-accent-foreground: oklch(0.2 0.015 40);
-    --sidebar-border: oklch(0.915 0.01 70);
-    --sidebar-ring: oklch(0.787 0.164 78.1);
+    --sidebar: #111811;
+    --sidebar-foreground: #F5F0E6;
+    --sidebar-primary: #C9A227;
+    --sidebar-primary-foreground: #0F140F;
+    --sidebar-accent: #1A2E1A;
+    --sidebar-accent-foreground: #F5F0E6;
+    --sidebar-border: #394536;
+    --sidebar-ring: #C9A227;
 }
 
 .dark {
-    --background: oklch(0.175 0.012 45);
-    --foreground: oklch(0.96 0.008 80);
-    --card: oklch(0.22 0.014 45);
-    --card-foreground: oklch(0.96 0.008 80);
-    --popover: oklch(0.22 0.016 45);
-    --popover-foreground: oklch(0.96 0.008 80);
-    --primary: oklch(0.6 0.235 29);
-    --primary-foreground: oklch(0.99 0 0);
-    --secondary: oklch(0.26 0.016 45);
-    --secondary-foreground: oklch(0.96 0.008 80);
-    --muted: oklch(0.25 0.014 45);
-    --muted-foreground: oklch(0.72 0.02 70);
-    --accent: oklch(0.3 0.04 55);
-    --accent-foreground: oklch(0.96 0.008 80);
+    --background: #0F140F;
+    --foreground: #F5F0E6;
+    --card: #171F16;
+    --card-foreground: #F5F0E6;
+    --popover: #171F16;
+    --popover-foreground: #F5F0E6;
+    --primary: #C9A227;
+    --primary-foreground: #0F140F;
+    --secondary: #E8DCC3;
+    --secondary-foreground: #1A2E1A;
+    --muted: #222A20;
+    --muted-foreground: #B8B09A;
+    --accent: #1A2E1A;
+    --accent-foreground: #F5F0E6;
     --destructive: oklch(0.704 0.191 22.216);
-    --border: oklch(1 0 0 / 9%);
-    --input: oklch(1 0 0 / 14%);
-    --ring: oklch(0.79 0.16 78);
+    --border: #394536;
+    --input: #394536;
+    --ring: #C9A227;
     --chart-1: oklch(0.87 0 0);
     --chart-2: oklch(0.556 0 0);
     --chart-3: oklch(0.439 0 0);
     --chart-4: oklch(0.371 0 0);
     --chart-5: oklch(0.269 0 0);
-    --sidebar: oklch(0.175 0.012 45);
-    --sidebar-foreground: oklch(0.985 0 0);
-    --sidebar-primary: oklch(0.6 0.235 29);
-    --sidebar-primary-foreground: oklch(0.99 0 0);
-    --sidebar-accent: oklch(0.27 0.03 55);
-    --sidebar-accent-foreground: oklch(0.985 0 0);
-    --sidebar-border: oklch(1 0 0 / 10%);
-    --sidebar-ring: oklch(0.79 0.16 78);
+    --sidebar: #111811;
+    --sidebar-foreground: #F5F0E6;
+    --sidebar-primary: #C9A227;
+    --sidebar-primary-foreground: #0F140F;
+    --sidebar-accent: #1A2E1A;
+    --sidebar-accent-foreground: #F5F0E6;
+    --sidebar-border: #394536;
+    --sidebar-ring: #C9A227;
 }
 
 @layer base {
@@ -145,20 +143,19 @@
     background: color-mix(in oklch, var(--primary) 22%, transparent);
     }
 }
-/* ───────────────────────── Circuit Lab ───────────────────────── */
+/* ───────────────────────── DawraLab ───────────────────────── */
 
 :root {
-  /* Geist has no Arabic letters, so Persian and Arabic words inside English
-   * text (like the language menu) fall through to Vazirmatn, not a system font */
-  --app-font: 'Geist Variable', 'Vazirmatn Variable', sans-serif;
-  --board-bg: oklch(0.962 0.008 75);
+  /* Geist handles Latin scripts; Arabic uses the dedicated Arabic-capable face below. */
+  --app-font: 'Geist Variable', sans-serif;
+  --board-bg: #0F140F;
   --board-dots: oklch(0.55 0.03 60 / 0.26);
   --wire-outline: oklch(0.25 0.02 50 / 0.5);
   --terminal-ring: oklch(0.45 0.02 50);
-  --stage-bg: oklch(0.975 0.006 75);
-  --stage-line: oklch(0.3 0.03 50 / 0.07);
-  --stage-hole: oklch(0.3 0.03 50 / 0.11);
-  --card-highlight: oklch(1 0 0 / 0.9);
+  --stage-bg: #151E15;
+  --stage-line: #394536;
+  --stage-hole: #59634D;
+  --card-highlight: rgba(245, 240, 230, 0.08);
   --shadow-card:
     0 1px 2px oklch(0.25 0.03 40 / 0.06),
     0 8px 20px -10px oklch(0.25 0.03 40 / 0.22);
@@ -167,17 +164,14 @@
     0 12px 32px -12px oklch(0.25 0.03 40 / 0.28);
 }
 
-html[lang='fa'],
 html[lang='ar'] {
-  --app-font: 'Vazirmatn Variable', 'Geist Variable', sans-serif;
+  --app-font: 'Noto Sans Arabic', 'Tahoma', sans-serif;
 }
 
-/* any Persian or Arabic snippet, whatever the page language
- * (in the base layer, so utilities like font-mono still win) */
+/* Arabic interface typography, without changing Latin-script content. */
 @layer base {
-  [lang='fa'],
   [lang='ar'] {
-    font-family: 'Vazirmatn Variable', 'Geist Variable', sans-serif;
+    font-family: 'Noto Sans Arabic', 'Tahoma', sans-serif;
   }
 }
 
@@ -2252,3 +2246,7 @@ html[lang='ar'] {
   image-rendering: auto;
   background: var(--stage-bg);
 }
+
+/* Script-specific typography: Arabic is RTL; Latin scripts remain LTR. */
+html[lang="ar"], html[lang="ar"] body { font-family: 'Noto Sans Arabic', 'Tahoma', sans-serif; }
+html[lang="en"], html[lang="fr"], html[lang="en"] body, html[lang="fr"] body { font-family: 'Geist Variable', sans-serif; }

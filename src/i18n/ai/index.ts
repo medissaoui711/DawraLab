@@ -2,12 +2,12 @@ import { useI18n, type Lang } from '@/i18n'
 import { useSettings } from '@/store/settings'
 import { arAi } from './ar'
 import { enAi } from './en'
-import { faAi } from './fa'
+import { frAi } from './fr'
 import type { AiBook } from './types'
 
 export type { AiBook }
 
-const BOOKS: Record<Lang, AiBook> = { en: enAi, fa: faAi, ar: arAi }
+const BOOKS: Record<Lang, AiBook> = { ar: arAi, en: enAi, fr: frAi }
 
 /** The AI board's words in the current language. */
 export function useAiBook(): AiBook {

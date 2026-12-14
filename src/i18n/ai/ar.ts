@@ -56,7 +56,7 @@ export const arAi: AiBook = {
       { text: 'نزّل واحدًا (حجمه كبير، فيأخذ بعض الوقت):', command: `ollama pull ${SUGGESTED_MODEL}` },
       { text: 'ثم اضغط «حاول مجددًا».' },
     ],
-    websiteNote: 'هل تفتح مختبر الدوائر من موقع على الإنترنت؟ يجب أن يسمح Ollama لذلك الموقع أولًا.',
+    websiteNote: 'هل تفتح DawraLab من موقع على الإنترنت؟ يجب أن يسمح Ollama لذلك الموقع أولًا.',
     copy: 'نسخ',
     copied: 'نُسخ',
   },

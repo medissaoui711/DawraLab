@@ -429,7 +429,7 @@ export type Dictionary = {
 
 /** English: the default language. Short, everyday words a young child can read. */
 export const en: Dictionary = {
-  app: { title: 'Circuit Lab', subtitle: 'Build it. Light it up!' },
+  app: { title: 'DawraLab', subtitle: 'A 3D circuit and robotics laboratory' },
   parts: {
     battery: {
       name: 'Battery',
@@ -1510,7 +1510,7 @@ export const en: Dictionary = {
     signal: 'S reads',
     noPower: 'No power',
     samples: {
-      lcd: 'Hello, world!\nI built this!\nCircuit Lab\nHave a nice day',
+      lcd: 'Hello, world!\nI built this!\nDawraLab\nHave a nice day',
       oled: 'Hello!',
       tft: 'Hello, world!',
       matrix: 'Welcome!\nGold 18K • Best price today',

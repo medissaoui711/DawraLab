@@ -8,7 +8,7 @@ export const arPipeline: PipelineBook = {
   list: (items) => (items.length <= 1 ? (items[0] ?? '') : `${items.slice(0, -1).join('، ')} و${items.at(-1)}`),
   examples: {
     circuitlab: {
-      name: 'Circuit Lab: فحص، إصدار، نشر',
+      name: 'DawraLab: فحص، إصدار، نشر',
       description: 'سير العمل الحقيقي الذي يُنشر به هذا الموقع',
     },
     node: { name: 'CI لـ Node.js', description: 'فحص الشيفرة ومصفوفة اختبارات معًا، ثم بناء واحد' },

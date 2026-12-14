@@ -33,7 +33,7 @@ export const enPower: PowerBook = {
       ac: {
         title: 'Alternating current',
         law: 'V_peak = √2 · V_rms · T = 1 / f',
-        text: 'Mains voltage swings back and forth like a sine wave, 50 times a second in Iran and Europe (60 in the Americas). "230 V" is its RMS value, the DC voltage that would heat a heater the same; the wave actually peaks at about 325 V.',
+        text: 'Mains voltage swings back and forth like a sine wave, 50 times a second in many countries (60 in North America and some other regions). "230 V" is its RMS value, the DC voltage that would heat a heater the same; the wave actually peaks at about 325 V.',
         why: 'AC won over DC because transformers can raise and lower it easily; today very long or undersea links use high-voltage DC (HVDC) again.',
       },
       generator: {

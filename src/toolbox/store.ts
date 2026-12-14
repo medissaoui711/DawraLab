@@ -1,5 +1,6 @@
 import { create } from 'zustand'
 import { persist } from 'zustand/middleware'
+import { dawraStorage } from '@/store/dawraStorage'
 import { TOOL_IDS, type ToolId } from './catalog'
 import type { RoundQuestion } from './quiz'
 
@@ -95,7 +96,8 @@ export const useToolbox = create<ToolboxState>()(
       nextQuestion: () => set((s) => (s.round && s.picks.length > s.at ? { at: s.at + 1 } : {})),
     }),
     {
-      name: 'circuit-lab:toolbox',
+      name: 'dawralab:toolbox',
+      storage: dawraStorage,
       version: 1,
       // only what the child did is kept; the box always opens closed
       partialize: (s) => ({ seen: s.seen, kit: s.kit, best: s.best }),

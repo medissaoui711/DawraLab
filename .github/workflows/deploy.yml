@@ -1,10 +1,10 @@
-# LEGACY Circuit Lab release workflow.
+# LEGACY DawraLab GitHub Pages release workflow.
 #
 # Automatic execution on pushes to main is intentionally disabled. The
-# legacy release/publish targets have not been reconfigured for DawraLab.
+# the legacy GitHub Pages workflow has not been approved as DawraLab's production deployment path.
 # Manual workflow_dispatch remains available only for an explicitly reviewed
 # and authorized operation; do not run it as part of the DawraLab workflow.
-name: Legacy Circuit Lab release (manual only)
+name: Legacy DawraLab GitHub Pages release (manual only)
 
 on:
   workflow_dispatch:
@@ -92,15 +92,15 @@ jobs:
               echo
               git log --no-merges --pretty='- %s' "$previous..HEAD"
             else
-              echo "The first public release of Circuit Lab: a circuit simulator for kids in English, Persian and Arabic."
+              echo "The first public release of DawraLab, an interactive circuit and robotics laboratory in Arabic, English and French."
             fi
             echo
-            echo "Live at https://circuitlab.app"
+
           } > notes.md
-          gh release create "$VERSION" --target "$GITHUB_SHA" --title "Circuit Lab $VERSION" --notes-file notes.md
+          gh release create "$VERSION" --target "$GITHUB_SHA" --title "DawraLab $VERSION" --notes-file notes.md
 
   publish:
-    name: Publish to circuitlab.app
+    name: Publish to GitHub Pages (legacy)
     needs: check
     if: needs.check.outputs.new == 'true' || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest

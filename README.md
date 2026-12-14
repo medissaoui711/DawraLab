@@ -1,18 +1,17 @@
 <p align="center">
-  <a href="https://circuitlab.app"><img src="public/logo.svg" width="96" alt="Circuit Lab logo: a red light bulb with an orange filament"></a>
+  <a href="https://github.com/medissaoui711/DawraLab"><img src="public/logo.svg" width="96" alt="DawraLab circuit-node-wave emblem"></a>
 </p>
 
-<h1 align="center">Circuit Lab</h1>
+<h1 align="center">DawraLab</h1>
 
 <p align="center">
-  <b>A 3D circuit simulator for kids that runs in the browser.</b><br>
+  <b>A browser-based 3D laboratory for electrical circuits and robotics.</b><br>
   Drag parts onto the board, join them with wires and watch lamps glow, motors spin and screens light up.<br>
   Then tell the AI board what to do, in plain words.
 </p>
 
 <p align="center">
-  <a href="https://circuitlab.app"><img src="https://img.shields.io/badge/%E2%96%B6%EF%B8%8E%20Live%20demo-circuitlab.app-e11d48?style=for-the-badge" alt="Open the live demo at circuitlab.app"></a>
-  <a href="https://github.com/circuitlab-app/circuitlab"><img src="https://img.shields.io/github/stars/circuitlab-app/circuitlab?style=for-the-badge&logo=github&label=Star%20on%20GitHub&color=24292f" alt="Star Circuit Lab on GitHub"></a>
+  <a href="https://github.com/medissaoui711/DawraLab"><img src="https://img.shields.io/github/stars/medissaoui711/DawraLab?style=for-the-badge&logo=github&label=Star%20on%20GitHub&color=24292f" alt="Star DawraLab on GitHub"></a>
 </p>
 
 <p align="center">
@@ -20,16 +19,16 @@
 </p>
 
 <p align="center">
-  <b>English</b> · <a href="README.fa.md">فارسی</a> · <a href="README.ar.md">العربية</a>
+  <b>English</b> · <a href="README.fr.md">Français</a> · <a href="README.ar.md">العربية</a>
 </p>
 
 <p align="center">
-  <a href="https://circuitlab.app"><img src="docs/images/demo.gif" width="900" alt="Building a circuit in Circuit Lab: an AI board, a resistor and an LED are dragged onto the board and wired up, then the AI board is asked to make the light fade in and out, and it does"></a>
+  <a href="https://github.com/medissaoui711/DawraLab"><img src="docs/images/demo.gif" width="900" alt="Building a circuit in DawraLab: an AI board, a resistor and an LED are dragged onto the board and wired up, then the AI board is asked to make the light fade in and out, and it does"></a>
   <br>
   <sub>Build a circuit, then ask the AI board: “Make the light fade in and out slowly.” (The local model's thinking time is cut from the clip.)</sub>
 </p>
 
-## Why kids love it
+## Explore the laboratory
 
 <table>
   <tr>
@@ -51,9 +50,9 @@
       Arduino, ESP32, Raspberry Pi, micro:bit, bare AVR chips, a car ECU and a factory PLC. Each one shows the real code for what you chose: Arduino C++, AVR C, MicroPython, Python or PLC Structured Text.
     </td>
     <td width="50%" valign="top">
-      <a href="docs/images/persian.jpg"><img src="docs/images/persian.jpg" alt="Circuit Lab in Persian, with the whole app mirrored right to left"></a>
-      <b>English, فارسی and العربية</b><br>
-      Every word in all three languages. In Persian and Arabic the whole app mirrors right to left, with a font made for each script.
+      <a href="docs/images/lesson.jpg"><img src="docs/images/lesson.jpg" alt="DawraLab in French, with the whole app mirrored right to left"></a>
+      <b>English, French and Arabic</b><br>
+      The interface offers Arabic, English and French language options. In Arabic only the whole app mirrors right to left, with Arabic-only right-to-left layout.
     </td>
   </tr>
 </table>
@@ -143,15 +142,12 @@
 
 </details>
 
-## Three languages, every word
+## Three languages
 
-Circuit Lab is built in **English, Persian and Arabic** from the ground up, so a child in Tehran, Muscat or London gets the same app in their own words.
+DawraLab offers Arabic, English and French language options. Arabic is the default language and the only RTL locale; English and French use LTR.
 
-- **Everything in all three:** the board, all 111 parts and their lessons, 213 example projects, 15 missions, the Toolbox and its quiz, and every tip and warning.
-- **Real right-to-left:** in Persian and Arabic the whole app mirrors, from the panels and menus to the sliders and arrow keys, while formulas like V = A × Ω still read correctly.
-- **A font made for each script,** and Persian digits where Persian children expect them.
-- **Search that understands you:** Arabic and Persian spellings of the same letter (ي / ی, ك / ک) find the same thing.
-- **An AI that speaks your language:** the AI board understands requests in any of the three and answers in the app's language.
+- **Language selection:** choose Arabic, English or French from the application toolbar.
+- **Real right-to-left:** in Arabic only the whole app mirrors, from the panels and menus to the sliders and arrow keys, while formulas like V = A × Ω still read correctly.
 
 ## Talk to the AI board
 
@@ -159,23 +155,23 @@ The AI board uses a language model that runs on your own computer with [Ollama](
 
 1. Install Ollama from [ollama.com](https://ollama.com) and open it.
 2. Download a model once, for example `ollama pull gemma3:4b`.
-3. In Circuit Lab, add an AI board (or open an example from the **Talk to AI** shelf) and press **Ask** on its card.
+3. In DawraLab, add an AI board (or open an example from the **Talk to AI** shelf) and press **Ask** on its card.
 
 If something is missing, the AI panel shows simple steps to fix it.
 
-## Use it anywhere
+## Access and installation
 
-- **Online** at [circuitlab.app](https://circuitlab.app), on a computer, tablet or phone.
-- **Install it** like an app from the browser's menu ("Install" or "Add to Home Screen").
-- **Works offline** after the first visit, and the board is saved automatically.
+- **Source code:** browse the [DawraLab GitHub repository](https://github.com/medissaoui711/DawraLab).
+- **Public demo:** no public application URL is currently configured in this repository; the GitHub link above is the source repository, not a hosted demo.
+- **PWA and offline support:** the manifest and service worker are included, but installation and offline behavior still require verification on an approved deployed build.
 
 ## Run it on your computer
 
 You need [Node.js](https://nodejs.org) 22.12 or later.
 
 ```bash
-git clone https://github.com/circuitlab-app/circuitlab.git
-cd circuitlab
+git clone https://github.com/medissaoui711/DawraLab.git
+cd DawraLab
 npm install
 npm run dev      # opens on http://localhost:5173
 ```
@@ -193,12 +189,12 @@ Built with React 19, TypeScript, Vite, React Flow, three.js (React Three Fiber),
 
 Ideas, bug reports and pull requests are welcome.
 
-- **Found a bug or have an idea?** [Open an issue](https://github.com/circuitlab-app/circuitlab/issues), with a screenshot if you can.
+- **Found a bug or have an idea?** [Open an issue](https://github.com/medissaoui711/DawraLab/issues), with a screenshot if you can.
 - **Want to add something?** [Adding things](docs/DEVELOPMENT.md#adding-things) lists the steps for a new part or a new language. Example projects live in `src/circuit/presets.ts`.
-- **Before a pull request,** run `npm test`, `npm run lint` and `npm run build`, and add any new words to all three dictionaries in `src/i18n/` (English, Persian and Arabic).
+- **Before a pull request,** run `npm test`, `npm run lint` and `npm run build`, and add any new words to all three dictionaries in `src/i18n/` (English, Arabic and French).
 
-If Circuit Lab helps a child you know, a ⭐ on GitHub helps other people find it.
+If DawraLab helps a child you know, a ⭐ on GitHub helps other people find it.
 
 ## About
 
-Circuit Lab is a product of **SBC** · [sbc.om](https://sbc.om) · released under the [MIT License](LICENSE).
+DawraLab is an independently redesigned project · released under the [MIT License](LICENSE).

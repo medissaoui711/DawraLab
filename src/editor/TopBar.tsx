@@ -1,6 +1,7 @@
 import { Ellipsis } from 'lucide-react'
 import { useState, type ReactNode } from 'react'
 import { LiquidButton } from '@/components/animate-ui/buttons/liquid'
+import { AboutDialog } from '@/components/AboutDialog'
 import { ThemeTogglerButton, ThemeTogglerButtonIcon } from '@/components/animate-ui/buttons/theme-toggler'
 import { Globe } from '@/components/animate-ui/icons/globe'
 import { Moon } from '@/components/animate-ui/icons/moon'
@@ -299,6 +300,7 @@ export function TopBar() {
           onClear={() => setPending({ kind: 'clear' })}
           onHelp={() => setHelpOpen(true)}
         />
+        <AboutDialog />
         <HelpDialog open={helpOpen} onOpenChange={setHelpOpen} withTrigger={false} />
       </div>
 

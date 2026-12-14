@@ -1,6 +1,7 @@
 import { applyEdgeChanges, applyNodeChanges, type Connection, type Edge, type EdgeChange, type Node, type NodeChange } from '@xyflow/react'
 import { create } from 'zustand'
 import { persist } from 'zustand/middleware'
+import { dawraStorage } from '@/store/dawraStorage'
 import { SCHEMES, type Scheme } from './modulation'
 import { LENGTH, presetFor, type PartData, type PartKind, type ZoneKey } from './parts'
 import { TECHS, type Building, type Tech, type Tower } from './radio'
@@ -256,7 +257,8 @@ export const useTelecom = create<TelecomState>()(
       setWalkAt: (walkAt) => set({ walkAt, phone: alongRoute(walkAt) }),
     }),
     {
-      name: 'circuit-lab:telecom',
+      name: 'dawralab:telecom',
+      storage: dawraStorage,
       version: 1,
       partialize: (s) => ({ mode: s.mode, tech: s.tech, scheme: s.scheme, text: s.text, snr: s.snr, lteLabel: s.lteLabel }),
       merge: (saved, current) => {

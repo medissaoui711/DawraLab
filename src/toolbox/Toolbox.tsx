@@ -796,7 +796,7 @@ function useKeys() {
     // in the quiz, 1, 2 and 3 pick the tools in the order they are shown
     const { round, at, picks, answer } = useToolbox.getState()
     const question = view === 'quiz' && !tool && round && at < round.length && picks.length <= at ? round[at] : null
-    // Persian and Arabic keyboards type ۱ and ١ for 1
+    // Arabic keyboards may type Eastern Arabic numerals for 1, 2 and 3.
     const n = Number(normalize(e.key))
     if (question && !typing && n >= 1 && n <= question.choices.length && !e.altKey && !e.metaKey && !e.ctrlKey) {
       e.preventDefault()

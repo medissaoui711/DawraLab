@@ -1,5 +1,5 @@
 /*
- * Circuit Lab's service worker: after the first visit the whole app works
+ * DawraLab's service worker: after the first visit the whole app works
  * without internet, and it can be installed like an app.
  *
  * The build (see vite.config.ts) writes this file to /sw.js and replaces
@@ -7,9 +7,9 @@
  * fresh caches and the old ones are removed once no old tab still uses them.
  */
 const VERSION = '__VERSION__'
-const PAGES = `circuitlab-pages-${VERSION}`
-const ASSETS = `circuitlab-assets-${VERSION}`
-const START = ['/', '/manifest.webmanifest', '/favicon.svg', '/logo.svg', '/icons/icon-192.png']
+const PAGES = `dawralab-pages-${VERSION}`
+const ASSETS = `dawralab-assets-${VERSION}`
+const START = ['/', '/manifest.webmanifest', '/favicon.svg', '/logo.svg', '/apple-touch-icon.png', '/icons/dawralab-icon.svg', '/icons/dawralab-maskable.svg', '/og-image.svg']
 
 self.addEventListener('install', (event) => {
   event.waitUntil(caches.open(PAGES).then((cache) => cache.addAll(START)))
@@ -19,7 +19,7 @@ self.addEventListener('activate', (event) => {
   event.waitUntil(
     (async () => {
       for (const key of await caches.keys()) {
-        if (key.startsWith('circuitlab-') && key !== PAGES && key !== ASSETS) await caches.delete(key)
+        if ((key.startsWith('dawralab-') && key !== PAGES && key !== ASSETS) || key.startsWith('circuit-lab-')) await caches.delete(key)
       }
       await self.clients.claim()
     })(),

@@ -56,7 +56,7 @@ export type AiBook = {
     blockedCommand: (origin: string) => string
     noModelTitle: string
     noModelSteps: SetupStep[]
-    /** a note for Circuit Lab opened from a website instead of this computer */
+    /** a note for DawraLab opened from a website instead of this computer */
     websiteNote: string
     copy: string
     copied: string

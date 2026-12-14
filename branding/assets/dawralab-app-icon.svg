@@ -1,10 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title">
-  <title id="title">DawraLab application icon</title>
-  <rect width="512" height="512" rx="112" fill="#0B1220"/>
-  <g transform="translate(143 143) scale(1.75)" fill="none" stroke="#45D6C8" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M37 25V103"/><path d="M37 25H62C85 25 101 42 101 64S85 103 62 103H37"/><path d="M37 64H72"/>
-  </g>
-  <circle cx="207.75" cy="186.75" r="14" fill="#F4B942"/>
-  <circle cx="207.75" cy="323.25" r="14" fill="#00B8A9"/>
-  <circle cx="269" cy="255" r="14" fill="#45D6C8"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect width="512" height="512" rx="112" fill="#0F140F"/><g transform="translate(128 128) scale(2)"><g><circle cx="64" cy="64" r="56" fill="#0F140F" stroke="#C9A227" stroke-width="5"/><circle cx="64" cy="64" r="35" fill="none" stroke="#1A2E1A" stroke-width="9"/><path d="M29 64h17l9-15 17 30 10-15h17" fill="none" stroke="#E8DCC3" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="29" cy="64" r="6" fill="#C9A227"/><circle cx="99" cy="64" r="6" fill="#C9A227"/><circle cx="64" cy="29" r="5" fill="#C9A227"/></g></g></svg>

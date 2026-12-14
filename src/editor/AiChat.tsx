@@ -262,7 +262,7 @@ function Turn({ turn, ai }: { turn: ChatTurn; ai: AiBook }) {
     return (
       <div className="flex justify-end">
         <span className="sr-only">{ai.you}: </span>
-        {/* each message follows its own words: Persian typed in the English app still reads right to left */}
+        {/* Each message follows its own writing direction, including mixed-direction text. */}
         <p
           dir="auto"
           className="max-w-[86%] rounded-lg rounded-ee-[3px] bg-primary px-3 py-1.5 text-sm leading-snug break-words whitespace-pre-wrap text-primary-foreground"

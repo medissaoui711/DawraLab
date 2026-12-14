@@ -19,6 +19,7 @@ import type {
   WireEdge,
 } from '@/circuit/types'
 import { useSettings } from './settings'
+import { dawraStateStorage } from './dawraStorage'
 
 const HISTORY_LIMIT = 80
 
@@ -101,15 +102,19 @@ type CircuitState = CircuitSnapshot & {
 function debouncedLocalStorage(delay = 400): StateStorage {
   const timers = new Map<string, ReturnType<typeof setTimeout>>()
   return {
-    getItem: (name) => localStorage.getItem(name),
+    getItem: (name) => dawraStateStorage.getItem(name),
     setItem: (name, value) => {
       clearTimeout(timers.get(name))
-      timers.set(
-        name,
-        setTimeout(() => localStorage.setItem(name, value), delay),
-      )
+      timers.set(name, setTimeout(() => {
+        timers.delete(name)
+        void dawraStateStorage.setItem(name, value)
+      }, delay))
     },
-    removeItem: (name) => localStorage.removeItem(name),
+    removeItem: (name) => {
+      clearTimeout(timers.get(name))
+      timers.delete(name)
+      return dawraStateStorage.removeItem(name)
+    },
   }
 }
 
@@ -277,9 +282,9 @@ export const useCircuit = create<CircuitState>()(
       }
     },
     {
-      name: 'circuit-lab:circuit',
+      name: 'dawralab:circuit',
+      storage: createJSONStorage<CircuitSnapshot>(() => debouncedLocalStorage()),
       version: 1,
-      storage: createJSONStorage(() => debouncedLocalStorage()),
       partialize: (s) => snapshotOf(s),
     },
   ),

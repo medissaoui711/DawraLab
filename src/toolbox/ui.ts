@@ -2,13 +2,13 @@ import { useSyncExternalStore, type CSSProperties } from 'react'
 import { useI18n, type Lang } from '@/i18n'
 import { arToolbox } from '@/i18n/toolbox/ar'
 import { enToolbox } from '@/i18n/toolbox/en'
-import { faToolbox } from '@/i18n/toolbox/fa'
+import { frToolbox } from '@/i18n/toolbox/fr'
 import type { ToolboxBook } from '@/i18n/toolbox/types'
 import { TOOL_IDS, type ToolId } from './catalog'
 
 /* What every screen of the Toolbox shares: its words, its layout switch and its look. */
 
-const BOOKS: Record<Lang, ToolboxBook> = { en: enToolbox, fa: faToolbox, ar: arToolbox }
+const BOOKS: Record<Lang, ToolboxBook> = { ar: arToolbox, en: enToolbox, fr: frToolbox }
 
 const WIDE = '(min-width: 768px)'
 
@@ -27,7 +27,7 @@ export function useWide() {
 
 export function useBook() {
   const { lang, dir } = useI18n()
-  // Persian counts in its own digits; Arabic in this app uses 0–9
+  // All supported locales use Western digits in measurements.
   const num = (n: number) => String(n)
   return { book: BOOKS[lang], dir, lang, num }
 }
@@ -43,11 +43,10 @@ export const stage = (color: string): CSSProperties => ({
 export const ink = (color: string) => `color-mix(in oklab, ${color} 62%, var(--foreground))`
 
 /*
- * Search: letters that look the same must match the same, so a child who
- * types ي or ی, ك or ک, أ or ا, with or without vowel marks, a shadda or a
- * half-space, still finds the tool.
+ * Search normalizes Arabic letter forms and diacritics so common spellings
+ * still find the intended tool.
  */
-const SAME: Record<string, string> = { ي: 'ی', ى: 'ی', ك: 'ک', ة: 'ه', 'ـ': '' }
+const SAME: Record<string, string> = { ى: 'ي', ة: 'ه', 'ـ': '' }
 
 export function normalize(text: string) {
   return (
@@ -56,12 +55,10 @@ export function normalize(text: string) {
       // split letters from their marks (أ → ا + hamza, é → e + accent), then drop the marks
       .normalize('NFD')
       .replace(/\p{M}/gu, '')
-      .replace(/[يىكةـ]/g, (ch) => SAME[ch])
-      // Persian and Arabic digits count as 0–9
-      .replace(/[۰-۹]/g, (d) => String(d.charCodeAt(0) - 0x06f0))
+      .replace(/[ىةـ]/g, (ch) => SAME[ch])
       .replace(/[٠-٩]/g, (d) => String(d.charCodeAt(0) - 0x0660))
-      // half-spaces, dashes and quotes are just gaps
-      .replace(/\u200c|\u200d|[-–—'’“”«»()]/g, ' ')
+      // dashes and quotes are just gaps
+       .replace(/[-–—'’“”«»()]/g, ' ')
       .replace(/\s+/g, ' ')
       .trim()
   )

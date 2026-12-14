@@ -9,7 +9,7 @@
 
 export const DEFAULT_HOST = 'http://localhost:11434'
 
-/** The model we suggest installing: small, quick, and good with English, Persian and Arabic. */
+/** Suggested local chat model; validate response quality for each supported app language. */
 export const SUGGESTED_MODEL = 'gemma3:4b'
 
 /** Long enough for a big model to load the first time on a slow computer. */

@@ -374,7 +374,7 @@ export function boardFacts(info: BoardInfo): string {
 }
 
 /** The language names the model is asked to answer in. */
-export const LANGUAGE_NAMES = { en: 'English', fa: 'Persian (Farsi)', ar: 'Arabic' } as const
+export const LANGUAGE_NAMES = { en: 'English', ar: 'Arabic', fr: 'French' } as const
 
 function modeGuide(info: BoardInfo): string {
   const input = info.input?.sensor ? info.input : null
@@ -401,7 +401,7 @@ export const HISTORY_FOR_MODEL = 6
 export function buildMessages(info: BoardInfo, history: HistoryTurn[], request: string, lang: keyof typeof LANGUAGE_NAMES): ChatMessage[] {
   const language = LANGUAGE_NAMES[lang]
   const system = [
-    'You are the friendly helper inside the AI board, a part in Circuit Lab, a circuit game for children.',
+    'You are the friendly helper inside DawraLab’s AI board, part of a browser-based circuit and robotics learning workspace.',
     'A child tells you what the lights, motors and buzzers wired to the board should do. You set the board\'s pins and answer.',
     '',
     'THE BOARD NOW',

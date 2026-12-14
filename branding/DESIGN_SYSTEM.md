@@ -6,6 +6,8 @@
 **Related:** BRAND_GUIDELINES.md (BRD-02)  
 **Date:** 2026-12-14
 
+> **Scope clarification:** This remains a draft design reference pending owner approval. Phase 02 references in this document describe the original design-document scope on 2026-12-14, not the full current contents of `rebrand-v1`. Current implementation findings are tracked in `docs/REBRAND_V1_REMAINING_AUDIT.md`.
+
 ## 1. Purpose and scope
 
 This document defines the proposed visual foundations and implementation-facing design tokens for DawraLab. It is a design specification only. It does not authorize or perform changes to `src/`, dependencies, `package.json`, `index.html`, PWA configuration/assets, workflows, Vercel settings or deployment.
@@ -23,43 +25,43 @@ The system must serve two modes of use—learning and practitioner workspace—w
 
 ## 3. Color tokens
 
-### 3.1 Light theme
+### 3.1 DawraLab night palette
 
 | Token | Value |
 |---|---|
-| `--dl-color-canvas` | `#F6F8FB` |
-| `--dl-color-surface` | `#FFFFFF` |
-| `--dl-color-surface-muted` | `#E8EEF5` |
-| `--dl-color-text` | `#101B2D` |
-| `--dl-color-text-muted` | `#526176` |
-| `--dl-color-border` | `#CBD5E1` |
-| `--dl-color-primary` | `#006F68` |
-| `--dl-color-primary-hover` | `#005A55` |
-| `--dl-color-accent` | `#00B8A9` |
-| `--dl-color-signal` | `#F4B942` |
-| `--dl-color-success` | `#16794A` |
-| `--dl-color-warning` | `#9A5B00` |
-| `--dl-color-danger` | `#B42318` |
-| `--dl-color-focus` | `#005FCC` |
+| `--dl-color-canvas` | `#0F140F` |
+| `--dl-color-surface` | `#171F16` |
+| `--dl-color-surface-muted` | `#1A2E1A` |
+| `--dl-color-text` | `#F5F0E6` |
+| `--dl-color-text-muted` | `#B8B09A` |
+| `--dl-color-border` | `#394536` |
+| `--dl-color-primary` | `#1A2E1A` |
+| `--dl-color-primary-hover` | `#223D22` |
+| `--dl-color-accent` | `#E8DCC3` |
+| `--dl-color-signal` | `#C9A227` |
+| `--dl-color-success` | `#8FAF75` |
+| `--dl-color-warning` | `#C9A227` |
+| `--dl-color-danger` | `#C77C64` |
+| `--dl-color-focus` | `#C9A227` |
 
-### 3.2 Dark theme
+### 3.2 Deep night surfaces
 
 | Token | Value |
 |---|---|
-| `--dl-color-canvas` | `#0B1220` |
-| `--dl-color-surface` | `#111C2E` |
-| `--dl-color-surface-muted` | `#1B2A40` |
-| `--dl-color-text` | `#F4F7FB` |
-| `--dl-color-text-muted` | `#B7C4D6` |
-| `--dl-color-border` | `#34445B` |
-| `--dl-color-primary` | `#45D6C8` |
-| `--dl-color-primary-hover` | `#75E5DA` |
-| `--dl-color-accent` | `#00B8A9` |
-| `--dl-color-signal` | `#F4B942` |
-| `--dl-color-success` | `#55D69E` |
-| `--dl-color-warning` | `#FFC46B` |
-| `--dl-color-danger` | `#FF8278` |
-| `--dl-color-focus` | `#8AB4FF` |
+| `--dl-color-canvas` | `#0F140F` |
+| `--dl-color-surface` | `#171F16` |
+| `--dl-color-surface-muted` | `#1A2E1A` |
+| `--dl-color-text` | `#F5F0E6` |
+| `--dl-color-text-muted` | `#B8B09A` |
+| `--dl-color-border` | `#394536` |
+| `--dl-color-primary` | `#C9A227` |
+| `--dl-color-primary-hover` | `#D7B84A` |
+| `--dl-color-accent` | `#E8DCC3` |
+| `--dl-color-signal` | `#C9A227` |
+| `--dl-color-success` | `#8FAF75` |
+| `--dl-color-warning` | `#D9B85C` |
+| `--dl-color-danger` | `#C77C64` |
+| `--dl-color-focus` | `#C9A227` |
 
 ### 3.3 Semantic usage
 
@@ -201,7 +203,7 @@ Target WCAG 2.2 AA. Preliminary palette contrast is documented in BRAND_GUIDELIN
 - Status comprehension without color.
 - Contrast verification on actual component states (default, hover, focus, disabled, selected, error).
 
-No runtime accessibility tests were run in Phase 02 because no application code was changed.
+No runtime accessibility tests were recorded for the original Phase 02 document scope. The current `rebrand-v1` implementation still requires the accessibility and visual validation listed in the project audit.
 
 ## 12. CSS token reference
 
@@ -211,37 +213,37 @@ The following is a proposed token contract for a future implementation. It is no
 :root,
 [data-theme="light"] {
   color-scheme: light;
-  --dl-color-canvas: #F6F8FB;
-  --dl-color-surface: #FFFFFF;
-  --dl-color-surface-muted: #E8EEF5;
-  --dl-color-text: #101B2D;
-  --dl-color-text-muted: #526176;
-  --dl-color-border: #CBD5E1;
-  --dl-color-primary: #006F68;
-  --dl-color-primary-hover: #005A55;
-  --dl-color-accent: #00B8A9;
-  --dl-color-signal: #F4B942;
-  --dl-color-success: #16794A;
-  --dl-color-warning: #9A5B00;
-  --dl-color-danger: #B42318;
-  --dl-color-focus: #005FCC;
+  --dl-color-canvas: #0F140F;
+  --dl-color-surface: #171F16;
+  --dl-color-surface-muted: #1A2E1A;
+  --dl-color-text: #F5F0E6;
+  --dl-color-text-muted: #B8B09A;
+  --dl-color-border: #394536;
+  --dl-color-primary: #1A2E1A;
+  --dl-color-primary-hover: #223D22;
+  --dl-color-accent: #E8DCC3;
+  --dl-color-signal: #C9A227;
+  --dl-color-success: #8FAF75;
+  --dl-color-warning: #C9A227;
+  --dl-color-danger: #C77C64;
+  --dl-color-focus: #C9A227;
 }
 [data-theme="dark"] {
   color-scheme: dark;
-  --dl-color-canvas: #0B1220;
-  --dl-color-surface: #111C2E;
-  --dl-color-surface-muted: #1B2A40;
-  --dl-color-text: #F4F7FB;
-  --dl-color-text-muted: #B7C4D6;
-  --dl-color-border: #34445B;
-  --dl-color-primary: #45D6C8;
-  --dl-color-primary-hover: #75E5DA;
-  --dl-color-accent: #00B8A9;
-  --dl-color-signal: #F4B942;
-  --dl-color-success: #55D69E;
-  --dl-color-warning: #FFC46B;
-  --dl-color-danger: #FF8278;
-  --dl-color-focus: #8AB4FF;
+  --dl-color-canvas: #0F140F;
+  --dl-color-surface: #171F16;
+  --dl-color-surface-muted: #1A2E1A;
+  --dl-color-text: #F5F0E6;
+  --dl-color-text-muted: #B8B09A;
+  --dl-color-border: #394536;
+  --dl-color-primary: #C9A227;
+  --dl-color-primary-hover: #D7B84A;
+  --dl-color-accent: #E8DCC3;
+  --dl-color-signal: #C9A227;
+  --dl-color-success: #8FAF75;
+  --dl-color-warning: #D9B85C;
+  --dl-color-danger: #C77C64;
+  --dl-color-focus: #C9A227;
 }
 :root {
   --dl-space-1: 4px;
@@ -284,4 +286,4 @@ The following is a proposed token contract for a future implementation. It is no
 | DS-007 | Rights and legal caution | Font/icon licensing notes and trademark/domain clearance checklist |
 | DS-008 | Scope integrity | No src, package, HTML, PWA, workflow, Vercel or deployment changes |
 
-**Phase 02 completion boundary:** identity documentation and original SVG source assets only. The owner must review and approve the brand direction before Phase 03 UX/UI work begins.
+**Historical Phase 02 boundary (2026-12-14):** identity documentation and original SVG source assets only. This is not an approval of the current application design or a statement that later implementation work has not occurred. Owner approval and current-branch validation remain pending.

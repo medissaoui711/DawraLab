@@ -1,10 +1,10 @@
 import { useI18n, type Lang } from '@/i18n'
 import { arPower } from '@/i18n/power/ar'
 import { enPower } from '@/i18n/power/en'
-import { faPower } from '@/i18n/power/fa'
+import { frPower } from '@/i18n/power/fr'
 import type { PowerBook } from '@/i18n/power/types'
 
-const BOOKS: Record<Lang, PowerBook> = { en: enPower, fa: faPower, ar: arPower }
+const BOOKS: Record<Lang, PowerBook> = { ar: arPower, en: enPower, fr: frPower }
 /** The Power Lab's words and numbers in the reader's language. */
 export function usePowerBook() {
   const { lang, dir } = useI18n()

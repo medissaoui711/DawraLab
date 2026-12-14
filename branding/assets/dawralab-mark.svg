@@ -1,12 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
-  <title id="title">DawraLab Circuit Orbit mark</title>
-  <desc id="desc">An original circuit loop mark with a vertical spine and three terminal nodes.</desc>
-  <g fill="none" stroke="#006F68" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M37 25V103"/>
-    <path d="M37 25H62C85 25 101 42 101 64S85 103 62 103H37"/>
-    <path d="M37 64H72"/>
-  </g>
-  <circle cx="37" cy="25" r="8" fill="#F4B942"/>
-  <circle cx="37" cy="103" r="8" fill="#00B8A9"/>
-  <circle cx="72" cy="64" r="8" fill="#006F68"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"><g><circle cx="64" cy="64" r="56" fill="#0F140F" stroke="#C9A227" stroke-width="5"/><circle cx="64" cy="64" r="35" fill="none" stroke="#1A2E1A" stroke-width="9"/><path d="M29 64h17l9-15 17 30 10-15h17" fill="none" stroke="#E8DCC3" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="29" cy="64" r="6" fill="#C9A227"/><circle cx="99" cy="64" r="6" fill="#C9A227"/><circle cx="64" cy="29" r="5" fill="#C9A227"/></g></svg>
