@@ -785,7 +785,7 @@ export const frLearn: LearnBook = {
         'Its LED needs a resistor, just like any LED.',
       ],
       like: 'C’est comme faire un signal lumineux avec une lampe torche à un ami de l’autre côté de la rue pour lui dire de commencer.',
-      fact: 'Optocouplers keep people safe inside chargers: the high voltage from the wall never touches the part you can hold.',
+      fact: 'Les optocoupleurs assurent l’isolation dans les chargeurs : la haute tension du secteur n’entre jamais en contact avec la partie que vous pouvez toucher.',
     },
     laser: {
       about: [
@@ -793,8 +793,8 @@ export const frLearn: LearnBook = {
         'It has its own resistor inside, so you can join it straight to about 5 V.',
         'Laser light is very strong. Never point it at anyone’s eyes, or at animals, cars or planes.',
       ],
-      like: 'It is like water from a hose set to a thin jet, instead of a wide spray.',
-      fact: 'Scientists bounce lasers off mirrors left on the Moon to measure how far away it is, to a few centimetres!',
+      like: 'C’est comme un tuyau réglé sur un jet fin plutôt que sur une large pulvérisation.',
+      fact: 'Les scientifiques réfléchissent des faisceaux laser sur des miroirs déposés sur la Lune pour mesurer sa distance à quelques centimètres près !',
     },
     irLed: {
       about: [
@@ -802,8 +802,8 @@ export const frLearn: LearnBook = {
         'It works like a normal LED: + to +, and a resistor to keep it safe. It starts to shine at only 1.2 V.',
         'Phone cameras can see infrared, so a TV remote looks purple through a camera when you press a button.',
       ],
-      like: 'It is like a dog whistle: it is really there, but it is too high for us to notice.',
-      fact: 'A TV remote sends its buttons as a code of quick infrared flashes that the TV reads.',
+      like: 'C’est comme un sifflet pour chien : le son existe bel et bien, mais sa fréquence est trop élevée pour que nous l’entendions.',
+      fact: 'Une télécommande transmet les commandes sous forme d’une séquence rapide de flashes infrarouges que le téléviseur décode.',
     },
     solenoid: {
       about: [
@@ -811,8 +811,8 @@ export const frLearn: LearnBook = {
         'When the current stops, a spring pulls the rod back in.',
         'It takes a lot of current, so a board pin can’t drive it alone. Let a MOSFET or a transistor switch it.',
       ],
-      like: 'It is like a jack-in-the-box: press the switch and out it pops.',
-      fact: 'Door locks, pinball flippers and the valves in washing machines all use solenoids.',
+      like: 'C’est comme un jouet à ressort : appuyez sur l’interrupteur et la tige jaillit.',
+      fact: 'Les serrures de porte, les flippers et les électrovannes des lave-linge utilisent des solénoïdes.',
     },
     pump: {
       about: [
@@ -820,8 +820,8 @@ export const frLearn: LearnBook = {
         'More volts spin it faster, and the water goes higher. It needs about 1.5 V before it lifts any water at all.',
         'This kind sits under the water. Running it dry for a long time can harm it.',
       ],
-      like: 'It is like stirring a cup of tea so fast that the tea climbs up the sides.',
-      fact: 'Pumps like this water the plants in smart gardens and keep fish tanks bubbling.',
+      like: 'C’est comme remuer une tasse de thé si vite que le liquide remonte le long des parois.',
+      fact: 'Des pompes de ce type arrosent les plantes des jardins connectés et font circuler l’eau dans les aquariums.',
     },
     bell: {
       about: [
@@ -829,8 +829,8 @@ export const frLearn: LearnBook = {
         'As the hammer moves, it breaks its own circuit, so the magnet lets go and a spring pulls the hammer back. Then it all starts again, many times a second.',
         'That is why one steady battery can make it ring and ring.',
       ],
-      like: 'It is like a woodpecker tapping a tree: tap, back, tap, back, as long as it has energy.',
-      fact: 'School bells and old fire alarms used this same clever trick for more than 150 years.',
+      like: 'C’est comme un pic qui frappe un arbre : toc, retour, toc, retour, tant qu’il dispose d’énergie.',
+      fact: 'Les sonneries d’école et les anciens avertisseurs d’incendie utilisent cette même astuce depuis plus de 150 ans.',
     },
     barGraph: {
       about: [
@@ -838,8 +838,8 @@ export const frLearn: LearnBook = {
         'No bars means IN is at −. All ten bars means IN is as high as +. Five bars means half way.',
         'The bars go green, then yellow, then red, so you can see at a glance when it is getting high.',
       ],
-      like: 'It is like the fuel gauge in a car, or the battery bars on a phone.',
-      fact: 'Music players use bar graphs that jump up and down with the beat. They are called VU meters.',
+      like: 'C’est comme la jauge de carburant d’une voiture ou les barres de batterie d’un téléphone.',
+      fact: 'Les lecteurs de musique utilisent des bargraphes qui montent et descendent au rythme du son. On les appelle vu-mètres.',
     },
     trafficLight: {
       about: [
@@ -847,8 +847,8 @@ export const frLearn: LearnBook = {
         'Join − to −, and any of R, Y or G to + to light that colour. It is just right for a board’s pins.',
         'Program a board to light them one after another, and you have a real traffic light!',
       ],
-      like: 'It is like a tiny copy of the lights on the street corner.',
-      fact: 'The first electric traffic light was put up in Cleveland, USA, in 1914. It only had red and green.',
+      like: 'C’est comme une version miniature des feux de circulation d’un carrefour.',
+      fact: 'Le premier feu de circulation électrique a été installé à Cleveland, aux États-Unis, en 1914. Il ne comportait que le rouge et le vert.',
     },
     fan: {
       about: [
@@ -856,8 +856,8 @@ export const frLearn: LearnBook = {
         'This fan has a little circuit inside, so it only spins with + to + and − to −.',
         'It is made for 5 V. Fewer volts make it slower and quieter.',
       ],
-      like: 'It is like a paper windmill, but here the motor turns the blades to make the wind.',
-      fact: 'There is a fan like this inside most computers and game consoles to stop the chips from getting too hot.',
+      like: 'C’est comme un moulinet en papier, sauf qu’ici le moteur fait tourner les pales pour produire du vent.',
+      fact: 'La plupart des ordinateurs et des consoles de jeu contiennent un ventilateur de ce type pour empêcher les puces de surchauffer.',
     },
     nandGate: {
       about: [
@@ -865,8 +865,8 @@ export const frLearn: LearnBook = {
         'The little circle at the tip of its symbol means “the opposite”.',
         'Like every logic chip, it needs power on + and −.',
       ],
-      like: 'It is like a nightlight that stays on unless the door is shut and the big light is on.',
-      fact: 'With enough NAND gates you can build any other gate, and even a whole computer!',
+      like: 'C’est comme une veilleuse qui reste allumée, sauf si la porte est fermée et que la grande lumière est allumée.',
+      fact: 'Avec suffisamment de portes NAND, vous pouvez construire toutes les autres portes logiques et même un ordinateur entier !',
     },
     norGate: {
       about: [
@@ -874,8 +874,8 @@ export const frLearn: LearnBook = {
         'If even one input turns on, Y turns off.',
         'Like every logic chip, it needs power on + and −.',
       ],
-      like: 'It is like a quiet room sign that only lights up when nobody is talking and no music is playing.',
-      fact: 'The computer that flew the Apollo astronauts to the Moon was built almost entirely from NOR gates.',
+      like: 'C’est comme un panneau « silence » qui ne s’allume que lorsque personne ne parle et qu’aucune musique ne joue.',
+      fact: 'L’ordinateur qui a guidé les astronautes d’Apollo vers la Lune était constitué presque entièrement de portes NOR.',
     },
     latch: {
       about: [
@@ -883,8 +883,8 @@ export const frLearn: LearnBook = {
         'A pulse on R (reset) turns Q off again. With both off, it simply remembers.',
         'Take its power away and it forgets, just like a computer’s memory.',
       ],
-      like: 'It is like a light switch: you flick it once and it stays where you left it.',
-      fact: 'A computer’s memory has billions of tiny latches. Each one remembers a single 1 or 0.',
+      like: 'C’est comme un interrupteur : vous l’actionnez une fois et il reste dans la position choisie.',
+      fact: 'La mémoire d’un ordinateur contient des milliards de minuscules bascules. Chacune mémorise un seul 1 ou 0.',
     },
     counter: {
       about: [
@@ -892,8 +892,8 @@ export const frLearn: LearnBook = {
         'Feed it pulses from a 555 blinker, and its lights chase each other along the row.',
         'A pulse on RST sends it back to 0. Join an output to RST, and it counts only up to that number.',
       ],
-      like: 'It is like passing a ball around a circle of friends: each clap, the ball moves on by one.',
-      fact: 'Chasing lights on shop signs and fairground rides were often made with this very chip.',
+      like: 'C’est comme faire passer un ballon entre des amis en cercle : à chaque battement, le ballon avance d’une place.',
+      fact: 'Les enseignes lumineuses à effets défilants et les attractions de fête foraine ont souvent été réalisées avec cette puce.',
     },
     comparator: {
       about: [
@@ -901,8 +901,8 @@ export const frLearn: LearnBook = {
         'Put a sensor on IN+ and a knob on IN−. The knob sets the point where it switches.',
         'It only listens to its inputs, so it does not change the circuits it watches.',
       ],
-      like: 'It is like a referee who only says which of two players is taller.',
-      fact: 'Thermostats use a comparator to switch the heating on when the room is colder than you set.',
+      like: 'C’est comme un arbitre qui indique simplement lequel de deux joueurs est le plus grand.',
+      fact: 'Les thermostats utilisent un comparateur pour allumer le chauffage lorsque la pièce est plus froide que la température réglée.',
     },
     hBridge: {
       about: [
@@ -910,8 +910,8 @@ export const frLearn: LearnBook = {
         'Inside, four switches make the shape of a letter H around the motor. IN1 on: current flows one way, so the motor goes forward. IN2 on: it flows the other way, so the motor goes back.',
         'The motor gets its power from the driver’s own + and −, not from the board’s pins.',
       ],
-      like: 'It is like a railway switch that sends the train left or right, but for current.',
-      fact: 'Every robot car and toy drone has motor drivers to steer by spinning wheels or propellers.',
+      like: 'C’est comme un aiguillage ferroviaire qui dirige le train à gauche ou à droite, mais pour le courant électrique.',
+      fact: 'Chaque voiture robotisée et chaque drone-jouet possède des pilotes de moteur pour commander ses roues ou ses hélices.',
     },
     multimeter: {
       about: [
@@ -919,8 +919,8 @@ export const frLearn: LearnBook = {
         'For volts, touch the probes to both sides of a part. For amps, open the loop and let the current go through the meter. For ohms, take the power away and touch both ends of a part.',
         'On the beep setting, it beeps when its two probes are joined. That is great for finding broken wires!',
       ],
-      like: 'It is like a doctor’s bag with a thermometer, a stethoscope and a scale, all in one.',
-      fact: 'The first meter that could measure volts, amps and ohms was invented in 1920 by a post office engineer.',
+      like: 'C’est comme une mallette médicale qui réunirait un thermomètre, un stéthoscope et une balance.',
+      fact: 'Le premier appareil capable de mesurer les volts, les ampères et les ohms a été inventé en 1920 par un ingénieur des postes.',
     },
     logicProbe: {
       about: [
@@ -928,8 +928,8 @@ export const frLearn: LearnBook = {
         'The PULSE light flashes whenever the wire changes, even if it changes too fast for you to see.',
         'Clip its + and − to your circuit’s power, then touch the tip to the wire you want to test.',
       ],
-      like: 'It is like a doctor listening to a heartbeat with a stethoscope.',
-      fact: 'Before computers were small, engineers used logic probes to hunt for faults in machines as big as a room.',
+      like: 'C’est comme un médecin qui écoute un battement de cœur avec un stéthoscope.',
+      fact: 'Avant la miniaturisation des ordinateurs, les ingénieurs utilisaient des sondes logiques pour rechercher des pannes dans des machines aussi grandes qu’une pièce.',
     },
     ecu: {
       about: [
@@ -938,7 +938,7 @@ export const frLearn: LearnBook = {
         'A car runs on 12 V, but the ECU gives its sensors a steady 5 V on its 5V pin. Each output gives only a little current: use a resistor with an LED, and a transistor for a fan or a motor.',
       ],
       like: 'It is like the car\'s brain: it feels with its sensors and moves with its outputs, many times every second.',
-      fact: 'An engine ECU can make thousands of decisions every second, such as exactly when to spark each cylinder.',
+      fact: 'Un calculateur moteur peut prendre des milliers de décisions par seconde, par exemple déterminer précisément le moment où chaque cylindre doit recevoir son étincelle.',
     },
     plc: {
       about: [
@@ -946,8 +946,8 @@ export const frLearn: LearnBook = {
         'It reads a sensor on AI0. Its relay outputs Q0 to Q4 just switch on or off, and AQ0 can be set to any level in between.',
         'Real PLCs work with 24 V and are programmed in special languages such as Structured Text. This one uses 5 V so it is safe with your kit, and the details panel shows its program in Structured Text.',
       ],
-      like: 'It is like the conductor of an orchestra: it tells every machine in the factory when to start and when to stop.',
-      fact: 'The first PLC was made in 1968 for a car factory, to replace walls of relays that took weeks to rewire for each new car model.',
+      like: 'C’est comme le chef d’orchestre d’un ensemble : il indique à chaque machine de l’usine quand démarrer et quand s’arrêter.',
+      fact: 'Le premier automate programmable industriel a été créé en 1968 pour une usine automobile afin de remplacer des rangées de relais dont le recâblage prenait des semaines à chaque nouveau modèle.',
     },
     rtu: {
       about: [
@@ -955,8 +955,8 @@ export const frLearn: LearnBook = {
         'It reads a sensor on AI1, such as the well\'s pressure, and runs pumps, horns and lights from DO1 to DO4. AO1 and AO2 can be set to any level, to send a reading on to a radio or a gauge.',
         'RTUs are built to work for years in heat, dust and storms, often powered by a solar panel and a battery. Like a PLC, it is programmed in Structured Text.',
       ],
-      like: 'It is like a guard who stays at a far-away well day and night, and phones the control room the moment something is wrong.',
-      fact: 'A big oil field can have thousands of wells spread over hundreds of kilometres, and RTUs let a few people watch all of them from one room.',
+      like: 'C’est comme un gardien qui surveille jour et nuit un puits éloigné et prévient la salle de contrôle dès qu’un problème survient.',
+      fact: 'Un grand champ pétrolier peut compter des milliers de puits répartis sur des centaines de kilomètres. Les unités terminales distantes permettent à quelques personnes de les surveiller depuis une seule salle.',
     },
     gsm: {
       about: [
@@ -964,8 +964,8 @@ export const frLearn: LearnBook = {
         'After you give it power, it needs a few seconds to find the mobile network. Then, each time IN goes HIGH, it sends one text message to the phone number you set.',
         'A real SMS module needs about 4 V, and short bursts of up to 2 A while it sends, so it needs a strong power supply. Type your own message and number in the details panel.',
       ],
-      like: 'It is like a little messenger that runs to your phone with a note the moment your sensor finds something.',
-      fact: 'Alarm systems at farms, pumping stations and oil wells use SMS modules, because mobile networks reach places where there is no internet.',
+      like: 'C’est comme un petit messager qui apporte une note à votre téléphone dès que le capteur détecte quelque chose.',
+      fact: 'Les systèmes d’alarme des fermes, des stations de pompage et des puits de pétrole utilisent des modules SMS, car les réseaux mobiles couvrent des endroits dépourvus d’accès Internet.',
     },
     wifi: {
       about: [
@@ -973,8 +973,8 @@ export const frLearn: LearnBook = {
         'Once it is online, it sends the volts on IN to the cloud every second, so you can watch the reading on a phone from anywhere in the world.',
         'It works with 3 V to 5 V and uses a few tens of milliamps. The details panel shows the cloud dashboard with a little chart of what it sent.',
       ],
-      like: 'It is like a postman who carries a letter from your project to the internet every second.',
-      fact: 'Smart homes, weather stations and factory machines use Wi-Fi modules like this one. This is called the Internet of Things.',
+      like: 'C’est comme un facteur qui transmet chaque seconde un message de votre projet vers Internet.',
+      fact: 'Les maisons connectées, les stations météo et les machines industrielles utilisent des modules Wi-Fi de ce type. C’est ce qu’on appelle l’Internet des objets.',
     },
     bluetooth: {
       about: [
@@ -982,8 +982,8 @@ export const frLearn: LearnBook = {
         'First it pairs with the phone. Then, twice a second, it sends the volts on IN to an app on the phone.',
         'Bluetooth reaches about 10 metres and uses very little power, which is why it is used in fitness bands, headphones and toys.',
       ],
-      like: 'It is like a whisper to a friend standing next to you: quiet, quick and private.',
-      fact: 'Bluetooth is named after Harald Bluetooth, a Viking king who joined the tribes of Denmark together, just as Bluetooth joins devices together.',
+      like: 'C’est comme un murmure adressé à un ami juste à côté de vous : discret, rapide et privé.',
+      fact: 'Le Bluetooth tire son nom de Harald à la Dent bleue, un roi viking qui a unifié les tribus du Danemark, tout comme cette technologie relie les appareils.',
     },
     lora: {
       about: [
@@ -991,8 +991,8 @@ export const frLearn: LearnBook = {
         'Every 2 seconds it sends the volts on IN to a LoRa gateway, which passes them on to the internet.',
         'It sends only a few bytes at a time, but it uses so little power that a sensor can run for years on one battery. Farms, cities and oil fields use it.',
       ],
-      like: 'It is like a carrier pigeon: it carries only a tiny note, but it can fly a very long way.',
-      fact: 'LoRa messages have been received hundreds of kilometres away, from radios floating high up on balloons.',
+      like: 'C’est comme un pigeon voyageur : il transporte un tout petit message, mais peut parcourir une très longue distance.',
+      fact: 'Des messages LoRa ont été reçus à des centaines de kilomètres, depuis des émetteurs radio transportés très haut par des ballons.',
     },
     gps: {
       about: [
@@ -1000,8 +1000,8 @@ export const frLearn: LearnBook = {
         'It must hear at least four satellites to work out its position. That can take a while, so it is best out in the open sky.',
         'Once it has a fix, its PPS pin gives a pulse at the start of every second, exact to a millionth of a second. Boards can use it as a perfect clock.',
       ],
-      like: 'It is like finding where you are by listening to several friends call out from different places at the same time.',
-      fact: 'There are about 30 GPS satellites, more than 20 000 km above us, and each one carries very precise atomic clocks.',
+      like: 'C’est comme déterminer votre position en écoutant plusieurs amis vous appeler simultanément depuis différents endroits.',
+      fact: 'Il existe environ 30 satellites GPS, à plus de 20 000 km au-dessus de nous, et chacun possède des horloges atomiques extrêmement précises.',
     },
     canBus: {
       about: [
@@ -1009,8 +1009,8 @@ export const frLearn: LearnBook = {
         'This module puts the volts on IN onto the CAN bus ten times a second, as one byte in a message with its own ID number.',
         'The bus needs only two wires, CAN-H and CAN-L, twisted together so that noise from the engine cannot spoil the messages.',
       ],
-      like: 'It is like a group chat in which every computer in the car can read every message, and each one picks out the messages meant for it.',
-      fact: 'CAN was invented in the 1980s for cars, and now it is also used in trucks, tractors, ships, lifts and even hospital machines.',
+      like: 'C’est comme une conversation de groupe dans laquelle chaque calculateur de la voiture peut lire tous les messages et sélectionner ceux qui lui sont destinés.',
+      fact: 'Le bus CAN a été inventé dans les années 1980 pour l’automobile. Il est aujourd’hui également utilisé dans les camions, les tracteurs, les navires, les ascenseurs et même les équipements hospitaliers.',
     },
     rs485: {
       about: [
@@ -1018,8 +1018,8 @@ export const frLearn: LearnBook = {
         'This module writes the volts on IN into Modbus register 40001 four times a second, for the control room to read. Modbus is the language many factory machines speak.',
         'Up to 32 machines can share one pair of wires, each with its own address, and the control room asks each one in turn.',
       ],
-      like: 'It is like a long string telephone through the factory, on which the control room calls each machine by its number.',
-      fact: 'Modbus was made in 1979 and it is still one of the most used languages in factories, oil fields and power stations today.',
+      like: 'C’est comme un téléphone à ficelle qui traverserait l’usine : la salle de contrôle appelle chaque machine par son numéro.',
+      fact: 'Modbus a été créé en 1979 et reste aujourd’hui l’un des protocoles les plus utilisés dans les usines, les champs pétroliers et les centrales électriques.',
     },
     pressureSensor: {
       about: [
@@ -1027,8 +1027,8 @@ export const frLearn: LearnBook = {
         'It has a dial so you can read the pressure with your eyes, and its S pin gives a signal that rises with the pressure, for a board to read.',
         'One bar is about the push of the air around us. The water in a garden hose is about 3 bar, and an oil well can push 200 bar or more.',
       ],
-      like: 'It is like a tyre gauge that never stops checking, and tells a computer the answer all the time.',
-      fact: 'Oil wells are watched all day by pressure sensors, because a sudden change in pressure can be the first sign of trouble deep underground.',
+      like: 'C’est comme un manomètre de pneu qui mesure en permanence et transmet continuellement le résultat à un ordinateur.',
+      fact: 'Les puits de pétrole sont surveillés en permanence par des capteurs de pression, car une variation soudaine peut être le premier signe d’un problème en profondeur.',
     },
     beacon: {
       about: [
@@ -1036,8 +1036,8 @@ export const frLearn: LearnBook = {
         'Its LEDs and their resistor are inside the dome, so you can join it straight to a board pin or to 5 V: + to + and − to −.',
         'The colour tells people what is going on: amber means a slow vehicle or a machine at work, red means danger, blue means police or rescue, and green means all clear.',
       ],
-      like: 'It is like a lighthouse that has shrunk to fit on a car roof.',
-      fact: 'In oil fields and chemical plants, a flashing beacon and a horn together warn workers to put on their breathing masks and walk away from a gas leak.',
+      like: 'C’est comme un phare maritime miniaturisé pour tenir sur le toit d’une voiture.',
+      fact: 'Dans les champs pétroliers et les usines chimiques, un gyrophare et une sirène avertissent les travailleurs de mettre leur masque respiratoire et de s’éloigner en cas de fuite de gaz.',
     },
     atmega328: {
       about: [
@@ -1045,8 +1045,8 @@ export const frLearn: LearnBook = {
         'In AVR C you set each pin through the chip\'s registers: DDRB makes a pin an output, PORTB switches it on and off, and a timer\'s OCR register sets how bright a PWM pin is.',
         'It runs on 5 V. Each pin gives at most about 20 mA safely, so an LED always needs a resistor.',
       ],
-      like: 'It is like the engine of a car taken out of the car: the same power, but now you can see and touch every part.',
-      fact: 'Billions of AVR chips are inside washing machines, toys, remote controls and cars, quietly doing their job for years.',
+      like: 'C’est comme un moteur de voiture sorti de son véhicule : il conserve la même puissance, mais vous pouvez désormais voir et toucher chaque composant.',
+      fact: 'Des milliards de puces AVR équipent les lave-linge, les jouets, les télécommandes et les voitures, où elles accomplissent discrètement leur travail pendant des années.',
     },
     atmega32: {
       about: [
@@ -1054,8 +1054,8 @@ export const frLearn: LearnBook = {
         'Port A can read analog sensors, and pins PB3, PD4 and PD5 can make PWM with the chip\'s timers. You program it in AVR C, for example with avr-gcc or CodeVisionAVR.',
         'It works on 5 V and, like every chip, needs a resistor in front of each LED.',
       ],
-      like: 'It is like a big school building with four corridors (the ports), and every classroom door (pin) has its own number.',
-      fact: 'For many years the ATmega32 and the ATmega16 have been the first microcontrollers that electronics students in many countries learn to program.',
+      like: 'C’est comme un grand établissement scolaire avec quatre couloirs (les ports), où chaque porte de classe (broche) possède son propre numéro.',
+      fact: 'Depuis de nombreuses années, l’ATmega32 et l’ATmega16 font partie des premiers microcontrôleurs que les étudiants en électronique apprennent à programmer dans de nombreux pays.',
     },
     attiny85: {
       about: [
@@ -1063,8 +1063,8 @@ export const frLearn: LearnBook = {
         'Here PB3 reads a sensor and PB0, PB1, PB2 and PB4 drive the outputs. PB0, PB1 and PB4 can dim lights and slow motors with PWM.',
         'Even so small, it has a timer, an analog input and enough memory to run a whole kettle, a fan or a toy.',
       ],
-      like: 'It is like a pocket knife: tiny, but it still has every tool you need.',
-      fact: 'Some ATtiny chips are so small and cheap that they are built into greeting cards that play a song when you open them.',
+      like: 'C’est comme un couteau suisse : minuscule, mais doté de tous les outils nécessaires.',
+      fact: 'Certaines puces ATtiny sont si petites et peu coûteuses qu’elles sont intégrées dans des cartes de vœux qui jouent une mélodie lorsqu’on les ouvre.',
     },
     stm32: {
       about: [
@@ -1072,8 +1072,8 @@ export const frLearn: LearnBook = {
         'Its pins use 3.3 V, and its analog input reads the voltage as a number from 0 to 4095 (12 bits), four times finer than an AVR.',
         'Here it is programmed with the Arduino language (STM32duino), so the same code style works on it. Never put 5 V straight into a pin that is not marked as 5 V tolerant.',
       ],
-      like: 'It is like trading a bicycle for a motorbike: the same roads, but much faster and with more gears.',
-      fact: 'STM32 chips are inside drones, 3D printers, smart watches and electric scooters.',
+      like: 'C’est comme remplacer un vélo par une moto : les mêmes routes, mais un déplacement beaucoup plus rapide et davantage de possibilités.',
+      fact: 'Les puces STM32 équipent des drones, des imprimantes 3D, des montres connectées et des trottinettes électriques.',
     },
     heater: {
       about: [
@@ -1081,8 +1081,8 @@ export const frLearn: LearnBook = {
         'The more power it takes, the hotter it gets: first warm, then glowing dark red, then bright orange. That is how toasters, irons, ovens and kettles heat.',
         'It needs a big current, much more than a board pin can give. A board switches it through a transistor or a relay, and a thermostat stops it from getting too hot.',
       ],
-      like: 'It is like a hand-rubbing warm-up: the harder the electricity pushes through the thin wire, the warmer it gets.',
-      fact: 'The wire in a toaster glows at about 600 °C, but it is made of nickel and chromium so it does not burn through, even after years of breakfasts.',
+      like: 'C’est comme se réchauffer les mains en les frottant : plus le courant traverse fortement le fil fin, plus celui-ci chauffe.',
+      fact: 'Le fil d’un grille-pain devient incandescent autour de 600 °C. Il est fabriqué en nickel et en chrome afin de ne pas brûler, même après des années d’utilisation.',
     },
   },
 }
