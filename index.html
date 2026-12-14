@@ -42,7 +42,7 @@
         var saved = JSON.parse(localStorage.getItem('dawralab:settings') || '{}').state || {}
         var root = document.documentElement
         if (saved.theme === 'dark') root.classList.add('dark')
-        if (saved.lang === 'ar') {
+        if (saved.lang === 'ar' || saved.lang === 'en' || saved.lang === 'fr') {
           root.lang = saved.lang
           root.dir = saved.lang === 'ar' ? 'rtl' : 'ltr'
         }
