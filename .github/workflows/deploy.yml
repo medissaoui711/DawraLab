@@ -1,15 +1,12 @@
-# Circuit Lab releases.
+# LEGACY Circuit Lab release workflow.
 #
-# Every push to main is checked: type check, build and every test.
-# When the "version" in package.json is new (it has no vX.Y.Z tag yet), the
-# same run also tags the commit, publishes a GitHub release with the changes
-# since the last one, and puts the new build live at https://circuitlab.app.
-# "Run workflow" in the Actions tab republishes the current build by hand.
-name: Check, release and publish
+# Automatic execution on pushes to main is intentionally disabled. The
+# legacy release/publish targets have not been reconfigured for DawraLab.
+# Manual workflow_dispatch remains available only for an explicitly reviewed
+# and authorized operation; do not run it as part of the DawraLab workflow.
+name: Legacy Circuit Lab release (manual only)
 
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
 
 # one run at a time; a newer push waits instead of cancelling a live one
