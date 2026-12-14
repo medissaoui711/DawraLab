@@ -139,3 +139,42 @@ Targeted scans corrected the identified old links and locale remnants. A complet
 ## Completion decision
 
 **Rebrand V1 remains incomplete and is not release-ready.** The translation coverage has been substantially expanded and locale string counts match their English counterparts, but those counts are not a substitute for key-level validation, runtime testing, visual review and final asset verification. This audit records verified work and outstanding evidence; it is not a release approval.
+
+## Follow-up verification — 2026-12-15
+
+A follow-up check was performed against the live `rebrand-v1` tree after the previous audit entry.
+
+### Repository and branch state
+
+- Branch inspected before this follow-up: `ea3c105b21f5d05100f5ed3da6f2533a9cbf59f3`.
+- `main` remained at `aabf81e23acb2761eae22176a1fb06fdeabb88a1`.
+- The recursive Git tree returned 349 tracked blobs and was not truncated.
+- The `src/i18n/index.ts` declaration still exposes only `ar | en | fr`; the language menu and fallback remain aligned with that supported set.
+- `package.json` identifies the package as `dawralab`; the inspected lockfile/package state remains version `1.4.1`.
+- `README.md`, `README.ar.md` and `README.fr.md` are present. No Persian README is present in the current tree.
+
+### Metadata and asset spot checks
+
+- `index.html` declares Arabic/RTL as the initial document state, uses the DawraLab title and application name, and limits the bootstrap language values to Arabic, English and French.
+- The manifest declares `name` and `short_name` as DawraLab, with Arabic language/direction and the current DawraLab SVG icon paths.
+- The Apple touch icon referenced by `index.html` and the service worker exists. Its PNG header reports 180×180 pixels. This confirms file signature and dimensions only; it does not confirm visual quality or device rendering.
+- The social preview source is an SVG with a 1200×630 viewBox. The current HTML points to the raw GitHub URL for the `rebrand-v1` asset. No approved production origin is recorded, so no canonical URL or production absolute image URL was invented.
+- The standard icon and logo use the DawraLab circuit/node/wave mark. The maskable SVG uses an opaque square background.
+- The service worker retains `circuit-lab-` solely in its cache cleanup branch to remove caches from previous installations. This compatibility marker is intentional and must not be deleted as a cosmetic brand replacement.
+
+### Additional verified correction
+
+- `.github/workflows/deploy.yml` contained a duplicated word in its legacy-workflow comment and an outdated first-release description referring to a circuit simulator “for kids”. Both were corrected: the comment is now grammatical, and the release-note fallback describes DawraLab as an interactive circuit and robotics laboratory in Arabic, English and French. The workflow remains manual-dispatch-only; it was not run.
+
+### Search limitation and unresolved items
+
+- GitHub code-search requests for `CircuitLab`, `circuitlab.app`, `sbc.om`, `Persian`, `fa-IR` and `circuit-lab-` returned zero indexed matches, but each response marked the index as incomplete. These results are not proof of a repository-wide clean scan.
+- This follow-up inspected the complete tracked path list and the principal metadata, PWA, About, logo, language-routing, README and workflow files. It did not download and inspect every text blob or decode every binary asset. Do not claim a full content-level scan of all 349 blobs.
+- The raw GitHub social image URL is branch-specific; replacing it requires an approved production origin and a compatible published asset.
+- Only SVG PWA icons are declared in the manifest. Browser/device installation previews have not been performed; adding raster fallbacks should be decided alongside real browser compatibility checks.
+- Arabic font delivery remains unresolved: the CSS requests Noto Sans Arabic, while the inspected package manifest does not bundle that font.
+- Brand/legal approval, trademark clearance, production domain selection and social-handle clearance remain owner decisions.
+
+### Release decision
+
+The workflow wording correction is committed separately. No production URL, canonical metadata, deployment target, font package, or binary social-card asset was invented or introduced without the required owner decision and compatible binary-upload path. No tests, lint, build, visual review, PWA install test, PR, merge or deployment were performed in this follow-up. Rebrand V1 remains **not release-ready**.
