@@ -99,7 +99,7 @@ The following original SVG source assets are included in `branding/assets/`:
 
 **Clear space:** maintain at least the width of one terminal node around the full logo.  
 **Minimum digital size:** symbol 24 px; horizontal lockup 140 px wide; stacked logo 112 px wide. Below these sizes, use the symbol only.  
-**Background:** use the dark mark on light backgrounds and the white/teal reversed mark on dark backgrounds. Keep sufficient contrast.  
+**Background:** use the dark mark on light backgrounds and the white/olive reversed mark on dark backgrounds. Keep sufficient contrast.  
 **Scaling:** preserve aspect ratio; never stretch, skew, rotate, outline, bevel, or add unapproved effects.  
 **Wordmark:** use the exact “DawraLab” casing. Do not split, translate, or re-typeset the wordmark in a different font in production lockups.
 
@@ -115,47 +115,47 @@ The following original SVG source assets are included in `branding/assets/`:
 
 ## 4. Color identity
 
-The palette is designed around deep instrument-panel navy, a clear electrical teal, and a restrained signal amber. Color is semantic, not decorative. Teal is the primary action/accent; amber is reserved for attention and caution, not success.
+The palette is designed around deep olive green, warm sand, and restrained matte gold. Color is semantic, not decorative. Olive defines structural surfaces; matte gold is the primary action and focus accent; sand is used for secondary emphasis.
 
-### 4.1 Light theme
-
-| Token | HEX | Purpose |
-|---|---|---|
-| `color.canvas` | `#F6F8FB` | App canvas |
-| `color.surface` | `#FFFFFF` | Panels and cards |
-| `color.surface-muted` | `#E8EEF5` | Secondary surfaces |
-| `color.text` | `#101B2D` | Primary text |
-| `color.text-muted` | `#526176` | Secondary text |
-| `color.border` | `#CBD5E1` | Standard borders |
-| `color.primary` | `#006F68` | Primary actions and links |
-| `color.primary-hover` | `#005A55` | Hover/pressed state |
-| `color.accent` | `#00B8A9` | Highlights and active traces |
-| `color.signal` | `#F4B942` | Caution and attention |
-| `color.success` | `#16794A` | Success status |
-| `color.warning` | `#9A5B00` | Warning text/status |
-| `color.danger` | `#B42318` | Error/destructive status |
-| `color.focus` | `#005FCC` | Keyboard focus ring |
-
-### 4.2 Dark theme
+### 4.1 DawraLab night palette
 
 | Token | HEX | Purpose |
 |---|---|---|
-| `color.canvas` | `#0B1220` | App canvas |
-| `color.surface` | `#111C2E` | Panels and cards |
-| `color.surface-muted` | `#1B2A40` | Secondary surfaces |
-| `color.text` | `#F4F7FB` | Primary text |
-| `color.text-muted` | `#B7C4D6` | Secondary text |
-| `color.border` | `#34445B` | Standard borders |
-| `color.primary` | `#45D6C8` | Primary actions and links |
-| `color.primary-hover` | `#75E5DA` | Hover/pressed state |
-| `color.accent` | `#00B8A9` | Highlights and active traces |
-| `color.signal` | `#F4B942` | Caution and attention |
-| `color.success` | `#55D69E` | Success status |
-| `color.warning` | `#FFC46B` | Warning text/status |
-| `color.danger` | `#FF8278` | Error/destructive status |
-| `color.focus` | `#8AB4FF` | Keyboard focus ring |
+| `color.canvas` | `#0F140F` | App canvas |
+| `color.surface` | `#171F16` | Panels and cards |
+| `color.surface-muted` | `#1A2E1A` | Secondary surfaces |
+| `color.text` | `#F5F0E6` | Primary text |
+| `color.text-muted` | `#B8B09A` | Secondary text |
+| `color.border` | `#394536` | Standard borders |
+| `color.primary` | `#1A2E1A` | Primary actions and links |
+| `color.primary-hover` | `#223D22` | Hover/pressed state |
+| `color.accent` | `#E8DCC3` | Highlights and active traces |
+| `color.signal` | `#C9A227` | Caution and attention |
+| `color.success` | `#8FAF75` | Success status |
+| `color.warning` | `#C9A227` | Warning text/status |
+| `color.danger` | `#C77C64` | Error/destructive status |
+| `color.focus` | `#C9A227` | Keyboard focus ring |
 
-**Usage rules:** never rely on color alone to convey status; pair status colors with text/icon/shape. Do not use signal amber as long-form text on white. Use semantic tokens rather than hard-coded colors in UI components.
+### 4.2 High-contrast night surfaces
+
+| Token | HEX | Purpose |
+|---|---|---|
+| `color.canvas` | `#0F140F` | App canvas |
+| `color.surface` | `#171F16` | Panels and cards |
+| `color.surface-muted` | `#1A2E1A` | Secondary surfaces |
+| `color.text` | `#F5F0E6` | Primary text |
+| `color.text-muted` | `#B8B09A` | Secondary text |
+| `color.border` | `#394536` | Standard borders |
+| `color.primary` | `#C9A227` | Primary actions and links |
+| `color.primary-hover` | `#D7B84A` | Hover/pressed state |
+| `color.accent` | `#E8DCC3` | Highlights and active traces |
+| `color.signal` | `#C9A227` | Caution and attention |
+| `color.success` | `#8FAF75` | Success status |
+| `color.warning` | `#D9B85C` | Warning text/status |
+| `color.danger` | `#C77C64` | Error/destructive status |
+| `color.focus` | `#C9A227` | Keyboard focus ring |
+
+**Usage rules:** never rely on color alone to convey status; pair status colors with text/icon/shape. Do not use signal matte gold as long-form text on white. Use semantic tokens rather than hard-coded colors in UI components.
 
 ## 5. Typography
 
@@ -222,17 +222,15 @@ Target **WCAG 2.2 AA** for text and essential controls. Contrast figures below a
 
 | Foreground | Background | Approx. ratio | Initial assessment |
 |---|---|---:|---|
-| Light primary text `#101B2D` | `#FFFFFF` | 17.26:1 | AAA |
-| Light primary text `#101B2D` | `#F6F8FB` | 16.22:1 | AAA |
-| Light primary teal `#006F68` | `#FFFFFF` | 6.05:1 | AA / AAA for normal text |
-| Light muted text `#64748B` | `#FFFFFF` | 4.76:1 | AA |
-| Dark primary text `#F4F7FB` | `#0B1220` | 17.42:1 | AAA |
-| Dark muted text `#B7C4D6` | `#0B1220` | 10.59:1 | AAA |
-| Dark primary teal `#45D6C8` | `#0B1220` | 10.44:1 | AAA |
-| Amber `#F4B942` | Dark surface `#101B2D` | 9.75:1 | AAA |
-| Accent `#00B8A9` | Dark text `#101B2D` | 6.93:1 | AA |
+| Primary text `#F5F0E6` | Canvas `#0F140F` | 16.40:1 | AAA |
+| Secondary text `#B8B09A` | Canvas `#0F140F` | 8.62:1 | AAA |
+| Matte gold `#C9A227` | Canvas `#0F140F` | 7.70:1 | AAA |
+| Sand `#E8DCC3` | Olive `#1A2E1A` | 10.66:1 | AAA |
+| Primary text `#F5F0E6` | Olive `#1A2E1A` | 12.75:1 | AAA |
+| Matte gold `#C9A227` | Panel `#171F16` | 6.98:1 | AA |
+| Secondary text `#B8B09A` | Panel `#171F16` | 7.81:1 | AAA |
 
-**Caution:** amber on white is not approved for small text. Use dark amber text `#8A5200` on light surfaces or pair amber fills with dark text. The primary teal is approved for text on white; the bright accent teal is for large graphic elements or dark surfaces, not small text on white.
+**Caution:** matte gold on white is not approved for small text. Use dark matte gold text `#C9A227` on light surfaces or pair matte gold fills with dark text. The primary olive is approved for text on white; the bright accent olive is for large graphic elements or dark surfaces, not small text on white.
 
 ### Accessibility recommendations
 
