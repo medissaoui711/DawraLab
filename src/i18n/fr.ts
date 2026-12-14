@@ -1663,7 +1663,7 @@ export const fr: Dictionary = {
       joystickPower: 'La manette doit être alimentée. Reliez son + à 5V et son − à GND, puis lisez X et Y.',
     },
     lemons: 'Citrons',
-    lemonCount: (n) => (n === 1 ? '1 citron' : `${n} lemons`),
+    lemonCount: (n) => (n === 1 ? '1 citron' : `${n} citrons`),
     crank: 'Vitesse de la manivelle',
     toA: 'Vers A',
     toB: 'Vers B',
