@@ -777,22 +777,22 @@ export const fr: Dictionary = {
     notGate: {
       name: 'Porte NON',
       description: 'Inverse son entrée : lorsque A est désactivée, Y est activée. Lorsque A est activée, Y est désactivée.',
-      working: 'Y is on',
+      working: 'Y est activée',
     },
     andGate: {
       name: 'Porte ET',
       description: 'Y s’active uniquement lorsque A et B sont toutes les deux activées.',
-      working: 'Y is on',
+      working: 'Y est activée',
     },
     orGate: {
       name: 'Porte OU',
       description: 'Y s’active lorsque A ou B est activée, ou lorsque les deux le sont.',
-      working: 'Y is on',
+      working: 'Y est activée',
     },
     xorGate: {
       name: 'Porte OU exclusif',
       description: 'Y s’active lorsqu’une seule des entrées A ou B est activée, mais pas les deux.',
-      working: 'Y is on',
+      working: 'Y est activée',
     },
     timer555: {
       name: 'Clignoteur 555',
@@ -867,17 +867,17 @@ export const fr: Dictionary = {
     nandGate: {
       name: 'Porte NON-ET',
       description: 'Y est activée, sauf lorsque A et B sont toutes les deux activées.',
-      working: 'Y is on',
+      working: 'Y est activée',
     },
     norGate: {
       name: 'Porte NON-OU',
       description: 'Y est activée uniquement lorsque A et B sont toutes les deux désactivées.',
-      working: 'Y is on',
+      working: 'Y est activée',
     },
     latch: {
       name: 'Bascule mémoire',
       description: 'Mémorise un état. Une impulsion sur S active Q, qui reste activée jusqu’à une impulsion sur R.',
-      working: 'Q is on',
+      working: 'Q est activée',
     },
     counter: {
       name: 'Compteur 4017',
@@ -967,7 +967,7 @@ export const fr: Dictionary = {
     canBus: {
       name: 'Module de bus CAN',
       description: 'Transmet la tension de IN sur le bus CAN, le réseau qui relie les calculateurs d’un véhicule.',
-      working: 'On the bus',
+      working: 'Sur le bus',
     },
     rs485: {
       name: 'Module RS-485',
@@ -1332,7 +1332,7 @@ export const fr: Dictionary = {
   },
   gallery: {
     title: 'Exemples',
-    description: (count) => `${count} ready-made projects. Pick one to open it on your board.`,
+    description: (count) => `${count} projets prêts à l’emploi. Choisissez-en un pour l’ouvrir sur votre carte.`,
     all: 'All',
     shelves: 'Catégories d’exemples',
     categories: {
