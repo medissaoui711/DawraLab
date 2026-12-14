@@ -11,7 +11,7 @@ import { defineConfig, type Plugin } from 'vite'
  */
 function serviceWorker(): Plugin {
   return {
-    name: 'circuit-lab-service-worker',
+    name: 'dawralab-service-worker',
     apply: 'build',
     generateBundle(_options, bundle) {
       const files = Object.keys(bundle).sort().join('\n')
