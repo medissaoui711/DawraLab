@@ -56,11 +56,9 @@ export function normalize(text: string) {
       .normalize('NFD')
       .replace(/\p{M}/gu, '')
       .replace(/[ىةـ]/g, (ch) => SAME[ch])
-      // Persian and Arabic digits count as 0–9
-      .replace(/[۰-۹]/g, (d) => String(d.charCodeAt(0) - 0x06f0))
       .replace(/[٠-٩]/g, (d) => String(d.charCodeAt(0) - 0x0660))
-      // half-spaces, dashes and quotes are just gaps
-      .replace(/\u200c|\u200d|[-–—'’“”«»()]/g, ' ')
+      // dashes and quotes are just gaps
+       .replace(/[-–—'’“”«»()]/g, ' ')
       .replace(/\s+/g, ' ')
       .trim()
   )
