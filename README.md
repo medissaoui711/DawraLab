@@ -53,7 +53,7 @@
     <td width="50%" valign="top">
       <a href="docs/images/lesson.jpg"><img src="docs/images/lesson.jpg" alt="DawraLab in French, with the whole app mirrored right to left"></a>
       <b>English, French and Arabic</b><br>
-      Every word in all three languages. In Arabic only the whole app mirrors right to left, with a font made for each script.
+      The interface offers Arabic, English and French language options. In Arabic only the whole app mirrors right to left, with a font made for each script.
     </td>
   </tr>
 </table>
