@@ -1,8 +1,8 @@
 <p align="center">
-  <a href="https://github.com/medissaoui711/DawraLab"><img src="public/logo.svg" width="96" alt="شعار مختبر الدوائر: مصباح أحمر بفتيل برتقالي"></a>
+  <a href="https://github.com/medissaoui711/DawraLab"><img src="public/logo.svg" width="96" alt="شعار DawraLab: مصباح أحمر بفتيل برتقالي"></a>
 </p>
 
-<h1 align="center">مختبر الدوائر</h1>
+<h1 align="center">DawraLab</h1>
 
 <p align="center" dir="rtl">
   <b>محاكٍ ثلاثي الأبعاد للدوائر الكهربائية للأطفال، يعمل داخل المتصفح.</b><br>
@@ -12,7 +12,7 @@
 
 <p align="center">
   <a href="https://github.com/medissaoui711/DawraLab"><img src="https://img.shields.io/badge/%E2%96%B6%EF%B8%8E%20Live%20demo-github.com/medissaoui711/DawraLab-e11d48?style=for-the-badge" alt="افتح النسخة الحيّة على github.com/medissaoui711/DawraLab"></a>
-  <a href="https://github.com/medissaoui711/DawraLab"><img src="https://img.shields.io/github/stars/medissaoui711/DawraLab?style=for-the-badge&logo=github&label=Star%20on%20GitHub&color=24292f" alt="امنح مختبر الدوائر نجمة على GitHub"></a>
+  <a href="https://github.com/medissaoui711/DawraLab"><img src="https://img.shields.io/github/stars/medissaoui711/DawraLab?style=for-the-badge&logo=github&label=Star%20on%20GitHub&color=24292f" alt="امنح DawraLab نجمة على GitHub"></a>
 </p>
 
 <p align="center" dir="rtl">
@@ -24,7 +24,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/medissaoui711/DawraLab"><img src="docs/images/demo.gif" width="900" alt="بناء دائرة في مختبر الدوائر: تُسحب لوحة ذكاء اصطناعي ومقاومة وليد إلى اللوحة وتوصَل بالأسلاك، ثم يُطلب من اللوحة أن تجعل الضوء يخفت ويشتد ببطء، فتفعل"></a>
+  <a href="https://github.com/medissaoui711/DawraLab"><img src="docs/images/demo.gif" width="900" alt="بناء دائرة في DawraLab: تُسحب لوحة ذكاء اصطناعي ومقاومة وليد إلى اللوحة وتوصَل بالأسلاك، ثم يُطلب من اللوحة أن تجعل الضوء يخفت ويشتد ببطء، فتفعل"></a>
   <br>
   <sub dir="rtl">ابنِ دائرة ثم اطلب من لوحة الذكاء الاصطناعي: «اجعل الضوء يخفت ويشتد ببطء». (حُذف وقت تفكير النموذج المحلي من المقطع.)</sub>
 </p>
@@ -188,10 +188,10 @@ npm run dev      # http://localhost:5173
 - **تريد إضافة شيء؟** يعرض قسم [Adding things](docs/DEVELOPMENT.md#adding-things) خطوات إضافة قطعة أو لغة جديدة. والمشاريع الجاهزة موجودة في `src/circuit/presets.ts`.
 - **قبل طلب الدمج** شغّل `npm test` و`npm run lint` و`npm run build`، وأضف أي كلمات جديدة إلى القواميس الثلاثة في `src/i18n/` (الإنجليزية والفرنسية والعربية).
 
-إذا ساعد مختبر الدوائر طفلًا تعرفه، فنجمة ⭐ على GitHub تساعد الآخرين على اكتشافه.
+إذا ساعد DawraLab طفلًا تعرفه، فنجمة ⭐ على GitHub تساعد الآخرين على اكتشافه.
 
 ## من نحن
 
-مختبر الدوائر من منتجات **DawraLab** · [sbc.om](https://sbc.om) · منشور بموجب [رخصة MIT](LICENSE).
+DawraLab من منتجات **DawraLab** · [sbc.om](https://sbc.om) · منشور بموجب [رخصة MIT](LICENSE).
 
 </div>
