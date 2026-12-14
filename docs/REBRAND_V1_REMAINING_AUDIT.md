@@ -2,7 +2,7 @@
 
 **Status:** In progress; not approved for merge or release  
 **Branch:** `rebrand-v1`  
-**Latest verified branch head:** pending final verification after this continuation  
+**Branch head before this audit update:** `5d618cc1cd3aa1f2382cd05f92396a92baffa56e`  
 **Main branch:** unchanged by this work
 
 ## French localization progress
@@ -24,12 +24,16 @@ The English and French locale files were fetched from the same branch and compar
 | `src/i18n/learn/en.ts` / `src/i18n/learn/fr.ts` | 263 | 263 |
 | `src/i18n/telecom/en.ts` / `src/i18n/telecom/fr.ts` | 458 | 458 |
 | `src/i18n/toolbox/en.ts` / `src/i18n/toolbox/fr.ts` | 456 | 456 |
+| `src/i18n/hydraulics/en.ts` / `src/i18n/hydraulics/fr.ts` | 208 | 208 |
+| `src/i18n/pipeline/en.ts` / `src/i18n/pipeline/fr.ts` | 160 | 160 |
+| `src/i18n/power/en.ts` / `src/i18n/power/fr.ts` | 141 | 141 |
+| `src/i18n/ai/en.ts` / `src/i18n/ai/fr.ts` | 62 | 62 |
 
-These matching counts are a useful structural signal only; they do **not** prove key-by-key equivalence, valid runtime behavior, or native-language quality. Remaining identical English/French literals were reviewed as far as practical. Most are shared technical vocabulary, acronyms, product names or units; the remaining strings still require a complete source-level and in-app review before release approval.
+All eight English/French locale pairs have matching string-literal counts. Remaining identical values are shared technical vocabulary, product names, units, GitHub event/YAML identifiers or shell commands. The French pipeline UI labels for workflow and runner were translated in this continuation. Matching counts do **not** prove key-by-key equivalence, valid runtime behavior, or native-language quality; in-app review is still required.
 
 ## Other rebrand changes already committed
 
-- `index.html` — removed the legacy local-storage migration key, corrected the bootstrap script, updated the Apple touch icon reference and social preview image.
+- `index.html` — removed the legacy local-storage migration key, corrected the bootstrap script and metadata; this continuation also repaired the malformed script terminator and selected the PNG Apple touch icon.
 - `src/editor/HelpDialog.tsx` — replaced the old repository link and removed the old live-site link.
 - `src/ai/ask.ts` — maps only Arabic, English and French to supported locale dictionaries.
 - `src/ai/plan.ts` — removed the Persian language entry and updated the AI board's product description.
@@ -39,6 +43,16 @@ These matching counts are a useful structural signal only; they do **not** prove
 - `src/toolbox/Toolbox.tsx` — clarified Arabic numeral keyboard handling.
 - `src/pipeline/Board.tsx` — removed the Persian-specific comment while preserving RTL text handling.
 - `src/i18n/power/en.ts` and `src/i18n/power/fr.ts` — corrected the regional mains-frequency wording.
+- `README.ar.md` — corrected the repository issue URL, stale logo description, misleading live-demo badge and invalid table markup.
+
+
+## Additional incomplete-file corrections in this continuation
+
+- `index.html` — repaired a malformed inline-script closing sequence (`</script>ipt>`) that could invalidate the document, and changed the Apple touch icon to the existing 180×180 PNG asset with an explicit MIME type and size. A source-level check confirms balanced script tags and absence of the malformed suffix.
+- `README.ar.md` — corrected the logo alternative text to describe the circuit-node-wave mark, removed a misleading “Live demo” badge that linked only to the repository, corrected the GitHub Issues URL, aligned the opening product description with the broader circuits-and-robotics positioning, and fixed a nested table-cell markup error. Source-level checks confirm matching opening/closing `td` and `tr` counts.
+- `src/i18n/pipeline/fr.ts` — translated the remaining user-facing “Workflow” and “Runner” labels and explanatory copy into French.
+- `README.fr.md`, `src/components/AboutDialog.tsx`, `src/i18n/index.ts`, `src/i18n/hydraulics/fr.ts`, `src/i18n/power/fr.ts` and `src/i18n/ai/fr.ts` were inspected. No further obvious incomplete French copy was identified in this pass.
+- GitHub code-search requests for `circuitlab.app`, `sbc.om`, `CircuitLab`, `Persian` and `fa-IR` returned zero matches, but GitHub marked those search results incomplete; this is not treated as a definitive repository-wide clean scan.
 
 ## Remaining release blockers
 
