@@ -9,7 +9,7 @@
 const VERSION = '__VERSION__'
 const PAGES = `dawralab-pages-${VERSION}`
 const ASSETS = `dawralab-assets-${VERSION}`
-const START = ['/', '/manifest.webmanifest', '/favicon.svg', '/logo.svg', '/icons/icon-192.png']
+const START = ['/', '/manifest.webmanifest', '/favicon.svg', '/logo.svg']
 
 self.addEventListener('install', (event) => {
   event.waitUntil(caches.open(PAGES).then((cache) => cache.addAll(START)))
