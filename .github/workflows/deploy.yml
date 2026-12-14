@@ -92,7 +92,7 @@ jobs:
               echo
               git log --no-merges --pretty='- %s' "$previous..HEAD"
             else
-              echo "The first public release of Circuit Lab: a circuit simulator for kids in English, Persian and Arabic."
+              echo "The first public release of Circuit Lab: a circuit simulator for kids in Arabic, English and French."
             fi
             echo
             echo "Live at https://circuitlab.app"
