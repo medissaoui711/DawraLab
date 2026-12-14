@@ -24,7 +24,7 @@ type SettingsState = {
 export const useSettings = create<SettingsState>()(
   persist(
     (set) => ({
-      lang: 'en',
+      lang: 'ar',
       theme: 'light',
       sound: true,
       wireColor: 'auto',
@@ -37,6 +37,6 @@ export const useSettings = create<SettingsState>()(
         set((s) => (s.completed.includes(id) ? s : { completed: [...s.completed, id] })),
       resetMissions: () => set({ completed: [] }),
     }),
-    { name: 'circuit-lab:settings', version: 1 },
+    { name: 'dawralab:settings', version: 2 },
   ),
 )
