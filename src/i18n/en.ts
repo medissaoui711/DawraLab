@@ -1510,7 +1510,7 @@ export const en: Dictionary = {
     signal: 'S reads',
     noPower: 'No power',
     samples: {
-      lcd: 'Hello, world!\nI built this!\nCircuit Lab\nHave a nice day',
+      lcd: 'Hello, world!\nI built this!\nDawraLab\nHave a nice day',
       oled: 'Hello!',
       tft: 'Hello, world!',
       matrix: 'Welcome!\nGold 18K • Best price today',
