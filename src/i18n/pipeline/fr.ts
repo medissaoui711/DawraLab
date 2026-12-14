@@ -1,280 +1,277 @@
 import type { PipelineBook } from './types'
 
-const code = (text: string) => `“${text}”`
+const code = (text: string) => `« ${text} »`
 
 export const frPipeline: PipelineBook = {
   title: 'Laboratoire de pipelines',
-  workflow: 'Flux de travail',
-  list: (items) => (items.length <= 1 ? (items[0] ?? '') : `${items.slice(0, -1).join(', ')} and ${items.at(-1)}`),
+  workflow: 'Workflow',
+  list: (items) => (items.length <= 1 ? (items[0] ?? '') : `${items.slice(0, -1).join(', ')} et ${items.at(-1)}`),
   examples: {
     circuitlab: {
-      name: 'DawraLab: check, release, publish',
-      description: 'The real workflow this site is published with',
+      name: 'DawraLab : vérification, version et publication',
+      description: 'Le workflow utilisé pour publier ce site',
     },
-    node: { name: 'Node.js CI', description: 'Lint and a test matrix side by side, then one build' },
-    pull: { name: 'Pull request checks', description: 'Three checks at once, then a preview site' },
-    docker: { name: 'Build and deploy', description: 'Docker image, staging, then production with approval' },
-    release: { name: 'Release on a tag', description: 'Build for three systems, publish, tell the team' },
+    node: { name: 'CI Node.js', description: 'Analyse statique et tests en parallèle, puis une compilation' },
+    pull: { name: 'Vérifications de pull request', description: 'Trois contrôles en parallèle, puis un site de prévisualisation' },
+    docker: { name: 'Compilation et déploiement', description: 'Image Docker, environnement de préproduction, puis production avec approbation' },
+    release: { name: 'Publication à partir d’un tag', description: 'Compilation pour trois systèmes, publication et notification de l’équipe' },
   },
-  yours: 'Your workflow',
+  yours: 'Votre workflow',
   controls: {
     run: 'Exécuter',
     pause: 'Mettre en pause',
     resume: 'Reprendre',
-    again: 'Run again',
-    restart: 'Start over',
-    cancel: 'Cancel run',
+    again: 'Relancer',
+    restart: 'Recommencer',
+    cancel: 'Annuler l’exécution',
     speed: 'Vitesse',
-    clock: 'Simulated time',
+    clock: 'Temps simulé',
   },
   run: {
     ready: 'Prêt',
-    'not-triggered': 'Not triggered',
+    'not-triggered': 'Non déclenché',
     running: 'En cours',
-    waiting: 'Waiting for approval',
-    success: 'Passed',
-    failure: 'Failed',
-    cancelled: 'Cancelled',
+    waiting: 'En attente d’approbation',
+    success: 'Réussi',
+    failure: 'Échec',
+    cancelled: 'Annulé',
   },
   job: {
     ready: 'Prêt',
-    pending: 'Waiting for its needs',
-    waiting: 'Waiting for approval',
-    queued: 'Waiting for a runner',
+    pending: 'En attente des dépendances',
+    waiting: 'En attente d’approbation',
+    queued: 'En attente d’un runner',
     running: 'En cours',
-    success: 'Passed',
-    failure: 'Failed',
-    cancelled: 'Cancelled',
-    skipped: 'Skipped',
+    success: 'Réussi',
+    failure: 'Échec',
+    cancelled: 'Annulé',
+    skipped: 'Ignoré',
   },
   events: {
     push: 'Push',
     pull_request: 'Pull request',
-    pull_request_target: 'Pull request (target)',
-    workflow_dispatch: 'Run by hand',
-    schedule: 'On a schedule',
-    release: 'Release',
-    workflow_call: 'Called by another workflow',
-    workflow_run: 'After another workflow',
-    merge_group: 'Merge queue',
+    pull_request_target: 'Pull request (cible)',
+    workflow_dispatch: 'Lancement manuel',
+    schedule: 'Planification',
+    release: 'Publication',
+    workflow_call: 'Appelé par un autre workflow',
+    workflow_run: 'Après un autre workflow',
+    merge_group: 'File de fusion',
     issues: 'Issue',
-    issue_comment: 'Issue comment',
+    issue_comment: 'Commentaire sur une issue',
   },
-  trigger: { title: 'Trigger', fire: 'Fire the event', fired: 'Fired', off: 'Not triggered', listens: 'Listens to' },
+  trigger: { title: 'Déclencheur', fire: 'Déclencher l’événement', fired: 'Déclenché', off: 'Non déclenché', listens: 'Écoute' },
   why: (r) => {
     switch (r.code) {
       case 'noSuchEvent':
-        return `The workflow doesn't listen to ${code(r.event)}.`
+        return `Le workflow n’écoute pas l’événement ${code(r.event)}.`
       case 'branch':
         return r.ignore
-          ? `${code(r.name)} matches branches-ignore: ${r.patterns.join(', ')}.`
-          : `${code(r.name)} isn't in branches: ${r.patterns.join(', ')}.`
+          ? `${code(r.name)} correspond au filtre branches-ignore : ${r.patterns.join(', ')}.`
+          : `${code(r.name)} ne correspond à aucune branche du filtre : ${r.patterns.join(', ')}.`
       case 'tag':
         return r.ignore
-          ? `${code(r.name)} matches tags-ignore: ${r.patterns.join(', ')}.`
-          : `${code(r.name)} isn't in tags: ${r.patterns.join(', ')}.`
+          ? `${code(r.name)} correspond au filtre tags-ignore : ${r.patterns.join(', ')}.`
+          : `${code(r.name)} ne correspond à aucun tag du filtre : ${r.patterns.join(', ')}.`
       case 'onlyTags':
-        return 'This push trigger only listens to tags, not branches.'
+        return 'Ce déclencheur push écoute uniquement les tags, pas les branches.'
       case 'onlyBranches':
-        return 'This push trigger only listens to branches, not tags.'
+        return 'Ce déclencheur push écoute uniquement les branches, pas les tags.'
       case 'types':
-        return `It only listens to these activity types: ${r.types.join(', ')}.`
+        return `Il écoute uniquement les types d’activité suivants : ${r.types.join(', ')}.`
     }
   },
   card: {
-    copies: (n) => `${n} copies`,
-    waitingFor: (env) => `Waiting for someone to approve ${code(env)}`,
-    approve: 'Approve',
-    reject: 'Reject',
-    skippedIf: 'Skipped: its if: was false',
-    skippedNeeds: "Skipped: a job it needs didn't succeed",
-    cancelled: 'Cancelled before it ran',
-    rejected: 'The deployment was rejected',
-    failFast: 'Cancelled: another copy failed (fail-fast)',
-    breakStep: 'Make this step fail',
-    fixStep: 'Let this step pass again',
-    protected: 'needs approval',
-    added: 'GitHub adds this step to every job',
-    waitsFor: (jobs) => `Waits for ${jobs}`,
+    copies: (n) => `${n} instances`,
+    waitingFor: (env) => `En attente de l’approbation de ${code(env)}`,
+    approve: 'Approuver',
+    reject: 'Refuser',
+    skippedIf: 'Ignoré : la condition if: est fausse',
+    skippedNeeds: 'Ignoré : une dépendance n’a pas réussi',
+    cancelled: 'Annulé avant le démarrage',
+    rejected: 'Le déploiement a été refusé',
+    failFast: 'Annulé : une autre instance a échoué (fail-fast)',
+    breakStep: 'Faire échouer cette étape',
+    fixStep: 'Faire réussir cette étape',
+    protected: 'approbation requise',
+    added: 'GitHub ajoute cette étape à chaque job',
+    waitsFor: (jobs) => `Attend ${jobs}`,
   },
-  result: { title: 'Run result', hint: 'Lights up green only when no job failed' },
-  tabs: { scenario: 'Set up', logs: 'Logs', yaml: 'YAML', guide: 'How it works' },
+  result: { title: 'Résultat de l’exécution', hint: 'Le voyant passe au vert uniquement si aucun job n’a échoué' },
+  tabs: { scenario: 'Configuration', logs: 'Journaux', yaml: 'YAML', guide: 'Fonctionnement' },
   scenario: {
-    event: 'Event',
-    pushTo: 'Push to',
-    branchPush: 'a branch',
-    tagPush: 'a tag',
-    branch: 'Branch',
+    event: 'Événement',
+    pushTo: 'Envoyer vers',
+    branchPush: 'une branche',
+    tagPush: 'un tag',
+    branch: 'Branche',
     tag: 'Tag',
-    from: 'From branch',
-    into: 'Into branch',
-    inputs: 'Inputs',
-    crons: 'Runs at',
-    starts: 'This event starts the workflow.',
-    paths: 'paths: filters are read as “a matching file changed”.',
-    outputs: 'Step outputs',
-    outputsHelp: 'What the scripts would write to $GITHUB_OUTPUT. Later conditions read these values.',
-    reviews: 'Protected environments',
-    reviewsHelp: 'A job deploying to a protected environment waits until someone approves it.',
-    failures: 'Steps set to fail',
-    failuresHelp: 'Click the bug on any step on the board to make it fail.',
-    clear: 'Let them all pass',
-    noEnvironments: 'No job deploys to an environment.',
-    noOutputs: 'No condition reads a step output.',
+    from: 'Branche source',
+    into: 'Branche cible',
+    inputs: 'Entrées',
+    crons: 'Exécutions à',
+    starts: 'Cet événement démarre le workflow.',
+    paths: 'Les filtres paths: sont interprétés comme « un fichier correspondant a été modifié ».',
+    outputs: 'Sorties des étapes',
+    outputsHelp: 'Valeurs que les scripts écriraient dans $GITHUB_OUTPUT. Les conditions suivantes peuvent les lire.',
+    reviews: 'Environnements protégés',
+    reviewsHelp: 'Un job qui déploie vers un environnement protégé attend l’approbation d’une personne.',
+    failures: 'Étapes configurées en échec',
+    failuresHelp: 'Cliquez sur le symbole d’erreur d’une étape sur le tableau pour la faire échouer.',
+    clear: 'Faire réussir toutes les étapes',
+    noEnvironments: 'Aucun job ne déploie vers un environnement.',
+    noOutputs: 'Aucune condition ne lit la sortie d’une étape.',
   },
   logs: {
-    pick: 'Click a job on the board to read its log.',
-    history: 'What happened',
+    pick: 'Cliquez sur un job du tableau pour consulter son journal.',
+    history: 'Événements',
     runner: 'Runner',
-    needs: 'Needs',
+    needs: 'Dépendances',
     condition: 'Condition (if)',
-    yes: 'true',
-    no: 'false',
-    outputs: 'Outputs',
+    yes: 'vrai',
+    no: 'faux',
+    outputs: 'Sorties',
     environment: 'Environnement',
     copy: 'Copier',
-    notYet: 'Not started yet.',
-    skippedIf: 'Skipped: its if: was false.',
-    skippedAfter: 'Skipped: a step before it failed or the run was cancelled.',
-    forgiven: 'Failed, but continue-on-error lets the job go on.',
-    nothing: 'No lines yet.',
+    notYet: 'Pas encore démarré.',
+    skippedIf: 'Ignoré : la condition if: est fausse.',
+    skippedAfter: 'Ignoré : une étape précédente a échoué ou l’exécution a été annulée.',
+    forgiven: 'Échec toléré : continue-on-error permet au job de continuer.',
+    nothing: 'Aucune ligne pour le moment.',
   },
   yaml: {
     edit: 'Modifier',
-    apply: 'Simulate this',
+    apply: 'Simuler ce workflow',
     cancel: 'Annuler',
-    paste: 'Paste your own',
-    placeholder: 'Paste a workflow from .github/workflows/ here…',
-    local: 'Nothing is sent anywhere: the workflow is read and simulated in your browser.',
-    error: "This workflow can't be read",
+    paste: 'Coller votre workflow',
+    placeholder: 'Collez ici un workflow provenant de .github/workflows/…',
+    local: 'Aucune donnée n’est envoyée : le workflow est lu et simulé dans votre navigateur.',
+    error: 'Impossible de lire ce workflow',
   },
   problem: (p) => {
     switch (p.code) {
       case 'yaml':
-        return p.line ? `YAML error on line ${p.line}: ${p.message}` : `YAML error: ${p.message}`
+        return p.line ? `Erreur YAML à la ligne ${p.line} : ${p.message}` : `Erreur YAML : ${p.message}`
       case 'notMap':
-        return 'A workflow is a map of keys like on: and jobs:.'
+        return 'Un workflow doit être une table de clés comme on: et jobs:.'
       case 'noOn':
-        return 'There is no on: telling GitHub when to run it.'
+        return 'La clé on: indiquant quand lancer le workflow est absente.'
       case 'noJobs':
-        return 'There are no jobs: to run.'
+        return 'Aucun job à exécuter n’est défini.'
       case 'unknownNeed':
-        return `The job ${code(p.job)} needs ${code(p.need)}, but there is no such job.`
+        return `Le job ${code(p.job)} dépend de ${code(p.need)}, mais ce job n’existe pas.`
       case 'cycle':
-        return `These jobs need each other in a loop: ${p.jobs.join(', ')}.`
+        return `Ces jobs dépendent les uns des autres en boucle : ${p.jobs.join(', ')}.`
     }
   },
   narrate: {
-    ready: (event) => `Press Run to fire the ${event} event and send current through the pipeline.`,
-    off: "The event doesn't match the trigger's filters, so nothing runs: the battery isn't connected.",
-    running: (job, step) => `${job} is running ${code(step)}.`,
-    together: (jobs) => `${jobs} are running at the same time, each on its own machine.`,
-    queued: (job) => `${job} is waiting for a free runner.`,
-    waiting: (job, env) => `${job} is waiting for a person to approve ${code(env)}.`,
+    ready: (event) => `Appuyez sur Exécuter pour déclencher l’événement ${event} et faire circuler le signal dans le pipeline.`,
+    off: 'Les filtres du déclencheur ne correspondent pas à cet événement : rien ne démarre et le circuit reste ouvert.',
+    running: (job, step) => `${job} exécute ${code(step)}.`,
+    together: (jobs) => `${jobs} s’exécutent en parallèle, chacun sur sa propre machine.`,
+    queued: (job) => `${job} attend qu’un runner soit disponible.`,
+    waiting: (job, env) => `${job} attend qu’une personne approuve ${code(env)}.`,
     done: {
-      success: (time) => `The run passed in ${time}. Every job that ran succeeded.`,
-      failure: (time) => `The run failed after ${time}. Jobs that needed the failed one were skipped.`,
-      cancelled: (time) => `The run was cancelled after ${time}.`,
+      success: (time) => `L’exécution a réussi en ${time}. Tous les jobs lancés ont réussi.`,
+      failure: (time) => `L’exécution a échoué après ${time}. Les jobs dépendant du job en échec ont été ignorés.`,
+      cancelled: (time) => `L’exécution a été annulée après ${time}.`,
     },
   },
   history: (e, name) => {
     switch (e.kind) {
       case 'trigger':
-        return 'The event fired: the workflow starts.'
+        return 'L’événement est déclenché : le workflow démarre.'
       case 'cancel':
-        return 'Someone cancelled the run.'
+        return 'Une personne a annulé l’exécution.'
       case 'job-skip':
         return e.reason === 'if'
-          ? `${name(e.job)} was skipped: its if: was false.`
+          ? `${name(e.job)} a été ignoré : sa condition if: était fausse.`
           : e.reason === 'needs'
-            ? `${name(e.job)} was skipped: a job it needs didn't succeed.`
-            : `${name(e.job)} was cancelled before it started.`
+            ? `${name(e.job)} a été ignoré : une de ses dépendances n’a pas réussi.`
+            : `${name(e.job)} a été annulé avant son démarrage.`
       case 'job-wait':
-        return `${name(e.job)} waits for approval to deploy to ${code(e.env)}.`
+        return `${name(e.job)} attend l’approbation du déploiement vers ${code(e.env)}.`
       case 'job-approve':
-        return `${code(e.env)} was approved: ${name(e.job)} goes ahead.`
+        return `${code(e.env)} a été approuvé : ${name(e.job)} peut continuer.`
       case 'job-reject':
-        return `${code(e.env)} was rejected: ${name(e.job)} fails.`
+        return `${code(e.env)} a été refusé : ${name(e.job)} échoue.`
       case 'job-start':
         return e.copies > 1
-          ? `${name(e.job)} starts on ${e.copies} machines at once.`
-          : `${name(e.job)} starts on ${e.runner}.`
+          ? `${name(e.job)} démarre simultanément sur ${e.copies} machines.`
+          : `${name(e.job)} démarre sur ${e.runner}.`
       case 'step-fail':
         return e.forgiven
-          ? `${code(e.step)} failed in ${name(e.job)}, but continue-on-error lets it go on.`
-          : `${code(e.step)} failed in ${name(e.job)}${e.lane ? ` (${e.lane})` : ''}.`
+          ? `${code(e.step)} a échoué dans ${name(e.job)}, mais continue-on-error permet de poursuivre.`
+          : `${code(e.step)} a échoué dans ${name(e.job)}${e.lane ? ` (${e.lane})` : ''}.`
       case 'fail-fast':
-        return `fail-fast: the other copies of ${name(e.job)} are cancelled.`
+        return `fail-fast : les autres instances de ${name(e.job)} sont annulées.`
       case 'job-end':
-        return `${name(e.job)}: ${{ success: 'passed', failure: 'failed', cancelled: 'cancelled', skipped: 'skipped' }[e.conclusion]}.`
+        return `${name(e.job)} : ${{ success: 'réussi', failure: 'en échec', cancelled: 'annulé', skipped: 'ignoré' }[e.conclusion]}.`
       case 'run-end':
-        return { success: 'The run passed.', failure: 'The run failed.', cancelled: 'The run was cancelled.' }[
-          e.conclusion
-        ]
+        return { success: 'L’exécution a réussi.', failure: 'L’exécution a échoué.', cancelled: 'L’exécution a été annulée.' }[e.conclusion]
     }
   },
   timeline: {
     title: 'Chronologie',
-    hint: 'Drag along it to replay any moment. Bars side by side ran at the same time.',
+    hint: 'Faites glisser le curseur pour revoir un instant précis. Les barres côte à côte correspondent à des tâches exécutées en parallèle.',
   },
   guide: {
-    intro:
-      'A workflow is a circuit for your code. An event closes the switch, current flows into the jobs, and each job lights up as its steps run. Follow the wires to see what waits for what.',
+    intro: 'Un workflow est un circuit pour votre code. Un événement ferme l’interrupteur, le signal circule vers les jobs et chaque job s’allume au fil de ses étapes. Suivez les connexions pour comprendre les dépendances.',
     pairs: [
       {
-        circuit: 'Battery and switch',
-        workflow: 'on: (the trigger)',
-        text: 'Nothing runs until an event happens: a push, a pull request, “Run workflow” or a schedule. Filters like branches: [main] decide which events count.',
+        circuit: 'Batterie et interrupteur',
+        workflow: 'on: (déclencheur)',
+        text: 'Rien ne démarre avant un événement : push, pull request, lancement manuel ou planification. Les filtres comme branches: [main] déterminent quels événements sont acceptés.',
       },
       {
-        circuit: 'A part on the board',
-        workflow: 'A job',
-        text: 'Each job gets its own fresh machine, a runner, which is thrown away afterwards. Jobs share nothing unless they pass it on.',
+        circuit: 'Un composant sur le tableau',
+        workflow: 'Un job',
+        text: 'Chaque job reçoit une machine vierge, appelée runner, qui est supprimée après son utilisation. Les jobs ne partagent rien, sauf ce qu’ils transmettent explicitement.',
       },
       {
-        circuit: 'A wire',
+        circuit: 'Un fil',
         workflow: 'needs:',
-        text: 'A job starts only when every job it needs has finished. Jobs without needs start together, like branches in parallel.',
+        text: 'Un job démarre uniquement lorsque tous les jobs dont il dépend sont terminés. Les jobs sans dépendance démarrent ensemble, comme des branches en parallèle.',
       },
       {
-        circuit: 'Parts in series',
+        circuit: 'Composants en série',
         workflow: 'steps:',
-        text: 'Steps run one after another on the same machine. When one fails, the rest are skipped, like a break in a series circuit.',
+        text: 'Les étapes s’exécutent l’une après l’autre sur la même machine. Lorsqu’une étape échoue, les suivantes sont ignorées, comme une coupure dans un circuit en série.',
       },
       {
-        circuit: 'A switch',
+        circuit: 'Un interrupteur',
         workflow: 'if:',
-        text: 'A condition decides whether a job or step runs. Without always() or failure() in it, it only runs when everything before it succeeded.',
+        text: 'Une condition décide si un job ou une étape doit s’exécuter. Sans always() ou failure(), l’exécution dépend généralement de la réussite des étapes précédentes.',
       },
       {
-        circuit: 'The same part, in parallel',
+        circuit: 'Le même composant en parallèle',
         workflow: 'strategy.matrix',
-        text: 'The job is copied for every combination, such as Node 20, 22 and 24. With fail-fast, one failing copy cancels the others.',
+        text: 'Le job est dupliqué pour chaque combinaison, par exemple Node 20, 22 et 24. Avec fail-fast, l’échec d’une instance annule les autres.',
       },
       {
-        circuit: 'A switch someone presses',
+        circuit: 'Un interrupteur actionné par une personne',
         workflow: 'environment:',
-        text: 'A protected environment waits until a person approves the deployment.',
+        text: 'Un environnement protégé attend l’approbation d’une personne avant le déploiement.',
       },
       {
-        circuit: 'A signal on a wire',
-        workflow: 'outputs and artifacts',
-        text: 'Jobs hand values to later jobs through outputs, and files through artifacts, because each machine starts empty.',
+        circuit: 'Un signal sur un fil',
+        workflow: 'outputs et artifacts',
+        text: 'Les jobs transmettent des valeurs aux jobs suivants avec outputs et des fichiers avec artifacts, car chaque machine démarre dans un environnement vierge.',
       },
       {
-        circuit: 'The bulb',
-        workflow: 'The run result',
-        text: 'The run is green only when no job failed. Skipped jobs do not count as failures.',
+        circuit: 'L’ampoule',
+        workflow: 'Résultat de l’exécution',
+        text: 'Le résultat global est vert uniquement lorsqu’aucun job n’a échoué. Un job ignoré n’est pas considéré comme un échec.',
       },
     ],
-    tryTitle: 'Try this',
+    tryTitle: 'À essayer',
     tries: [
-      'Press Run and watch the current flow from the trigger through every job.',
-      'Click the bug on a test step, then run again: the wire breaks and the jobs after it are skipped.',
-      'Change the branch to feature/login: the trigger’s filter keeps the workflow from starting.',
-      'In Node.js CI, break the tests on one Node version: fail-fast cancels the other copies.',
-      'In Build and deploy, push the tag v1.4.0: production waits for your approval.',
-      'Drag along the timeline to replay any moment of the run.',
+      'Appuyez sur Exécuter et observez le signal parcourir le déclencheur puis chaque job.',
+      'Cliquez sur le symbole d’erreur d’une étape de test, puis relancez : la connexion est interrompue et les jobs dépendants sont ignorés.',
+      'Remplacez la branche par feature/login : le filtre du déclencheur empêche le workflow de démarrer.',
+      'Dans CI Node.js, faites échouer les tests sur une version de Node : fail-fast annule les autres instances.',
+      'Dans Compilation et déploiement, envoyez le tag v1.4.0 : la production attend votre approbation.',
+      'Faites glisser le curseur de la chronologie pour revoir chaque instant de l’exécution.',
     ],
   },
 }
