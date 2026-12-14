@@ -125,13 +125,13 @@ export const frTelecom: TelecomBook = {
     },
     say: {
       offhook: () =>
-        'Lifting the handset closes the loop: the exchange’s 48 V makes a current flow through the phone, the exchange notices and plays a dial tone.',
+        'Décrocher le combiné ferme la boucle électrique : les 48 V du central font circuler un courant dans le téléphone. Le central détecte cette consommation et envoie la tonalité d’invitation à numéroter.',
       dial: () =>
         'Chaque touche émet simultanément deux tonalités (DTMF). Par exemple, 5 = 770 Hz + 1 336 Hz. Le central reconnaît le numéro et choisit une route vers l’autre central.',
       ring: () =>
         'Le central distant envoie sur l’autre ligne une tension alternative d’environ 75 à 90 V à 20–25 Hz : elle fait sonner le téléphone. Décrocher permet de répondre.',
       setup: (_tech, radio) =>
-        `Your phone asks the tower (${radio.tower}) for a channel. The core network (${radio.core}) checks your SIM and looks up which cell the other phone is in.`,
+        `Votre téléphone demande un canal à l’antenne-relais (${radio.tower}). Le cœur de réseau (${radio.core}) vérifie votre carte SIM et recherche la cellule à laquelle l’autre téléphone est connecté.`,
       page: () =>
         'Le réseau recherche l’autre téléphone via les antennes-relais de sa zone. Le téléphone répond, reçoit son propre canal et commence à sonner.',
       push: () =>
@@ -204,13 +204,13 @@ export const frTelecom: TelecomBook = {
     note: (n) => {
       switch (n.code) {
         case 'noCodec':
-          return 'No voice codec: the voice takes 64 kbit/s instead of about 12, so a tower can carry about five times fewer calls.'
+          return 'Aucun codec vocal : la voix utilise 64 kbit/s au lieu d’environ 12 kbit/s. Une antenne-relais peut donc transporter environ cinq fois moins d’appels.'
         case 'weak':
-          return `Weak signal (${round(n.dbm)} dBm): the voice may break up.`
+          return `Signal faible (${round(n.dbm)} dBm) : la voix peut devenir hachée ou se couper.`
         case 'noAmp':
-          return 'No power amplifier before the sending antenna: it is only heard very close by.'
+          return 'Aucun amplificateur de puissance avant l’antenne émettrice : le signal n’est audible qu’à très courte distance.'
         case 'noLna':
-          return 'No amplifier after the receiving antenna: faint signals get lost in the noise.'
+          return 'Aucun amplificateur après l’antenne réceptrice : les signaux faibles se perdent dans le bruit.'
       }
     },
     signal: (dbm, bars) => `${round(dbm)} dBm · ${bars}/4`,
@@ -246,9 +246,9 @@ export const frTelecom: TelecomBook = {
     constellation: 'Constellation',
     sent: 'Envoyé',
     received: 'Reçu',
-    errors: (wrong, total) => `${wrong} of ${total} bits wrong`,
-    bitsPerSymbol: (n) => `${n} bit${n === 1 ? '' : 's'} per symbol`,
-    speed: (mbps) => `In a 20 MHz channel: about ${round(mbps)} Mbit/s`,
+    errors: (wrong, total) => `${wrong} bits erronés sur ${total}`,
+    bitsPerSymbol: (n) => `${n} bit${n === 1 ? '' : 's'} par symbole`,
+    speed: (mbps) => `Dans un canal de 20 MHz : environ ${round(mbps)} Mbit/s`,
     analog:
       'Les transmissions AM et FM transportent directement l’onde sonore, et non des bits : l’AM modifie l’amplitude de l’onde, tandis que la FM modifie sa fréquence. Le bruit se traduit simplement par un souffle audible.',
     tip: 'Chaque point représente un symbole que le récepteur peut distinguer. Plus il y a de points, plus chaque symbole transporte de bits et plus le débit augmente ; toutefois, les points sont alors plus rapprochés et un faible bruit suffit à les confondre. Les téléphones adaptent constamment la modulation aux variations du signal.',
@@ -432,7 +432,7 @@ export const frTelecom: TelecomBook = {
       elements: 'Antennes du réseau',
       steer: 'Direction du faisceau',
     },
-    refs: { field: 'Un terrain de football', bus: 'A bus', person: 'Une personne', phone: 'Un téléphone', coin: 'Une pièce de monnaie', grain: 'Un grain de riz' },
+    refs: { field: 'Un terrain de football', bus: 'Un autobus', person: 'Une personne', phone: 'Un téléphone', coin: 'Une pièce de monnaie', grain: 'Un grain de riz' },
     regions: {
       radio: 'Radio',
       microwave: 'Micro-ondes',
@@ -560,7 +560,7 @@ export const frTelecom: TelecomBook = {
       { icon: 'SOS', text: 'Appels d’urgence uniquement : votre opérateur n’est pas disponible, mais un autre réseau est accessible.' },
     ],
     speedsHint: 'Débit descendant réel typique de chaque génération et durée nécessaire pour télécharger une chanson de 5 Mo.',
-    song: (time) => `5 MB song: ${time}`,
+    song: (time) => `Chanson de 5 Mo : ${time}`,
     terms: [
       { term: 'SIM', text: 'Une petite carte à puce contenant votre identité d’abonné (IMSI) et une clé secrète ; le réseau les utilise pour vérifier votre identité.' },
       { term: 'Station de base', text: 'Les équipements radio d’une antenne-relais : BTS (2G), NodeB (3G), eNodeB (4G) et gNodeB (5G).' },
