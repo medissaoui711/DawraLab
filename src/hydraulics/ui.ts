@@ -1,10 +1,10 @@
 import { useI18n, type Lang } from '@/i18n'
 import { arHydraulics } from '@/i18n/hydraulics/ar'
 import { enHydraulics } from '@/i18n/hydraulics/en'
-import { faHydraulics } from '@/i18n/hydraulics/fa'
+import { frHydraulics } from '@/i18n/hydraulics/fr'
 import type { HydraulicsBook } from '@/i18n/hydraulics/types'
 
-const BOOKS: Record<Lang, HydraulicsBook> = { en: enHydraulics, fa: faHydraulics, ar: arHydraulics }
+const BOOKS: Record<Lang, HydraulicsBook> = { ar: arHydraulics, en: enHydraulics, fr: frHydraulics }
 
 /** Water, and the colours the lab draws with. */
 export const WATER = '#0ea5e9'
