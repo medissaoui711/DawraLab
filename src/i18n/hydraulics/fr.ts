@@ -1,11 +1,11 @@
 import type { HydraulicsBook } from './types'
 
 export const frHydraulics: HydraulicsBook = {
-  title: 'Hydraulics Lab',
-  modes: { home: 'Water at home', basics: 'Laws of fluids', machines: 'Hydraulic machines', city: 'Water tower and town' },
-  why: 'In everyday life',
+  title: 'Laboratoire hydraulique',
+  modes: { home: 'L’eau à la maison', basics: 'Lois des fluides', machines: 'Machines hydrauliques', city: 'Château d’eau et ville' },
+  why: 'Dans la vie quotidienne',
   model: 'The numbers come from simplified models (a sample building, smooth pipes, a sample town): they show how things behave, not exact figures.',
-  fluids: { water: 'Water', sea: 'Sea water', brine: 'Very salty water', oil: 'Oil', honey: 'Honey', mercury: 'Mercury' },
+  fluids: { water: 'Eau', sea: 'Eau de mer', brine: 'Eau très salée', oil: 'Huile', honey: 'Miel', mercury: 'Mercure' },
   home: {
     intro: 'A four-storey building on one main pipe. Open and close the taps and watch the pressure on every floor: this is why the shower goes weak when someone turns on the kitchen tap. The pipes are solved like a circuit, with pressure as voltage and flow as current.',
     hint: 'Tap an outlet to open or close it.',
@@ -20,11 +20,11 @@ export const frHydraulics: HydraulicsBook = {
     floor: 'Floor',
     ground: 'Ground floor',
     fixtures: { shower: 'Shower', tap: 'Kitchen tap', washer: 'Washing machine', hose: 'Garden hose' },
-    pressure: 'Pressure',
-    total: 'Total flow',
+    pressure: 'Pression',
+    total: 'Débit total',
     perHour: 'In one hour',
-    open: 'Open outlets',
-    comfort: { good: 'Strong', weak: 'Weak', trickle: 'A trickle', dry: 'No water' },
+    open: 'Ouvrir les sorties',
+    comfort: { good: 'Fort', weak: 'Faible', trickle: 'Un filet d’eau', dry: 'Pas d’eau' },
     presets: { quiet: 'One shower', morning: 'Morning rush', garden: 'Watering the garden', all: 'Everything open' },
     lessons: [
       'Height costs pressure: 10 m of height is about 1 bar. So upper floors always have less.',
@@ -148,7 +148,7 @@ export const frHydraulics: HydraulicsBook = {
       close: 'Shut the valve',
       pressure: 'Pump pressure',
       valve: 'Valve opening',
-      water: 'Water',
+      water: 'Eau',
       electric: 'Electricity',
     },
   },
