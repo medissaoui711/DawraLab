@@ -1,7 +1,7 @@
 import type { TelecomBook } from './types'
 
 const round = (n: number) => Math.round(n)
-const forms = { analog: 'analog voltage', digital: 'bits', rf: 'an RF signal', radio: 'a radio wave', light: 'light' } as const
+const forms = { analog: 'tension analogique', digital: 'bits', rf: 'un signal RF', radio: 'une onde radio', light: 'light' } as const
 
 export const frTelecom: TelecomBook = {
   title: 'Laboratoire des télécommunications',
@@ -15,91 +15,91 @@ export const frTelecom: TelecomBook = {
     walkie: 'Direct radio (walkie-talkie)',
   },
   forms: {
-    analog: { name: 'Analogique', hint: 'a voltage shaped like the sound wave' },
-    digital: { name: 'Bits', hint: 'numbers: zeros and ones' },
-    rf: { name: 'RF', hint: 'a radio-frequency signal in a cable' },
-    radio: { name: 'Onde radio', hint: 'an electromagnetic wave in the air' },
-    light: { name: 'Lumière', hint: 'flashes of light in a glass fibre' },
+    analog: { name: 'Analogique', hint: 'une tension qui reproduit la forme de l’onde sonore' },
+    digital: { name: 'Bits', hint: 'des nombres : des zéros et des uns' },
+    rf: { name: 'RF', hint: 'un signal radiofréquence dans un câble' },
+    radio: { name: 'Onde radio', hint: 'une onde électromagnétique qui se propage dans l’air' },
+    light: { name: 'Lumière', hint: 'des impulsions lumineuses dans une fibre de verre' },
   },
   parts: {
     mic: {
       name: 'Microphone',
       does: 'Son → tension',
-      inside: 'A thin membrane moves with the air; a coil, a capacitor or, in old phones, carbon grains turn that movement into a changing voltage.',
+      inside: 'Une fine membrane vibre avec l’air. Une bobine, un condensateur ou, dans les anciens téléphones, des grains de charbon transforment ce mouvement en tension variable.',
     },
     adc: {
       name: 'ADC',
       does: 'Tension → bits',
-      inside: 'The analog-to-digital converter measures the voltage 8,000 times a second (enough for a voice) and writes each measurement as a number.',
+      inside: 'Le convertisseur analogique-numérique mesure la tension 8 000 fois par seconde, ce qui suffit pour la voix, puis enregistre chaque mesure sous forme de nombre.',
     },
     codec: {
       name: 'Voice codec',
       does: 'Compresse la voix',
-      inside: 'It models how a voice is made and sends only the model’s settings: about 12 kbit/s instead of 64, so far more calls fit in the air. The other side rebuilds the voice.',
+      inside: 'Il modélise la production de la voix et transmet uniquement les paramètres du modèle : environ 12 kbit/s au lieu de 64. Davantage d’appels peuvent ainsi partager les ondes. Le correspondant reconstitue ensuite la voix.',
     },
     modulator: {
       name: 'Modulator',
       does: 'Bits → signal radio',
-      inside: 'It writes each group of bits onto a carrier wave by setting its amplitude and phase (GMSK, QPSK, QAM …). See the Modulation section.',
+      inside: 'Il inscrit chaque groupe de bits sur une onde porteuse en réglant son amplitude et sa phase (GMSK, QPSK, QAM…). Consultez la section Modulation.',
     },
     amplifier: {
       name: 'Amplifier',
       does: 'Amplifie le signal',
-      inside: 'Sending, a power amplifier (PA) gives the signal the strength to reach the tower. Receiving, a low-noise amplifier (LNA) lifts the faint signal from the antenna without adding much noise.',
+      inside: 'À l’émission, l’amplificateur de puissance (PA) renforce le signal pour qu’il atteigne l’antenne-relais. À la réception, l’amplificateur à faible bruit (LNA) relève le faible signal capté par l’antenne en ajoutant peu de bruit.',
     },
     antenna: {
       name: 'Antenna',
       does: 'Signal ↔ onde radio',
-      inside: 'A piece of metal sized to the frequency. Current moving in it radiates a wave; a passing wave makes a tiny current in it.',
+      inside: 'Une pièce métallique dimensionnée selon la fréquence. Le courant qui la traverse rayonne une onde ; une onde incidente y induit un faible courant.',
     },
     air: {
       name: 'Air',
       does: 'The radio wave travels',
-      inside: 'The wave spreads out and weakens with distance, walls, trees and rain. Higher frequencies weaken faster and get through walls worse.',
+      inside: 'L’onde se disperse et s’affaiblit avec la distance, les murs, les arbres et la pluie. Les fréquences élevées s’atténuent plus vite et traversent moins bien les murs.',
     },
     tower: {
       name: 'Antenne-relais',
       does: 'Radio ↔ network',
-      inside: 'Antennas on a mast plus a base station (BTS, NodeB, eNodeB or gNodeB) that talks to every phone in its cell and to the network over the backhaul.',
+      inside: 'Des antennes installées sur un mât et une station de base (BTS, NodeB, eNodeB ou gNodeB) communiquent avec les téléphones de la cellule et avec le réseau via la liaison de collecte.',
     },
     fiber: {
       name: 'Fibre',
       does: 'Lumière sur de longues distances',
-      inside: 'A hair-thin glass thread. Light flashes bounce along inside it (total internal reflection) for tens of kilometres with little loss.',
+      inside: 'Un filament de verre très fin. Des impulsions lumineuses s’y propagent par réflexion totale interne sur des dizaines de kilomètres avec peu de pertes.',
     },
     core: {
       name: 'Core network',
       does: 'Repère et met en relation',
-      inside: 'The operator’s computers: they check the SIM, keep track of which cell each phone is in, connect calls, count them for the bill and link to the internet.',
+      inside: 'Les ordinateurs de l’opérateur vérifient la carte SIM, suivent la cellule utilisée par chaque téléphone, établissent les appels, comptabilisent leur durée pour la facturation et assurent l’accès à Internet.',
     },
     demodulator: {
       name: 'Demodulator',
       does: 'Signal radio → bits',
-      inside: 'It measures the amplitude and phase of each symbol and picks the nearest point of the constellation: those are the bits.',
+      inside: 'Il mesure l’amplitude et la phase de chaque symbole, puis sélectionne le point le plus proche dans la constellation : il retrouve ainsi les bits.',
     },
     dac: {
       name: 'DAC',
       does: 'Bits → tension',
-      inside: 'The digital-to-analog converter turns the stream of numbers back into a smoothly changing voltage.',
+      inside: 'Le convertisseur numérique-analogique transforme la suite de nombres en une tension qui varie de manière continue.',
     },
     speaker: {
       name: 'Speaker',
       does: 'Tension → son',
-      inside: 'Current in a coil next to a magnet pushes a cone back and forth; the cone moves the air, and that is sound.',
+      inside: 'Le courant dans une bobine placée près d’un aimant fait avancer et reculer une membrane. Celle-ci met l’air en mouvement : c’est le son.',
     },
     copper: {
       name: 'Copper pair',
       does: 'La ligne téléphonique',
-      inside: 'Two twisted copper wires from your home to the exchange; the twist cancels interference. The line’s power and your voice share the same two wires.',
+      inside: 'Deux fils de cuivre torsadés relient votre domicile au central téléphonique. Le torsadage réduit les interférences ; l’alimentation de la ligne et votre voix utilisent les mêmes fils.',
     },
     exchange: {
       name: 'Exchange',
       does: 'Commutateur téléphonique',
-      inside: 'The telephone exchange powers your line with 48 V, hears the number you dial, turns the voice into 64 kbit/s of bits and connects it to the right line.',
+      inside: 'Le central téléphonique alimente votre ligne en 48 V, reçoit le numéro composé, convertit la voix en données à 64 kbit/s et la dirige vers la bonne ligne.',
     },
   },
   zones: { phoneA: 'Votre téléphone', phoneB: 'Le téléphone du correspondant', network: 'Réseau de l’opérateur', line: 'Ligne téléphonique', air: 'Air' },
-  walls: (n) => (n === 1 ? '1 wall' : `${n} walls`),
+  walls: (n) => (n === 1 ? '1 mur' : `${n} walls`),
 
   call: {
     tech: 'Réseau',
@@ -127,15 +127,15 @@ export const frTelecom: TelecomBook = {
       offhook: () =>
         'Lifting the handset closes the loop: the exchange’s 48 V makes a current flow through the phone, the exchange notices and plays a dial tone.',
       dial: () =>
-        'Each key sends two tones at once (DTMF), for example 5 = 770 Hz + 1336 Hz. The exchange hears the number and picks a route to the other exchange.',
+        'Chaque touche émet simultanément deux tonalités (DTMF). Par exemple, 5 = 770 Hz + 1 336 Hz. Le central reconnaît le numéro et choisit une route vers l’autre central.',
       ring: () =>
-        'The far exchange sends about 75–90 V of alternating current at 20–25 Hz down the other line: that is what rings the bell. Picking up answers the call.',
+        'Le central distant envoie sur l’autre ligne une tension alternative d’environ 75 à 90 V à 20–25 Hz : elle fait sonner le téléphone. Décrocher permet de répondre.',
       setup: (_tech, radio) =>
         `Your phone asks the tower (${radio.tower}) for a channel. The core network (${radio.core}) checks your SIM and looks up which cell the other phone is in.`,
       page: () =>
-        'The network pages the other phone through the towers of its area. The phone answers, gets a channel of its own and starts ringing.',
+        'Le réseau recherche l’autre téléphone via les antennes-relais de sa zone. Le téléphone répond, reçoit son propre canal et commence à sonner.',
       push: () =>
-        'Pressing the talk button: one radio sends, every radio on the same channel hears it. No tower, no network, so only within range.',
+        'Lorsque vous appuyez sur le bouton de parole, un appareil émet et tous les appareils réglés sur le même canal le reçoivent. Sans antenne-relais ni réseau, la communication reste limitée à la portée radio.',
     },
     hop: ({ hop, radio, km, walls }) => {
       switch (hop.kind) {
@@ -268,7 +268,7 @@ export const frTelecom: TelecomBook = {
     tower: 'Antenne-relais',
     gens: 'Générations',
     band: 'Bande 5G',
-    bands: { low: 'Low · 700 MHz', mid: 'Mid · 3.5 GHz', high: 'mmWave · 28 GHz' },
+    bands: { low: 'Bande basse · 700 MHz', mid: 'Bande moyenne · 3,5 GHz', high: 'Ondes millimétriques · 28 GHz' },
     aggregation: 'Deux bandes 4G simultanées (LTE+)',
     on: 'En service',
     add: 'Ajouter une antenne',
@@ -282,18 +282,18 @@ export const frTelecom: TelecomBook = {
     handover: (from, to) => `${from} → ${to}`,
     none: 'Aucun pour le moment',
     icons: {
-      none: 'No tower is close enough',
-      G: 'GPRS: 2G data, about 40 kbit/s',
-      E: 'EDGE: faster 2G (8PSK), about 200 kbit/s',
-      '3G': 'UMTS: plain 3G, about 384 kbit/s',
-      H: 'HSPA: faster 3G, up to 14 Mbit/s',
-      'H+': 'HSPA+: the fastest 3G, up to 42 Mbit/s',
-      '4G': '4G (LTE): tens of Mbit/s',
-      LTE: 'LTE: the same as 4G',
-      '4G+': 'LTE-Advanced: several 4G bands at once',
-      'LTE+': 'LTE-Advanced: several 4G bands at once',
-      '5G': '5G on a low or mid band: hundreds of Mbit/s',
-      '5G+': '5G on mmWave: over 1 Gbit/s, but only up close',
+      none: 'Aucune antenne-relais suffisamment proche',
+      G: 'GPRS : données 2G, environ 40 kbit/s',
+      E: 'EDGE : 2G plus rapide (8PSK), environ 200 kbit/s',
+      '3G': 'UMTS : 3G classique, environ 384 kbit/s',
+      H: 'HSPA : 3G plus rapide, jusqu’à 14 Mbit/s',
+      'H+': 'HSPA+ : 3G très rapide, jusqu’à 42 Mbit/s',
+      '4G': '4G (LTE) : plusieurs dizaines de Mbit/s',
+      LTE: 'LTE : équivalent de la 4G',
+      '4G+': 'LTE-Advanced : plusieurs bandes 4G simultanées',
+      'LTE+': 'LTE-Advanced : plusieurs bandes 4G simultanées',
+      '5G': '5G sur une bande basse ou moyenne : des centaines de Mbit/s',
+      '5G+': '5G en ondes millimétriques : plus de 1 Gbit/s, mais à courte portée',
     },
   },
 
