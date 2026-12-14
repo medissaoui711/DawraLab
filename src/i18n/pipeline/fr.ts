@@ -4,7 +4,7 @@ const code = (text: string) => `« ${text} »`
 
 export const frPipeline: PipelineBook = {
   title: 'Laboratoire de pipelines',
-  workflow: 'Workflow',
+  workflow: 'Flux de travail',
   list: (items) => (items.length <= 1 ? (items[0] ?? '') : `${items.slice(0, -1).join(', ')} et ${items.at(-1)}`),
   examples: {
     circuitlab: {
@@ -40,7 +40,7 @@ export const frPipeline: PipelineBook = {
     ready: 'Prêt',
     pending: 'En attente des dépendances',
     waiting: 'En attente d’approbation',
-    queued: 'En attente d’un runner',
+    queued: 'En attente d’un exécuteur',
     running: 'En cours',
     success: 'Réussi',
     failure: 'Échec',
@@ -125,7 +125,7 @@ export const frPipeline: PipelineBook = {
   logs: {
     pick: 'Cliquez sur un job du tableau pour consulter son journal.',
     history: 'Événements',
-    runner: 'Runner',
+    runner: 'Exécuteur',
     needs: 'Dépendances',
     condition: 'Condition (if)',
     yes: 'vrai',
