@@ -31,6 +31,16 @@ The following French locale files received substantial translation updates on `r
 
 **Important:** these are partial translation passes, not complete French localization. Additional English text remains in all four files, particularly long-form component lessons, telecom explanations, and the remaining toolbox tool entries. The locale files must not be considered complete or release-ready until a full key-by-key and human-language review is performed.
 
+## Additional French localization pass
+
+Further commits expanded the translation coverage:
+
+- `src/i18n/fr.ts`: 85 additional translations for display components, logic chips, industrial/communication modules, and circuit feedback.
+- `src/i18n/telecom/fr.ts`: 108 additional translations across telecom components, call-flow labels, radio coverage indicators, wave physics, modulation concepts, and mobile-generation explanations.
+- `src/i18n/toolbox/fr.ts`: 96 additional translations covering hand tools, soldering, power supplies, ESD protection, measurement tools, wiring accessories, and prototyping boards.
+
+The French locale is still not complete. A scan found additional English lesson copy in `src/i18n/learn/fr.ts`, and untranslated tool entries and UI strings remain in `src/i18n/toolbox/fr.ts`. Additional English strings remain in `src/i18n/fr.ts` and `src/i18n/telecom/fr.ts` as well. Do not mark French localization complete until the remaining string values are translated and the locale is checked against the English key structure and rendered in the application.
+
 ## Remaining release blockers
 
 ### 1. French translation parity
