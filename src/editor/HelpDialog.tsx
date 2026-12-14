@@ -13,8 +13,8 @@ import { Kbd } from '@/components/ui/kbd'
 import { Tooltip, TooltipContent, TooltipTrigger } from '@/components/ui/tooltip'
 import { useI18n } from '@/i18n'
 
-/** Where Circuit Lab's code lives. */
-const GITHUB_URL = 'https://github.com/circuitlab-app/circuitlab'
+/** DawraLab source repository. */
+const GITHUB_URL = 'https://github.com/medissaoui711/DawraLab'
 
 /** GitHub's mark (from GitHub's Octicons), in the text colour around it. */
 function GitHubMark({ className }: { className?: string }) {
@@ -86,11 +86,7 @@ export function HelpDialog({
           <BrandLogo className="size-10" />
           <div className="min-w-0 flex-1 leading-tight">
             <p className="text-sm font-semibold">{t.app.title}</p>
-            <p className="mt-0.5 flex items-center text-xs text-muted-foreground">
-              <a href="https://circuitlab.app" dir="ltr" className="underline-offset-2 hover:text-foreground hover:underline">
-                circuitlab.app
-              </a>
-              <span aria-hidden className="mx-1.5">·</span>
+            <p className="mt-0.5 text-xs text-muted-foreground">
               <a
                 href={GITHUB_URL}
                 target="_blank"
