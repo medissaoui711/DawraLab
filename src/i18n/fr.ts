@@ -1107,7 +1107,7 @@ export const fr: Dictionary = {
     hydraulicsHint: 'L’eau au quotidien, les lois des fluides, les vérins, les freins et les châteaux d’eau',
   },
   confirm: {
-    clearTitle: 'Clear the board?',
+    clearTitle: 'Effacer la carte ?',
     clearBody: 'Tous les composants et les fils seront retirés. Vous pourrez les récupérer avec Annuler.',
     loadTitle: 'Ouvrir cet exemple ?',
     loadBody: 'Cet exemple remplacera le contenu actuel de votre carte. Vous pourrez retrouver votre montage avec Annuler.',
@@ -1513,7 +1513,7 @@ export const fr: Dictionary = {
       lcd: 'Bonjour !\nJ’ai construit ceci !\nDawraLab\nBonne journée',
       oled: 'Bonjour !',
       tft: 'Bonjour !',
-      matrix: 'Welcome!\nGold 18K • Best price today',
+      matrix: 'Bienvenue !\nOr 18 carats • Meilleur prix aujourd’hui',
       citySign: 'Bienvenue dans notre ville ! • Bonne journée',
       newsTitle: 'Actualités de la ville',
       news: 'Grand spectacle de cerfs-volants au parc vendredi • Soleil et douceur toute la semaine • La nouvelle bibliothèque ouvre aujourd’hui',
