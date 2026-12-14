@@ -139,10 +139,10 @@ describe('asking the model', () => {
         { role: 'ai', text: 'Done!', pins: { P1: 'blink' } },
       ],
       'now the motor',
-      'fa',
+      'ar',
     )
     expect(messages[0].role).toBe('system')
-    expect(messages[0].content).toContain('Persian (Farsi)')
+    expect(messages[0].content).toContain('Arabic')
     expect(messages[0].content).toContain('P2 → motor')
     expect(messages[0].content).toMatch(/wall sockets/)
     expect(messages[2]).toEqual({ role: 'assistant', content: JSON.stringify({ pins: [{ pin: 'P1', mode: 'blink' }], say: 'Done!' }) })

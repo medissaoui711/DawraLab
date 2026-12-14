@@ -1,10 +1,15 @@
 import { describe, expect, it } from 'vitest'
-import { ar } from '@/i18n/ar'
-import { en } from '@/i18n/en'
-import { fa } from '@/i18n/fa'
-import { arLearn } from '@/i18n/learn/ar'
-import { enLearn } from '@/i18n/learn/en'
-import { faLearn } from '@/i18n/learn/fa'
+import { LANGUAGES, type Dictionary } from '@/i18n'
+import type { LearnBook } from '@/i18n/learn/types'
+
+const dictionaryModules = import.meta.glob('../i18n/*.ts', { eager: true }) as Record<string, Record<string, unknown>>
+const learnModules = import.meta.glob('../i18n/learn/*.ts', { eager: true }) as Record<string, Record<string, unknown>>
+const localeBooks = LANGUAGES.map(({ code }) => {
+  const dictionary = dictionaryModules[`../i18n/${code}.ts`]?.[code] as Dictionary | undefined
+  const book = learnModules[`../i18n/learn/${code}.ts`]?.[`${code}Learn`] as LearnBook | undefined
+  if (!dictionary || !book) throw new Error(`Missing locale dictionary or learning book: ${code}`)
+  return [dictionary, book] as const
+})
 import { BOARDS, PARTS, PART_ORDER, RADIOS, RADIO_TYPES, createPartData, isRadio, isTimeDependent, pinModesFor } from './catalog'
 import { boardCode } from './code'
 import { radioStep } from './devices'
@@ -84,15 +89,11 @@ function onBattery(type: PartType, volts = 4.5) {
 }
 
 describe('every new board and module', () => {
-  it('is in the parts tray and speaks English, Persian and Arabic, with a lesson in each', () => {
+  it('is in the parts tray and speaks every shipped language, with a lesson in each', () => {
     for (const type of NEW_PARTS) {
       expect(PART_ORDER).toContain(type)
       expect(Object.keys(PARTS[type].terminals).length).toBeGreaterThan(1)
-      for (const [dictionary, book] of [
-        [en, enLearn],
-        [fa, faLearn],
-        [ar, arLearn],
-      ] as const) {
+      for (const [dictionary, book] of localeBooks) {
         const words = dictionary.parts[type]
         expect(words.name && words.description && words.working, type).toBeTruthy()
         const lesson = book.parts[type]
@@ -100,7 +101,7 @@ describe('every new board and module', () => {
         expect(lesson?.like && lesson.fact, type).toBeTruthy()
       }
     }
-    for (const dictionary of [en, fa, ar]) {
+    for (const [dictionary] of localeBooks) {
       for (const type of RADIO_TYPES) {
         expect(dictionary.radio.joining[type] && dictionary.radio.receivers[type], type).toBeTruthy()
         expect(dictionary.radio.tips.joining[type] && dictionary.radio.tips.ready[type], type).toBeTruthy()
