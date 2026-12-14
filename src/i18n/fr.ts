@@ -400,7 +400,7 @@ export type Dictionary = {
       /** the SMS module, after it sent one */
       sent: string
     }
-    /** one word on the card while it joins: "Searching", "Pairing" … */
+    /** one word on the card while it joins: "Recherche", "Pairing" … */
     joining: Record<RadioType, string>
     /** who gets what it sends: a phone, the cloud, the control room … */
     receivers: Record<RadioType, string>
@@ -940,7 +940,7 @@ export const fr: Dictionary = {
       working: 'Exécute le programme',
     },
     gsm: {
-      name: 'SMS module',
+      name: 'Module SMS',
       description: 'Un téléphone mobile intégré dans une puce, avec sa propre carte SIM. Lorsque IN passe à l’état HAUT, il envoie un SMS.',
       working: 'Connecté au réseau',
     },
@@ -996,7 +996,7 @@ export const fr: Dictionary = {
     reed: 'Approcher l’aimant',
     tempSensor: 'Chaleur',
     ultrasonic: 'Distance',
-    pir: 'Wave',
+    pir: 'Onde',
     soundSensor: 'Bruit',
     gasSensor: 'Fumée',
     soilSensor: 'Eau',
@@ -1360,7 +1360,7 @@ export const fr: Dictionary = {
     clearSearch: 'Effacer la recherche',
     levelFilter: 'Niveau de difficulté',
     anyLevel: 'Tous les niveaux',
-    found: (count) => (count === 1 ? '1 example' : `${count} examples`),
+    found: (count) => (count === 1 ? '1 example' : `${count} exemples`),
     noResults: 'Aucun exemple ne correspond',
     noResultsHint: 'Essayez un autre mot ou sélectionnez « Tous les niveaux ».',
     showAll: 'Tout afficher',
@@ -1627,7 +1627,7 @@ export const fr: Dictionary = {
     ],
     speed: 'Vitesse de clignotement',
     speeds: ['Lent', 'Moyen', 'Rapide'],
-    perSecond: (n) => (n < 1 ? `1 blink every ${1 / n} seconds` : n === 1 ? '1 clignotement par seconde' : `${n} blinks a second`),
+    perSecond: (n) => (n < 1 ? `1 blink every ${1 / n} seconds` : n === 1 ? '1 clignotement par seconde' : `${n} clignotements par seconde`),
     span: 'Durée affichée à l’écran',
     seconds: (n) => `${n} seconds`,
     strength: 'Force de l’aimant',
@@ -1800,7 +1800,7 @@ export const fr: Dictionary = {
     },
     sending: 'Envoi en cours',
     ready: 'Prêt',
-    sent: (n) => `${n} sent`,
+    sent: (n) => `${n} envoyé(s)`,
     sats: (n) => `${n} satellites`,
     message: 'Message',
     phone: 'Numéro de téléphone',
