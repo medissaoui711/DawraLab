@@ -8,7 +8,7 @@ export const enPipeline: PipelineBook = {
   list: (items) => (items.length <= 1 ? (items[0] ?? '') : `${items.slice(0, -1).join(', ')} and ${items.at(-1)}`),
   examples: {
     circuitlab: {
-      name: 'Circuit Lab: check, release, publish',
+      name: 'DawraLab: check, release, publish',
       description: 'The real workflow this site is published with',
     },
     node: { name: 'Node.js CI', description: 'Lint and a test matrix side by side, then one build' },
