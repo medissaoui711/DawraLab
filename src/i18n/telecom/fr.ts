@@ -140,65 +140,65 @@ export const frTelecom: TelecomBook = {
     hop: ({ hop, radio, km, walls }) => {
       switch (hop.kind) {
         case 'mic':
-          return 'The microphone turns your voice, waves of air pressure, into a tiny changing voltage: an analog copy of the sound.'
+          return 'Le microphone transforme votre voix, c’est-à-dire les variations de pression de l’air, en une faible tension variable : une copie analogique du son.'
         case 'copper':
-          return `The copper pair carries that voltage ${km} km to the exchange. The exchange powers the phone over the same wires.`
+          return `La paire de fils de cuivre transporte cette tension sur ${km} km jusqu’au central. Le central alimente également le téléphone par ces mêmes fils.`
         case 'exchange':
           return hop.from === 'analog'
-            ? 'The exchange samples the voice 8,000 times a second at 8 bits (64 kbit/s), and switches those bits onto a fibre towards the other exchange.'
-            : 'The other exchange turns the bits back into a voltage and sends it down the other person’s copper pair.'
+            ? 'Le central échantillonne la voix 8 000 fois par seconde sur 8 bits (64 kbit/s), puis transmet ces bits par fibre optique vers l’autre central.'
+            : 'L’autre central reconvertit les bits en tension et l’envoie sur la paire de cuivre de votre correspondant.'
         case 'adc':
-          return 'The ADC measures the voltage 8,000 times a second and writes each measurement as a number: your voice is now bits.'
+          return 'Le convertisseur analogique-numérique mesure la tension 8 000 fois par seconde et enregistre chaque mesure sous forme de nombre : votre voix est désormais une suite de bits.'
         case 'codec':
-          return `The voice codec (${radio.codec}) packs the voice into about ${radio.kbps} kbit/s, keeping what the ear needs; on the far side the same codec rebuilds it.`
+          return `Le codec vocal (${radio.codec}) compresse la voix à environ ${radio.kbps} kbit/s en conservant les éléments utiles à l’oreille ; le même codec la reconstitue à l’arrivée.`
         case 'modulator':
-          return `The modulator writes the bits onto a ${radio.mhz} MHz carrier with ${radio.modulation}: each group of bits becomes one amplitude and phase of the wave.`
+          return `Le modulateur inscrit les bits sur une porteuse de ${radio.mhz} MHz avec la modulation ${radio.modulation} : chaque groupe de bits détermine une amplitude et une phase de l’onde.`
         case 'amplifier':
           return hop.from === 'rf'
-            ? 'The amplifier makes the radio signal strong enough to travel, or, after a receiving antenna, lifts the faint signal above the noise.'
-            : 'The amplifier strengthens the signal.'
+            ? 'L’amplificateur renforce le signal radio pour permettre sa propagation ou, après l’antenne de réception, augmente le faible signal afin de le distinguer du bruit.'
+            : 'L’amplificateur renforce le signal.'
         case 'antenna':
           return hop.from === 'rf'
-            ? 'The antenna turns the electrical signal into a radio wave that spreads out through the air.'
-            : 'The antenna catches a tiny part of the radio wave and turns it back into an electrical signal.'
+            ? 'L’antenne transforme le signal électrique en onde radio qui se propage dans l’air.'
+            : 'L’antenne capte une faible partie de l’onde radio et la reconvertit en signal électrique.'
         case 'air':
-          return `The radio wave travels ${km} km${walls ? ` through ${walls === 1 ? 'one wall' : `${walls} walls`}` : ''} and arrives at ${round(hop.dbm ?? 0)} dBm (${hop.bars ?? 0} of 4 bars). Distance and walls weaken it.`
+          return `L’onde radio parcourt ${km} km${walls ? ` à travers ${walls === 1 ? 'un mur' : `${walls} murs`}` : ''} et arrive à ${round(hop.dbm ?? 0)} dBm (${hop.bars ?? 0} barres sur 4). La distance et les murs l’atténuent.`
         case 'tower':
           return hop.from === 'radio'
-            ? `The tower’s base station (${radio.tower}) picks up your signal, turns it back into bits and sends them into the operator’s network over fibre.`
-            : `A tower near the other person (${radio.tower}) sends the call to their phone as a radio wave.`
+            ? `La station de base de l’antenne-relais (${radio.tower}) capte votre signal, le reconvertit en bits et les transmet au réseau de l’opérateur par fibre optique.`
+            : `Une antenne-relais proche de votre correspondant (${radio.tower}) transmet l’appel à son téléphone sous forme d’onde radio.`
         case 'fiber':
-          return `The fibre carries the call as flashes of light over ${km} km, at about 200,000 km per second.`
+          return `La fibre transporte l’appel sous forme d’impulsions lumineuses sur ${km} km, à environ 200 000 km par seconde.`
         case 'core':
-          return `The core network (${radio.core}) knows which tower the other phone is under and connects the two. In 4G and 5G the voice travels as internet packets (VoLTE, VoNR).`
+          return `Le cœur de réseau (${radio.core}) identifie l’antenne-relais à laquelle le téléphone du correspondant est connecté et établit la liaison. En 4G et 5G, la voix circule sous forme de paquets Internet (VoLTE, VoNR).`
         case 'demodulator':
-          return `The demodulator measures the amplitude and phase of each symbol and turns them back into bits (${radio.modulation}).`
+          return `Le démodulateur mesure l’amplitude et la phase de chaque symbole afin de les reconvertir en bits (${radio.modulation}).`
         case 'dac':
-          return 'The DAC turns the numbers back into a smoothly changing voltage.'
+          return 'Le convertisseur numérique-analogique transforme les nombres en une tension qui varie continuellement.'
         case 'speaker':
-          return 'The speaker turns the voltage into moving air: the other person hears your voice. Their reply comes back the same way, in the other direction.'
+          return 'Le haut-parleur transforme la tension en vibrations de l’air : votre correspondant entend votre voix. Sa réponse revient par le même chemin, dans l’autre sens.'
       }
     },
     problem: (p, name) => {
       switch (p.code) {
         case 'noMic':
-          return 'There is no microphone: every call starts with one.'
+          return 'Aucun microphone n’est présent : chaque appel commence par lui.'
         case 'wrongInput':
           return p.wants.length
-            ? `The ${name(p.kind)} needs ${p.wants.map((f) => forms[f]).join(' or ')} but gets ${forms[p.got]}. Something that turns one into the other is missing before it.`
-            : `Nothing can go into the ${name(p.kind)}: it is where a call starts.`
+            ? `Le composant ${name(p.kind)} nécessite ${p.wants.map((f) => forms[f]).join(' ou ')} mais reçoit ${forms[p.got]}. Il manque en amont un élément qui effectue cette conversion.`
+            : `Aucun signal ne peut entrer dans ${name(p.kind)} : c’est le point de départ d’un appel.`
         case 'off':
-          return `The ${name(p.kind)} is switched off or cut: the signal stops here.`
+          return `${name(p.kind)} est désactivé ou déconnecté : le signal s’arrête ici.`
         case 'deadEnd':
-          return `The signal leaves the ${name(p.kind)} as ${forms[p.form]} but goes nowhere. Wire it to the next part.`
+          return `Le signal quitte ${name(p.kind)} sous la forme ${forms[p.form]}, mais n’aboutit nulle part. Reliez-le au composant suivant.`
         case 'loop':
-          return 'The wires go round in a circle and never reach a speaker.'
+          return 'Les fils forment une boucle qui ne mène jamais à un haut-parleur.'
         case 'noSignal':
-          return `Too weak: ${round(p.dbm)} dBm arrives after ${p.km} km, but at least ${round(p.need)} dBm is needed. Come closer, remove walls, add an amplifier or use a lower frequency (2G reaches further than 5G).`
+          return `Signal trop faible : ${round(p.dbm)} dBm arrivent après ${p.km} km, alors qu’au moins ${round(p.need)} dBm sont nécessaires. Rapprochez-vous, réduisez les obstacles, ajoutez un amplificateur ou utilisez une fréquence plus basse (la 2G porte plus loin que la 5G).`
         case 'noCore':
-          return 'Two towers cannot connect a call on their own: the core network has to find the other phone and join the two. Put the core network between them.'
+          return 'Deux antennes-relais ne peuvent pas établir seules un appel : le cœur de réseau doit localiser l’autre téléphone et relier les deux. Placez le cœur de réseau entre elles.'
         case 'longLine':
-          return `${p.km} km of copper is too long: the voice fades away. Real lines stay under about 8 km; longer distances use fibre.`
+          return `Une ligne de cuivre de ${p.km} km est trop longue : la voix s’atténue. Les lignes réelles restent généralement sous environ 8 km ; au-delà, on utilise la fibre optique.`
       }
     },
     note: (n) => {
@@ -456,18 +456,18 @@ export const frTelecom: TelecomBook = {
       light: 'Lumière verte',
       xray: 'Rayons X',
     },
-    media: { air: 'Air', water: 'Water', glass: 'Verre', core: 'Fibre core', cladding: 'Gaine optique' },
-    dopplerCases: { car: 'Car · 120 km/h · 3.5 GHz', train: 'Train · 350 km/h · 3.5 GHz', satellite: 'LEO satellite · 2 GHz' },
+    media: { air: 'Air', water: 'Eau', glass: 'Verre', core: 'Cœur de fibre', cladding: 'Gaine optique' },
+    dopplerCases: { car: 'Voiture · 120 km/h · 3,5 GHz', train: 'Train · 350 km/h · 3,5 GHz', satellite: 'Satellite en orbite basse · 2 GHz' },
     db: {
-      title: 'Decibels: multiplying by adding',
+      title: 'Décibels : multiplier revient à additionner',
       rows: [
-        { db: '+3 dB', text: 'twice the power' },
-        { db: '+10 dB', text: 'ten times the power' },
-        { db: '−20 dB', text: 'a hundredth' },
+        { db: '+3 dB', text: 'puissance multipliée par deux' },
+        { db: '+10 dB', text: 'puissance multipliée par dix' },
+        { db: '−20 dB', text: 'un centième' },
         { db: '0 dBm', text: '1 milliwatt' },
         { db: '30 dBm', text: '1 watt' },
-        { db: '43 dBm', text: '20 W: one sector of a tower' },
-        { db: '−100 dBm', text: '0.1 picowatt: a usable phone signal' },
+        { db: '43 dBm', text: '20 W : un secteur d’une antenne-relais' },
+        { db: '−100 dBm', text: '0,1 picowatt : signal exploitable par un téléphone' },
       ],
     },
   },
@@ -477,7 +477,7 @@ export const frTelecom: TelecomBook = {
     phone: {
       intro: 'Bien avant les mobiles, un téléphone se composait d’un microphone, d’un écouteur, d’une sonnerie et d’un interrupteur, reliés au central par deux fils de cuivre.',
       steps: [
-        { title: 'The line', text: 'Two copper wires run from your home to the exchange. The exchange keeps 48 V DC on them, which is why a classic phone works even in a power cut.' },
+        { title: 'La ligne', text: 'Deux fils de cuivre relient votre domicile au central téléphonique. Celui-ci maintient une tension continue de 48 V sur la ligne, ce qui permet à un téléphone classique de fonctionner même en cas de coupure de courant.' },
         { title: 'Décroché', text: 'Lifting the handset closes a switch: about 20–40 mA flows, the exchange notices and plays a dial tone.' },
         { title: 'Numérotation', text: 'Rotary dials broke the current into pulses (3 = three clicks). Keypads send two tones per key (DTMF): one from the row, one from the column.' },
         { title: 'Switching', text: 'Operators once joined calls by hand with plugs. Then came mechanical switches, and today digital exchanges carry every call as 64 kbit/s of bits, often over fibre.' },
