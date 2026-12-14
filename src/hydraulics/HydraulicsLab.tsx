@@ -1,6 +1,7 @@
 import { Building2, Cog, Droplets, ShowerHead } from 'lucide-react'
 import { create } from 'zustand'
 import { persist } from 'zustand/middleware'
+import { dawraStorage } from '@/store/dawraStorage'
 import { Separator } from '@/components/ui/separator'
 import { LabSwitcher } from '@/editor/LabSwitcher'
 import { LanguageMenu, ThemeToggle } from '@/editor/TopBar'
@@ -24,6 +25,7 @@ const ICONS = { home: ShowerHead, basics: Droplets, machines: Cog, city: Buildin
 const useHydraulics = create<{ mode: HydraulicsMode; setMode: (mode: HydraulicsMode) => void }>()(
   persist((set) => ({ mode: 'home', setMode: (mode) => set({ mode }) }), {
     name: 'dawralab:hydraulics',
+      storage: dawraStorage,
     version: 1,
     merge: (saved, current) => {
       const mode = (saved as { mode?: HydraulicsMode } | undefined)?.mode
