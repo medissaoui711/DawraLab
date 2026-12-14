@@ -2,7 +2,7 @@
   "id": "/",
   "name": "DawraLab",
   "short_name": "DawraLab",
-  "description": "A browser-based 3D laboratory for electrical circuits and robotics. Learn, build and experiment in Arabic, English and French.",
+  "description": "مختبر ثلاثي الأبعاد للدوائر الكهربائية والروبوتات. تعلّم وابنِ واستكشف بالعربية والإنجليزية والفرنسية.",
   "lang": "ar",
   "dir": "rtl",
   "start_url": "/",
