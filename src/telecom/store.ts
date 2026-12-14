@@ -256,7 +256,7 @@ export const useTelecom = create<TelecomState>()(
       setWalkAt: (walkAt) => set({ walkAt, phone: alongRoute(walkAt) }),
     }),
     {
-      name: 'circuit-lab:telecom',
+      name: 'dawralab:telecom',
       version: 1,
       partialize: (s) => ({ mode: s.mode, tech: s.tech, scheme: s.scheme, text: s.text, snr: s.snr, lteLabel: s.lteLabel }),
       merge: (saved, current) => {

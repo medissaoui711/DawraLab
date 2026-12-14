@@ -95,7 +95,7 @@ export const useToolbox = create<ToolboxState>()(
       nextQuestion: () => set((s) => (s.round && s.picks.length > s.at ? { at: s.at + 1 } : {})),
     }),
     {
-      name: 'circuit-lab:toolbox',
+      name: 'dawralab:toolbox',
       version: 1,
       // only what the child did is kept; the box always opens closed
       partialize: (s) => ({ seen: s.seen, kit: s.kit, best: s.best }),

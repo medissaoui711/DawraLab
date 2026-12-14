@@ -26,7 +26,7 @@ const ICONS = { grid: Zap, basics: Activity, plants: Factory, home: House }
 
 const usePower = create<{ mode: PowerMode; setMode: (mode: PowerMode) => void }>()(
   persist((set) => ({ mode: 'grid', setMode: (mode) => set({ mode }) }), {
-    name: 'circuit-lab:power',
+    name: 'dawralab:power',
     version: 1,
     merge: (saved, current) => {
       const mode = (saved as { mode?: PowerMode } | undefined)?.mode
