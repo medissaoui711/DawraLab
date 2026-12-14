@@ -33,7 +33,7 @@ export const frPower: PowerBook = {
       ac: {
         title: 'Courant alternatif',
         law: 'V_crête = √2 · V_eff · T = 1 / f',
-        text: 'La tension du secteur varie périodiquement comme une sinusoïde : 50 fois par seconde en Europe et en Iran (60 fois dans une grande partie des Amériques). La valeur « 230 V » est la valeur efficace : elle produit le même échauffement qu’une tension continue de 230 V. La valeur maximale atteint environ 325 V.',
+        text: 'La tension du secteur varie périodiquement comme une sinusoïde : 50 fois par seconde dans de nombreux pays (60 Hz en Amérique du Nord et dans certaines autres régions). La valeur « 230 V » est la valeur efficace : elle produit le même échauffement qu’une tension continue de 230 V. La valeur maximale atteint environ 325 V.',
         why: 'Le courant alternatif s’est imposé parce que les transformateurs permettent facilement d’élever et d’abaisser la tension. Aujourd’hui, les liaisons très longues ou sous-marines utilisent aussi le courant continu à haute tension (HVDC).',
       },
       generator: {
