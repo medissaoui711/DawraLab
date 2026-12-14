@@ -67,7 +67,7 @@ describe("this project's own workflow (.github/workflows/deploy.yml)", () => {
   it('reads its jobs, needs, triggers and lines', () => {
     expect(workflow.jobs.map((j) => j.id)).toEqual(['check', 'release', 'publish'])
     expect(workflow.jobs.find((j) => j.id === 'publish')?.needs).toEqual(['check'])
-    expect(workflow.triggers.map((t) => t.event)).toEqual(['push', 'workflow_dispatch'])
+    expect(workflow.triggers.map((t) => t.event)).toEqual(['workflow_dispatch'])
     const check = workflow.jobs[0]
     expect(check.steps.length).toBe(9)
     expect(check.steps[4].name).toBe('Test the circuit solver and every example')
@@ -80,7 +80,7 @@ describe("this project's own workflow (.github/workflows/deploy.yml)", () => {
     expect(knob?.options.sort()).toEqual(['false', 'true'])
   })
 
-  it('a push to main with a new version checks, then releases and publishes side by side', () => {
+  it('a manual run with a new version checks, then releases and publishes side by side', () => {
     const run = simulate(workflow, scenario(workflow), noActions)
     expect(run.conclusion).toBe('success')
     const { check, release, publish } = run.jobs
@@ -95,9 +95,9 @@ describe("this project's own workflow (.github/workflows/deploy.yml)", () => {
     const s = scenario(workflow)
     const run = simulate(workflow, { ...s, knobs: { ...s.knobs, 'check.version.new': 'false' } }, noActions)
     expect(run.jobs.release).toMatchObject({ conclusion: 'skipped', reason: 'if' })
-    expect(run.jobs.publish).toMatchObject({ conclusion: 'skipped', reason: 'if' })
+    expect(run.jobs.publish.conclusion).toBe('success')
     const prepare = run.jobs.check.lanes[0].steps.find((s) => s.name === 'Prepare the site')
-    expect(prepare?.conclusion).toBe('skipped')
+    expect(prepare?.conclusion).toBe('success')
     expect(run.conclusion).toBe('success')
   })
 
@@ -108,11 +108,11 @@ describe("this project's own workflow (.github/workflows/deploy.yml)", () => {
     expect(run.jobs.publish.conclusion).toBe('success')
   })
 
-  it('a push to another branch does not start it', () => {
+  it('a push event does not start the manual-only workflow', () => {
     const s = scenario(workflow)
-    const run = simulate(workflow, { ...s, event: { ...s.event, branch: 'feature/login' } }, noActions)
+    const run = simulate(workflow, { ...s, event: { ...s.event, event: 'push', branch: 'feature/login' } }, noActions)
     expect(run.triggered).toBe(false)
-    expect(run.notTriggered).toMatchObject({ code: 'branch', name: 'feature/login', patterns: ['main'] })
+    expect(run.notTriggered).toMatchObject({ code: 'noSuchEvent', event: 'push' })
   })
 
   it('a failing test skips the rest of the job and every job that needs it', () => {
