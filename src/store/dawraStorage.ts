@@ -1,11 +1,11 @@
-import { createJSONStorage } from 'zustand/middleware'
+import { createJSONStorage, type StateStorage } from 'zustand/middleware'
 
 /**
  * DawraLab storage with a one-way compatibility read for CircuitLab-era data.
  * Existing browser state is copied to the new key on first access and is never
  * discarded during migration.
  */
-const legacyCompatibleStorage = {
+export const dawraStateStorage: StateStorage = {
   getItem(name: string): string | null {
     const current = localStorage.getItem(name)
     if (current !== null) return current
@@ -25,4 +25,4 @@ const legacyCompatibleStorage = {
   },
 }
 
-export const dawraStorage = createJSONStorage(() => legacyCompatibleStorage)
+export const dawraStorage = createJSONStorage(() => dawraStateStorage)

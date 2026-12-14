@@ -1,6 +1,7 @@
 import { create } from 'zustand'
-import { createJSONStorage, persist } from 'zustand/middleware'
+import { persist } from 'zustand/middleware'
 import type { PinMode } from '@/circuit/types'
+import { dawraStorage } from '@/store/dawraStorage'
 import { DEFAULT_HOST, listModels, normalizeHost, OllamaError, pickModel, warmUp, type ModelInfo, type OllamaProblem } from './ollama'
 import type { PinChange } from './plan'
 
@@ -133,7 +134,6 @@ export const useAiChat = create<AiState>()(
       name: 'dawralab:ai',
       storage: dawraStorage,
       version: 1,
-      storage: createJSONStorage(() => localStorage),
       partialize: (s) => ({ host: s.host, model: s.model, chats: s.chats }),
     },
   ),
