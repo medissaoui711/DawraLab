@@ -9,7 +9,7 @@
 const VERSION = '__VERSION__'
 const PAGES = `dawralab-pages-${VERSION}`
 const ASSETS = `dawralab-assets-${VERSION}`
-const START = ['/', '/manifest.webmanifest', '/favicon.svg', '/logo.svg']
+const START = ['/', '/manifest.webmanifest', '/favicon.svg', '/logo.svg', '/apple-touch-icon.svg', '/icons/dawralab-icon.svg', '/icons/dawralab-maskable.svg', '/og-image.svg']
 
 self.addEventListener('install', (event) => {
   event.waitUntil(caches.open(PAGES).then((cache) => cache.addAll(START)))
@@ -19,7 +19,7 @@ self.addEventListener('activate', (event) => {
   event.waitUntil(
     (async () => {
       for (const key of await caches.keys()) {
-        if (key.startsWith('dawralab-') && key !== PAGES && key !== ASSETS) await caches.delete(key)
+        if ((key.startsWith('dawralab-') && key !== PAGES && key !== ASSETS) || key.startsWith('circuit-lab-')) await caches.delete(key)
       }
       await self.clients.claim()
     })(),
