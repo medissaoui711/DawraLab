@@ -13,7 +13,7 @@ The complete Phase 01 deliverables are consolidated in [DAWRALAB_REQUIREMENTS_SP
 - Existing Ollama, if retained, is optional, user-controlled, disabled by default, never prompted, and outside core journeys.
 - Preserve deterministic board-code generation only where already present. It is educational output, not hardware testing, flashing or execution.
 - Vercel is the intended hosting platform, replacing GitHub Pages.
-- The legacy workflow publishing to `circuitlab.app` must be retired before release. GAP-001 remains a hard release blocker.
+- The legacy workflow publishing to `github.com/medissaoui711/DawraLab` must be retired before release. GAP-001 remains a hard release blocker.
 - Project data stays local; user-initiated export/import is required for MVP portability.
 
 ## Delivery classification
