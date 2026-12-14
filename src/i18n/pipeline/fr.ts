@@ -169,7 +169,7 @@ export const frPipeline: PipelineBook = {
     off: 'Les filtres du déclencheur ne correspondent pas à cet événement : rien ne démarre et le circuit reste ouvert.',
     running: (job, step) => `${job} exécute ${code(step)}.`,
     together: (jobs) => `${jobs} s’exécutent en parallèle, chacun sur sa propre machine.`,
-    queued: (job) => `${job} attend qu’un runner soit disponible.`,
+    queued: (job) => `${job} attend qu’un exécuteur soit disponible.`,
     waiting: (job, env) => `${job} attend qu’une personne approuve ${code(env)}.`,
     done: {
       success: (time) => `L’exécution a réussi en ${time}. Tous les jobs lancés ont réussi.`,
@@ -226,7 +226,7 @@ export const frPipeline: PipelineBook = {
       {
         circuit: 'Un composant sur le tableau',
         workflow: 'Un job',
-        text: 'Chaque job reçoit une machine vierge, appelée runner, qui est supprimée après son utilisation. Les jobs ne partagent rien, sauf ce qu’ils transmettent explicitement.',
+        text: 'Chaque job reçoit une machine vierge, appelée exécuteur, qui est supprimée après son utilisation. Les jobs ne partagent rien, sauf ce qu’ils transmettent explicitement.',
       },
       {
         circuit: 'Un fil',
