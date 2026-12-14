@@ -14,9 +14,9 @@ import { useSettings } from '@/store/settings'
  * first time the app is idle, so it is ready before anyone opens a part.
  */
 const LOADERS: Record<Lang, () => Promise<LearnBook>> = {
-  en: () => import('@/i18n/learn/en').then((m) => m.enLearn),
-  fa: () => import('@/i18n/learn/fa').then((m) => m.faLearn),
   ar: () => import('@/i18n/learn/ar').then((m) => m.arLearn),
+  en: () => import('@/i18n/learn/en').then((m) => m.enLearn),
+  fr: () => import('@/i18n/learn/fr').then((m) => m.frLearn),
 }
 const books: Partial<Record<Lang, LearnBook>> = {}
 const loading = new Set<Lang>()
