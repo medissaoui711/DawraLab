@@ -13,15 +13,6 @@ on:
       - reopened
       - ready_for_review
       - edited
-  pull_request_target:
-    branches:
-      - main
-    types:
-      - opened
-      - synchronize
-      - reopened
-      - ready_for_review
-      - edited
 
 permissions:
   contents: read
