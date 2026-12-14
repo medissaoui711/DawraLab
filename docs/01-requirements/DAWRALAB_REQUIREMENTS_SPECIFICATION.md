@@ -1,10 +1,105 @@
 # DawraLab — Phase 01 Product Requirements Specification
 
-**Status:** Draft for owner review · **Version:** 0.1.0 · **Date:** 2026-12-14  
+**Status:** Draft for owner review · **Version:** 0.2.0 · **Date:** 2026-12-14  
 **Repository baseline:** `main` at `34b448777bdfac2d2d4b4fd1367f50beb151848a`  
 **Branch:** `docs/phase-01`
 
-> Requirements and analysis only. No application code, workflow, assets, package configuration, or visual identity is changed by this specification.
+> Requirements and analysis only. This is the authoritative owner-decision amendment 0.2. No application code, workflow, assets, Vercel configuration, or visual identity is changed.
+
+## Owner Decision Amendment 0.2 — Authoritative Overrides
+
+This amendment records the owner's latest decisions and takes precedence over any conflicting wording in the original Phase 01 draft. All existing feature groups remain protected from unapproved removal.
+
+### Approved product and MVP boundaries
+
+- DawraLab is a **free** product. No accounts, cloud sync, server-side project storage, subscriptions, paid plans, or paid services are part of MVP.
+- **AI is not part of the product core or MVP.** Do not add new AI engineering features or make AI part of onboarding, navigation, or core journeys.
+- Existing Ollama integration, if retained, is **optional, user-controlled, disabled by default**, and outside the core use path. Never ask users to install, start, or activate Ollama. No core function may depend on it.
+- Preserve deterministic board-code generation only where it already exists. It is educational output; it does not test, flash, validate on, or execute code on physical hardware.
+- **Vercel is the intended hosting platform**, replacing GitHub Pages as the deployment target.
+- The legacy GitHub Actions workflow publishing to `circuitlab.app` must be retired before release. Its automatic and manual publishing paths must no longer be relied upon. GAP-001 remains a hard release blocker until the legacy path is disabled/removed and independently verified.
+- Project data remains local. **User-initiated export and import are required MVP retention/portability capabilities.** No cloud backup or sync.
+- Arabic and RTL remain mandatory first-class requirements. Existing English/Persian support is preserved unless a later owner decision changes release language policy.
+
+### Delivery status vocabulary
+
+| Status | Meaning |
+|---|---|
+| **Existing** | Evidenced in the current repository baseline; preserve and regression-test. Phase 01 has not runtime-verified it. |
+| **Required for release** | Must be implemented or verified before production approval; not claimed as currently implemented unless separately evidenced. |
+| **Deferred** | Outside the MVP core/release path. Existing source may remain protected, but the feature is not required for core use. |
+
+### Authoritative scope and feature classification
+
+| Capability | Status | Release interpretation |
+|---|---|---|
+| Circuit editor, component catalog, wiring, solver/simulation, instruments and supported 3D models | Existing | Preserve; regression-test core workflows. |
+| Examples, lessons, missions, toolbox and quiz/starter utilities | Existing | Preserve; learner journey must work without AI. |
+| Power, Hydraulics, Telecom and Pipeline labs | Existing | Preserve all; exact MVP launch prominence remains an owner decision, not permission to delete. Pipeline remains simulation-only. |
+| Arabic/RTL, English and Persian localization infrastructure | Existing | Arabic/RTL parity is Required for release; do not defer Arabic. |
+| Browser-local persistence | Existing | Preserve; local save/reload behavior is Required for release. |
+| Deterministic board-code generation | Existing | Preserve only where already implemented; educational output only. |
+| Ollama board/chat/planning integration | Deferred | Optional experiment only, off by default, no prompt to start, no core dependency. |
+| Advanced AI tutor/agent/design/optimization or new AI engineering features | Deferred | Not in product core or MVP. |
+| User project export | Required for release | Portable, versioned, user-initiated file; local-only. |
+| User project import | Required for release | Validate before load; reject malformed/unsupported input safely; do not silently overwrite current work. |
+| Learner and practitioner journeys over shared project state | Required for release | Distinct needs and depth; no AI dependency. |
+| Vercel hosting target | Required for release | Configure and verify in a separately authorized deployment phase; not configured here. |
+| Retirement of old circuitlab.app publishing workflow | Required for release | Disable/remove auto and manual legacy publishing paths, verify no accidental release. Not performed in this phase. |
+| Accounts, cloud sync, backend project storage, paid services | Deferred | Explicitly excluded from MVP. |
+
+### Updated functional requirements and acceptance criteria
+
+| ID | Requirement | Status | Acceptance criteria |
+|---|---|---|---|
+| FR-AI-01 | No AI capability is part of the core product or MVP. | Required for release | Core journeys make no AI calls and work with AI integrations absent. |
+| FR-AI-02 | Ollama remains optional, user-controlled and off by default if retained. | Required for release | Fresh user state has it disabled; no install/start/activation prompt; no core dependency. |
+| FR-CODE-01 | Keep deterministic code generation only where it already exists. | Existing | Generated output is labeled educational; no claim of physical testing, flashing or execution. |
+| FR-PORT-01 | Export a project to a portable, versioned file. | Required for release | Export round-trip preserves supported project state without accounts or network. |
+| FR-PORT-02 | Import a project file locally with validation and safe confirmation. | Required for release | Valid file imports; malformed/unsupported/oversized file is rejected; current work is not silently lost. |
+| FR-DEPLOY-01 | Use Vercel as the intended hosting platform. | Required for release | Deployment configuration and preview/production behavior are reviewed and verified in a separately authorized phase. |
+| FR-DEPLOY-02 | Retire the old automatic/manual circuitlab.app publishing workflow. | Required for release | No active push-to-main or manual path can publish the old site or create an unintended legacy release. |
+| FR-LOCAL-01 | Keep project persistence local; no accounts or cloud sync. | Required for release | Save/reload works locally; no server-side project storage or sync dependency. |
+
+### Updated non-functional and release acceptance criteria
+
+- **NFR-AI:** The application remains fully useful when Ollama and all AI services are absent. Optional Ollama is off by default and never requested during onboarding.
+- **NFR-PORT:** Export/import uses a versioned format, validates untrusted files, handles unsupported versions safely, and never silently destroys the currently open project.
+- **NFR-PRIV:** Project content stays in browser-local storage and user-controlled exported files; no account or cloud-sync service is introduced.
+- **NFR-HOST:** Vercel is the target hosting platform. Do not treat GitHub Pages or `circuitlab.app` as the future production target.
+- **NFR-REL:** No release until GAP-001 is closed, legacy auto/manual publication is disabled/removed and verified, and Vercel configuration is separately reviewed and approved.
+
+### Updated requirements traceability rows
+
+| Requirement | Business link | Candidate area | Journey / use case | Planned verification | Release evidence |
+|---|---|---|---|---|---|
+| FR-AI-01 / FR-AI-02 | BUS-005, BUS-006, BUS-014 | Core app and optional Ollama boundary | Core journeys; JNY-006 / UC-008 | TST-NO-AI-CORE | Core workflows work with AI absent; Ollama disabled by default and never prompted. |
+| FR-CODE-01 | BUS-007, BUS-013 | Existing deterministic code generator | JNY-003 / UC-003 | TST-CODE-EDU | Educational-only disclosure; no hardware execution/testing claim. |
+| FR-PORT-01 / FR-PORT-02 | BUS-010 | Local project store and export/import modules | JNY-008 / UC-011 | TST-PORT-ROUNDTRIP | Versioned export/import round-trip and safe invalid-file handling. |
+| FR-LOCAL-01 | BUS-010, BUS-014 | Existing browser-local stores | JNY-001, JNY-003 / UC-009 | TST-LOCAL-ONLY | Local save/reload; no account/cloud dependency. |
+| FR-DEPLOY-01 | BUS-011 | Future Vercel project/build configuration | Release runbook | TST-VERCEL-REL | Vercel preview/production settings reviewed and deployment verified only after authorization. |
+| FR-DEPLOY-02 | BUS-011 | Legacy GitHub Actions workflow, Pages/CNAME/domain references | Release runbook | TST-LEGACY-PUBLISH-BLOCK | No automatic/manual legacy publishing path; GAP-001 closed. |
+
+### Updated risk and release gate
+
+- **RSK-001 / GAP-001 — P0:** Legacy workflow may auto-publish on `main` or publish manually to `circuitlab.app`. Mitigation: do not run it; separately disable/remove both triggers and legacy publication/release behavior; verify before any production release.
+- **RSK-006 — P1:** Local-only storage can be lost with browser data. Mitigation: make export/import a release requirement and communicate local-only retention clearly.
+- **RSK-007 — P2:** Optional Ollama may confuse users or create local-network/privacy exposure. Mitigation: disabled by default, never prompted, outside core UX, with explicit user action only.
+- **RSK-017 — P0:** Vercel target is not yet configured or verified. Mitigation: deployment configuration and verification belong to a separately authorized phase; no deployment in Phase 01.
+
+Phase 01 release acceptance must include: local save/reload; export/import round-trip; core flows with no AI; optional Ollama off by default and not prompted; Arabic/RTL critical-flow parity; simulation/code-generation limitations disclosed; Vercel target documented; legacy circuitlab.app workflow disabled/removed and verified before release. No workflow execution or Vercel deployment is permitted in this phase.
+
+### Owner decisions still open
+
+1. Confirm whether all four engineering labs are included in first-release navigation/prominence. All remain protected from removal.
+2. Choose audience entry model: explicit Learner/Practitioner selection or adaptive default with persistent switching.
+3. Confirm whether English and Persian require simultaneous parity at first release alongside mandatory Arabic/RTL.
+4. Confirm whether educators are a first-class target persona or a learner-track use case.
+5. Confirm launch region, privacy/legal owner and support channel before production readiness.
+
+**Settled by the owner:** free product; no accounts/cloud sync/paid services; AI excluded from core/MVP; Ollama optional and off by default; deterministic educational code generation only where already present; local storage plus export/import; Vercel target; no workflow execution or Vercel deployment now.
+
+**Implementation boundary:** This amendment is documentation-only on `docs/phase-01`. It does not modify app code, identity, workflow files or Vercel configuration. It does not disable the legacy workflow yet; that operational change is explicitly deferred to a separately authorized task. GAP-001 remains a hard release blocker.
 
 ## 1. Project Overview
 
