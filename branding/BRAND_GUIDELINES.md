@@ -4,8 +4,10 @@
 **Version:** 1.0.0-draft  
 **Status:** Draft for owner review  
 **Phase:** Brand identity  
-**Repository branch:** `brand/phase-02`  
+**Repository branch:** `rebrand-v1`  
 **Date:** 2026-12-14
+
+> **Scope clarification:** This document remains a draft identity reference pending owner approval. The Phase 02 scope statements below describe the original document-preparation scope on 2026-12-14; they do not describe the full current contents of `rebrand-v1`. Current implementation findings are tracked in `docs/REBRAND_V1_REMAINING_AUDIT.md`.
 
 ## 1. Brand strategy
 
@@ -264,7 +266,7 @@ Target **WCAG 2.2 AA** for text and essential controls. Contrast figures below a
 - Before launch: trademark search, domain search, social handle review, legal review, and written owner approval of the chosen name and mark.
 - Record licenses for every font, icon pack and third-party asset used in the final delivered identity.
 - Do not alter or remove the original repository LICENSE, copyright notices or third-party notices.
-- Phase 02 is documentation and original SVG identity-source work only. No application code, package files, HTML, PWA assets/configuration, workflow, Vercel settings or deployment are changed.
+- **Historical Phase 02 scope (2026-12-14):** the original identity-document deliverable covered documentation and original SVG source assets only. This historical boundary is not a claim that the current `rebrand-v1` branch contains no application, package, HTML, PWA or workflow changes; consult `docs/REBRAND_V1_REMAINING_AUDIT.md` for the current branch status.
 
 ## 12. Approval checklist
 
