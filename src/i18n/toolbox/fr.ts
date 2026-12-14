@@ -1,7 +1,7 @@
 import type { ToolboxBook } from './types'
 
 export const frToolbox: ToolboxBook = {
-  title: 'Toolbox',
+  title: 'Boîte à outils',
   intro: 'Real tools that real makers use. Pick one to see what it does and how to use it safely.',
   explored: (seen, total) => `${seen} of ${total} explored`,
   rules: {
@@ -33,13 +33,13 @@ export const frToolbox: ToolboxBook = {
     back: 'All tools',
     previous: 'Previous tool',
     next: 'Next tool',
-    close: 'Close',
+    close: 'Fermer',
     position: (index, total) => `${index} of ${total}`,
   },
   search: {
     label: 'Find a tool',
     placeholder: 'Find a tool…',
-    clear: 'Clear',
+    clear: 'Effacer',
     found: (count) => (count === 1 ? '1 tool found' : `${count} tools found`),
     none: (query) => `No tool called “${query}”.`,
     hint: 'Try a shorter word, like “wire”, “meter” or “cut”.',
@@ -50,9 +50,9 @@ export const frToolbox: ToolboxBook = {
     add: 'Add to the board',
   },
   quiz: {
-    title: 'Which tool?',
+    title: 'Quel outil ?',
     blurb: 'Pick the right tool for each job.',
-    start: 'Start',
+    start: 'Commencer',
     progress: (index, total) => `Question ${index} of ${total}`,
     pick: 'Which tool do you need?',
     right: 'Yes, that’s the one!',
@@ -178,7 +178,7 @@ export const frToolbox: ToolboxBook = {
     },
   },
   kit: {
-    title: 'Starter kit',
+    title: 'Kit de démarrage',
     blurb: 'The first 12 tools a new maker needs.',
     intro: 'These are the first tools to get. Tick the ones you already have.',
     progress: (ticked, total) => `${ticked} of ${total} ticked`,
