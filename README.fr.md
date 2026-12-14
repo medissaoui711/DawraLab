@@ -83,11 +83,11 @@ Pour l’essayer :
 
 La disponibilité dépend du modèle installé, de la configuration locale et de la compatibilité du navigateur. DawraLab ne doit pas être considéré comme un service d’inférence cloud.
 
-## Utiliser DawraLab
+## Accès et installation
 
-- **Dans le navigateur :** ouvrez le dépôt GitHub sur un ordinateur, une tablette ou un téléphone.
-- **Installer l’application :** utilisez la commande « Installer » ou « Ajouter à l’écran d’accueil » proposée par le navigateur compatible.
-- **Hors ligne :** après le chargement initial, les ressources mises en cache peuvent être utilisées sans connexion. Le comportement dépend du navigateur et de l’état du cache.
+- **Code source :** consultez le [dépôt DawraLab sur GitHub](https://github.com/medissaoui711/DawraLab).
+- **Démo publique :** aucune URL publique de l’application hébergée n’est actuellement configurée dans ce dépôt ; le lien GitHub mène au code source, pas à une démo en ligne.
+- **PWA et mode hors ligne :** le manifeste et le service worker sont présents, mais l’installation et le fonctionnement hors ligne restent à vérifier sur une version déployée et approuvée.
 
 ## Installation locale
 
