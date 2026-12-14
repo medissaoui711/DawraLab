@@ -937,7 +937,7 @@ export const frLearn: LearnBook = {
         'It reads a sensor on AIN, such as the engine\'s temperature, and drives fans, pumps and lights from OUT1 to OUT6. OUT1, OUT2 and OUT3 can also run things at part speed (PWM).',
         'A car runs on 12 V, but the ECU gives its sensors a steady 5 V on its 5V pin. Each output gives only a little current: use a resistor with an LED, and a transistor for a fan or a motor.',
       ],
-      like: 'It is like the car\'s brain: it feels with its sensors and moves with its outputs, many times every second.',
+      like: 'C’est comme le cerveau d’une voiture : il perçoit le monde avec ses capteurs et commande ses sorties des milliers de fois par seconde.',
       fact: 'Un calculateur moteur peut prendre des milliers de décisions par seconde, par exemple déterminer précisément le moment où chaque cylindre doit recevoir son étincelle.',
     },
     plc: {
