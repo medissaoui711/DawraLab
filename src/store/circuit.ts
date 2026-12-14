@@ -283,7 +283,7 @@ export const useCircuit = create<CircuitState>()(
     },
     {
       name: 'dawralab:circuit',
-      storage: createJSONStorage<CircuitState>(() => debouncedLocalStorage()),
+      storage: createJSONStorage<CircuitSnapshot>(() => debouncedLocalStorage()),
       version: 1,
       partialize: (s) => snapshotOf(s),
     },

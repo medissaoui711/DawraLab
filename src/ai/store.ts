@@ -132,7 +132,7 @@ export const useAiChat = create<AiState>()(
     }),
     {
       name: 'dawralab:ai',
-      storage: createJSONStorage<AiState>(() => dawraStateStorage),
+      storage: createJSONStorage<Pick<AiState, 'host' | 'model' | 'chats'>>(() => dawraStateStorage),
       version: 1,
       partialize: (s) => ({ host: s.host, model: s.model, chats: s.chats }),
     },
