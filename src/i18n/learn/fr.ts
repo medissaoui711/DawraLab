@@ -66,7 +66,7 @@ export const frLearn: LearnBook = {
     tolerance: 'Un anneau doré indique une tolérance de ±5 % autour de la valeur nominale.',
     zeros: (count) => (count === 0 ? 'aucun zéro' : count === 1 ? 'ajouter 1 zéro' : `ajouter ${count} zéros`),
     result: (first, second, zeros, value) =>
-      `${first} and ${second}, then ${zeros === 0 ? 'aucun zéro' : zeros === 1 ? 'ajouter 1 zéro' : `ajouter ${zeros} zéros`}: ${value}`,
+      `${first} et ${second}, puis ${zeros === 0 ? 'aucun zéro' : zeros === 1 ? 'ajouter 1 zéro' : `ajouter ${zeros} zéros`} : ${value}`,
     chartTitle: 'Couleur → chiffre',
     tip: 'Placez l’anneau doré à droite, puis lisez les couleurs de gauche à droite.',
   },
