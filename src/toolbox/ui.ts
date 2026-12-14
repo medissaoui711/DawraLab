@@ -43,11 +43,10 @@ export const stage = (color: string): CSSProperties => ({
 export const ink = (color: string) => `color-mix(in oklab, ${color} 62%, var(--foreground))`
 
 /*
- * Search: letters that look the same must match the same, so a child who
- * types ي or ی, ك or ک, أ or ا, with or without vowel marks, a shadda or a
- * half-space, still finds the tool.
+ * Search normalizes Arabic letter forms and diacritics so common spellings
+ * still find the intended tool.
  */
-const SAME: Record<string, string> = { ي: 'ی', ى: 'ی', ك: 'ک', ة: 'ه', 'ـ': '' }
+const SAME: Record<string, string> = { ى: 'ي', ة: 'ه', 'ـ': '' }
 
 export function normalize(text: string) {
   return (
@@ -56,7 +55,7 @@ export function normalize(text: string) {
       // split letters from their marks (أ → ا + hamza, é → e + accent), then drop the marks
       .normalize('NFD')
       .replace(/\p{M}/gu, '')
-      .replace(/[يىكةـ]/g, (ch) => SAME[ch])
+      .replace(/[ىةـ]/g, (ch) => SAME[ch])
       // Persian and Arabic digits count as 0–9
       .replace(/[۰-۹]/g, (d) => String(d.charCodeAt(0) - 0x06f0))
       .replace(/[٠-٩]/g, (d) => String(d.charCodeAt(0) - 0x0660))
