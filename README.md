@@ -159,11 +159,11 @@ The AI board uses a language model that runs on your own computer with [Ollama](
 
 If something is missing, the AI panel shows simple steps to fix it.
 
-## Use it anywhere
+## Access and installation
 
-- **Online** at [github.com/medissaoui711/DawraLab](https://github.com/medissaoui711/DawraLab), on a computer, tablet or phone.
-- **Install it** like an app from the browser's menu ("Install" or "Add to Home Screen").
-- **Works offline** after the first visit, and the board is saved automatically.
+- **Source code:** browse the [DawraLab GitHub repository](https://github.com/medissaoui711/DawraLab).
+- **Public demo:** no public application URL is currently configured in this repository; the GitHub link above is the source repository, not a hosted demo.
+- **PWA and offline support:** the manifest and service worker are included, but installation and offline behavior still require verification on an approved deployed build.
 
 ## Run it on your computer
 
