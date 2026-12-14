@@ -64,14 +64,14 @@ export const frLearn: LearnBook = {
     colors: ['Noir', 'Marron', 'Rouge', 'Orange', 'Jaune', 'Vert', 'Bleu', 'Violet', 'Gris', 'Blanc'],
     gold: 'Or',
     tolerance: 'Un anneau doré indique une tolérance de ±5 % autour de la valeur nominale.',
-    zeros: (count) => (count === 0 ? 'aucun zéro' : count === 1 ? 'ajouter 1 zéro' : `add ${count} zeros`),
+    zeros: (count) => (count === 0 ? 'aucun zéro' : count === 1 ? 'ajouter 1 zéro' : `ajouter ${count} zéros`),
     result: (first, second, zeros, value) =>
-      `${first} and ${second}, then ${zeros === 0 ? 'aucun zéro' : zeros === 1 ? 'ajouter 1 zéro' : `add ${zeros} zeros`}: ${value}`,
+      `${first} and ${second}, then ${zeros === 0 ? 'aucun zéro' : zeros === 1 ? 'ajouter 1 zéro' : `ajouter ${zeros} zéros`}: ${value}`,
     chartTitle: 'Couleur → chiffre',
     tip: 'Placez l’anneau doré à droite, puis lisez les couleurs de gauche à droite.',
   },
   now: (volts, amps, ohms, watts) =>
-    `Right now ${volts} pushes ${amps} through it, so it does ${watts} of work.` +
+    `À cet instant, ${volts} font circuler ${amps} dans le composant, qui fournit ${watts} de puissance.` +
     (ohms === null ? '' : ` That means it has about ${ohms}.`),
   parts: {
     battery: {
