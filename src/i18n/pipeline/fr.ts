@@ -3,8 +3,8 @@ import type { PipelineBook } from './types'
 const code = (text: string) => `“${text}”`
 
 export const frPipeline: PipelineBook = {
-  title: 'Pipeline Lab',
-  workflow: 'Workflow',
+  title: 'Laboratoire de pipelines',
+  workflow: 'Flux de travail',
   list: (items) => (items.length <= 1 ? (items[0] ?? '') : `${items.slice(0, -1).join(', ')} and ${items.at(-1)}`),
   examples: {
     circuitlab: {
@@ -18,30 +18,30 @@ export const frPipeline: PipelineBook = {
   },
   yours: 'Your workflow',
   controls: {
-    run: 'Run',
-    pause: 'Pause',
-    resume: 'Resume',
+    run: 'Exécuter',
+    pause: 'Mettre en pause',
+    resume: 'Reprendre',
     again: 'Run again',
     restart: 'Start over',
     cancel: 'Cancel run',
-    speed: 'Speed',
+    speed: 'Vitesse',
     clock: 'Simulated time',
   },
   run: {
-    ready: 'Ready',
+    ready: 'Prêt',
     'not-triggered': 'Not triggered',
-    running: 'Running',
+    running: 'En cours',
     waiting: 'Waiting for approval',
     success: 'Passed',
     failure: 'Failed',
     cancelled: 'Cancelled',
   },
   job: {
-    ready: 'Ready',
+    ready: 'Prêt',
     pending: 'Waiting for its needs',
     waiting: 'Waiting for approval',
     queued: 'Waiting for a runner',
-    running: 'Running',
+    running: 'En cours',
     success: 'Passed',
     failure: 'Failed',
     cancelled: 'Cancelled',
@@ -131,8 +131,8 @@ export const frPipeline: PipelineBook = {
     yes: 'true',
     no: 'false',
     outputs: 'Outputs',
-    environment: 'Environment',
-    copy: 'Copy',
+    environment: 'Environnement',
+    copy: 'Copier',
     notYet: 'Not started yet.',
     skippedIf: 'Skipped: its if: was false.',
     skippedAfter: 'Skipped: a step before it failed or the run was cancelled.',
@@ -140,9 +140,9 @@ export const frPipeline: PipelineBook = {
     nothing: 'No lines yet.',
   },
   yaml: {
-    edit: 'Edit',
+    edit: 'Modifier',
     apply: 'Simulate this',
-    cancel: 'Cancel',
+    cancel: 'Annuler',
     paste: 'Paste your own',
     placeholder: 'Paste a workflow from .github/workflows/ here…',
     local: 'Nothing is sent anywhere: the workflow is read and simulated in your browser.',
@@ -214,7 +214,7 @@ export const frPipeline: PipelineBook = {
     }
   },
   timeline: {
-    title: 'Timeline',
+    title: 'Chronologie',
     hint: 'Drag along it to replay any moment. Bars side by side ran at the same time.',
   },
   guide: {
