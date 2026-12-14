@@ -99,7 +99,7 @@ export const frTelecom: TelecomBook = {
     },
   },
   zones: { phoneA: 'Votre téléphone', phoneB: 'Le téléphone du correspondant', network: 'Réseau de l’opérateur', line: 'Ligne téléphonique', air: 'Air' },
-  walls: (n) => (n === 1 ? '1 mur' : `${n} walls`),
+  walls: (n) => (n === 1 ? '1 mur' : `${n} murs`),
 
   call: {
     tech: 'Réseau',
