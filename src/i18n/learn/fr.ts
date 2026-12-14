@@ -569,7 +569,7 @@ export const frLearn: LearnBook = {
         'Never connect it straight across a battery: with almost no resistance, a huge current would flow, just like a short circuit.',
       ],
       like: 'C’est comme un compteur d’eau installé sur une conduite : toute l’eau le traverse, ce qui lui permet de mesurer le débit.',
-      fact: 'The amp is named after André-Marie Ampère, a French scientist who studied electricity and magnets about 200 years ago.',
+      fact: 'L’ampère porte le nom d’André-Marie Ampère, un scientifique français qui a étudié l’électricité et le magnétisme il y a environ 200 ans.',
     },
     segment: {
       about: [
