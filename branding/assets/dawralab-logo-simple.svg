@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">DawraLab simplified monochrome mark</title>
+  <g fill="none" stroke="#101B2D" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M37 25V103"/><path d="M37 25H62C85 25 101 42 101 64S85 103 62 103H37"/><path d="M37 64H72"/>
+  </g>
+  <circle cx="37" cy="25" r="8" fill="#101B2D"/><circle cx="37" cy="103" r="8" fill="#101B2D"/><circle cx="72" cy="64" r="8" fill="#101B2D"/>
+</svg>
