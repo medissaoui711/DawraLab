@@ -72,7 +72,7 @@ export const frLearn: LearnBook = {
   },
   now: (volts, amps, ohms, watts) =>
     `À cet instant, ${volts} font circuler ${amps} dans le composant, qui fournit ${watts} de puissance.` +
-    (ohms === null ? '' : ` That means it has about ${ohms}.`),
+    (ohms === null ? '' : ` Cela signifie que sa résistance est d’environ ${ohms}.`),
   parts: {
     battery: {
       about: [
