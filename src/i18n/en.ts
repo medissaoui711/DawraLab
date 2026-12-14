@@ -429,7 +429,7 @@ export type Dictionary = {
 
 /** English: the default language. Short, everyday words a young child can read. */
 export const en: Dictionary = {
-  app: { title: 'Circuit Lab', subtitle: 'Build it. Light it up!' },
+  app: { title: 'DawraLab', subtitle: 'A 3D circuit and robotics laboratory' },
   parts: {
     battery: {
       name: 'Battery',
