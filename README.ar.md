@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://circuitlab.app"><img src="public/logo.svg" width="96" alt="شعار مختبر الدوائر: مصباح أحمر بفتيل برتقالي"></a>
+  <a href="https://github.com/medissaoui711/DawraLab"><img src="public/logo.svg" width="96" alt="شعار مختبر الدوائر: مصباح أحمر بفتيل برتقالي"></a>
 </p>
 
 <h1 align="center">مختبر الدوائر</h1>
@@ -11,8 +11,8 @@
 </p>
 
 <p align="center">
-  <a href="https://circuitlab.app"><img src="https://img.shields.io/badge/%E2%96%B6%EF%B8%8E%20Live%20demo-circuitlab.app-e11d48?style=for-the-badge" alt="افتح النسخة الحيّة على circuitlab.app"></a>
-  <a href="https://github.com/circuitlab-app/circuitlab"><img src="https://img.shields.io/github/stars/circuitlab-app/circuitlab?style=for-the-badge&logo=github&label=Star%20on%20GitHub&color=24292f" alt="امنح مختبر الدوائر نجمة على GitHub"></a>
+  <a href="https://github.com/medissaoui711/DawraLab"><img src="https://img.shields.io/badge/%E2%96%B6%EF%B8%8E%20Live%20demo-github.com/medissaoui711/DawraLab-e11d48?style=for-the-badge" alt="افتح النسخة الحيّة على github.com/medissaoui711/DawraLab"></a>
+  <a href="https://github.com/medissaoui711/DawraLab"><img src="https://img.shields.io/github/stars/medissaoui711/DawraLab?style=for-the-badge&logo=github&label=Star%20on%20GitHub&color=24292f" alt="امنح مختبر الدوائر نجمة على GitHub"></a>
 </p>
 
 <p align="center" dir="rtl">
@@ -20,11 +20,11 @@
 </p>
 
 <p align="center">
-  <a href="README.md">English</a> · <a href="README.fa.md">فارسی</a> · <b>العربية</b>
+  <a href="README.md">English</a> · <a href="README.fr.md">الفرنسية</a> · <b>العربية</b>
 </p>
 
 <p align="center">
-  <a href="https://circuitlab.app"><img src="docs/images/demo.gif" width="900" alt="بناء دائرة في مختبر الدوائر: تُسحب لوحة ذكاء اصطناعي ومقاومة وليد إلى اللوحة وتوصَل بالأسلاك، ثم يُطلب من اللوحة أن تجعل الضوء يخفت ويشتد ببطء، فتفعل"></a>
+  <a href="https://github.com/medissaoui711/DawraLab"><img src="docs/images/demo.gif" width="900" alt="بناء دائرة في مختبر الدوائر: تُسحب لوحة ذكاء اصطناعي ومقاومة وليد إلى اللوحة وتوصَل بالأسلاك، ثم يُطلب من اللوحة أن تجعل الضوء يخفت ويشتد ببطء، فتفعل"></a>
   <br>
   <sub dir="rtl">ابنِ دائرة ثم اطلب من لوحة الذكاء الاصطناعي: «اجعل الضوء يخفت ويشتد ببطء». (حُذف وقت تفكير النموذج المحلي من المقطع.)</sub>
 </p>
@@ -53,10 +53,7 @@
       أردوينو وESP32 وراسبيري باي وmicro:bit وشرائح AVR وحاسوب محرك السيارة وPLC المصنع. كل واحدة تعرض الشيفرة الحقيقية لما اخترته: Arduino C++ أو AVR C أو MicroPython أو Python أو Structured Text الخاصة بـPLC.
     </td>
     <td width="50%" valign="top">
-      <a href="docs/images/persian.jpg"><img src="docs/images/persian.jpg" alt="مختبر الدوائر بالفارسية، والتطبيق كله من اليمين إلى اليسار"></a>
-      <b>العربية وفارسی وEnglish</b><br>
-      كل كلمة باللغات الثلاث. بالعربية والفارسية ينقلب التطبيق كله من اليمين إلى اليسار، مع خط مصمَّم لكل كتابة.
-    </td>
+      <td width="50%" valign="top"><b>العربية والإنجليزية والفرنسية</b><br>يدعم التطبيق ثلاث لغات: العربية والإنجليزية والفرنسية. العربية وحدها تستخدم اتجاه الكتابة من اليمين إلى اليسار، بينما تستخدم الإنجليزية والفرنسية اتجاه اليسار إلى اليمين.</td>
   </tr>
 </table>
 
@@ -145,29 +142,17 @@
 
 </details>
 
-## ثلاث لغات، كل كلمة
+## ثلاث لغات
 
-بُني مختبر الدوائر من الأساس **بالعربية والفارسية والإنجليزية**، فيحصل الطفل في مسقط أو طهران أو لندن على التطبيق نفسه بلغته.
+بُني مختبر الدوائر من الأساس **بالعربية والفرنسية والإنجليزية**، فيحصل الطفل في مسقط أو طهران أو لندن على التطبيق نفسه بلغته.
 
 - **كل شيء باللغات الثلاث:** اللوحة، وجميع القطع الـ111 ودروسها، و213 مشروعًا جاهزًا، و15 مهمة، وصندوق العُدّة واختباره، وكل نصيحة وتحذير.
-- **من اليمين إلى اليسار حقًا:** بالعربية والفارسية ينقلب التطبيق كله كالمرآة، من اللوحات والقوائم إلى المنزلقات وأسهم لوحة المفاتيح، وتبقى المعادلات مثل V = A × Ω مقروءة بشكل صحيح.
-- **خط مصمَّم لكل كتابة،** وأرقام فارسية حيث يتوقعها الأطفال الناطقون بالفارسية.
-- **بحث يفهمك:** الشكلان العربي والفارسي للحرف نفسه (ي / ی، ك / ک) يصلان إلى النتيجة نفسها.
-- **ذكاء اصطناعي يتكلم لغتك:** تفهم لوحة الذكاء الاصطناعي الطلبات باللغات الثلاث، وتجيب بلغة التطبيق.
+- **اتجاه الكتابة الصحيح:** العربية فقط من اليمين إلى اليسار، والإنجليزية والفرنسية من اليسار إلى اليمين.
 
-## تحدّث مع لوحة الذكاء الاصطناعي
 
-تستخدم لوحة الذكاء الاصطناعي نموذجًا لغويًا يعمل على حاسوبك نفسه عبر [Ollama](https://ollama.com). بلا حساب وبلا سحابة: كلمات الطفل تبقى في البيت.
 
-1. ثبّت Ollama من [ollama.com](https://ollama.com) وافتحه.
-2. نزّل نموذجًا مرة واحدة، مثلًا `ollama pull gemma3:4b`.
-3. في مختبر الدوائر، أضف لوحة ذكاء اصطناعي (أو افتح مثالًا من رف **الذكاء الاصطناعي**) واضغط **اسأل** على بطاقتها.
 
-إذا نقص شيء، تعرض لوحة الذكاء الاصطناعي خطوات بسيطة لإصلاحه.
-
-## في كل مكان
-
-- **عبر الإنترنت** على [circuitlab.app](https://circuitlab.app)، على الحاسوب أو الجهاز اللوحي أو الهاتف.
+- **عبر الإنترنت** على [github.com/medissaoui711/DawraLab](https://github.com/medissaoui711/DawraLab)، على الحاسوب أو الجهاز اللوحي أو الهاتف.
 - **ثبّته كتطبيق** من قائمة المتصفح («تثبيت» أو «إضافة إلى الشاشة الرئيسية»).
 - **يعمل دون إنترنت** بعد الزيارة الأولى، وتُحفظ لوحتك تلقائيًا.
 
@@ -178,8 +163,8 @@
 </div>
 
 ```bash
-git clone https://github.com/circuitlab-app/circuitlab.git
-cd circuitlab
+git clone https://github.com/medissaoui711/DawraLab.git
+cd DawraLab
 npm install
 npm run dev      # http://localhost:5173
 ```
@@ -199,14 +184,14 @@ npm run dev      # http://localhost:5173
 
 الأفكار وتقارير الأخطاء وطلبات الدمج (Pull Requests) مرحَّب بها.
 
-- **وجدت خطأً أو لديك فكرة؟** [افتح Issue](https://github.com/circuitlab-app/circuitlab/issues)، ومعها لقطة شاشة إن أمكن.
+- **وجدت خطأً أو لديك فكرة؟** [افتح Issue](https://github.com/medissaoui711/DawraLabissues)، ومعها لقطة شاشة إن أمكن.
 - **تريد إضافة شيء؟** يعرض قسم [Adding things](docs/DEVELOPMENT.md#adding-things) خطوات إضافة قطعة أو لغة جديدة. والمشاريع الجاهزة موجودة في `src/circuit/presets.ts`.
-- **قبل طلب الدمج** شغّل `npm test` و`npm run lint` و`npm run build`، وأضف أي كلمات جديدة إلى القواميس الثلاثة في `src/i18n/` (الإنجليزية والفارسية والعربية).
+- **قبل طلب الدمج** شغّل `npm test` و`npm run lint` و`npm run build`، وأضف أي كلمات جديدة إلى القواميس الثلاثة في `src/i18n/` (الإنجليزية والفرنسية والعربية).
 
 إذا ساعد مختبر الدوائر طفلًا تعرفه، فنجمة ⭐ على GitHub تساعد الآخرين على اكتشافه.
 
 ## من نحن
 
-مختبر الدوائر من منتجات **SBC** · [sbc.om](https://sbc.om) · منشور بموجب [رخصة MIT](LICENSE).
+مختبر الدوائر من منتجات **DawraLab** · [sbc.om](https://sbc.om) · منشور بموجب [رخصة MIT](LICENSE).
 
 </div>
