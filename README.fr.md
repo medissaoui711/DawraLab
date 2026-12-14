@@ -41,7 +41,7 @@ DawraLab réunit un simulateur de circuits électriques en 3D et plusieurs espac
 - **Instruments de mesure :** multimètre, voltmètre, ampèremètre, sonde logique et oscilloscope.
 - **Laboratoires spécialisés :** énergie électrique, hydraulique, télécommunications et simulation de pipelines.
 - **Boîte à outils :** fiches pratiques, quiz et liste d’équipement pour l’atelier.
-- **Mode hors ligne :** prise en charge PWA après la première visite et mise en cache des ressources.
+- **Mise en cache PWA :** le service worker et le manifeste sont inclus ; le fonctionnement hors ligne doit encore être vérifié sur une version déployée.
 
 ## Les espaces et les outils
 
