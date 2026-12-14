@@ -17,9 +17,9 @@ This amendment records the owner's latest decisions and takes precedence over an
 - Existing Ollama integration, if retained, is **optional, user-controlled, disabled by default**, and outside the core use path. Never ask users to install, start, or activate Ollama. No core function may depend on it.
 - Preserve deterministic board-code generation only where it already exists. It is educational output; it does not test, flash, validate on, or execute code on physical hardware.
 - **Vercel is the intended hosting platform**, replacing GitHub Pages as the deployment target.
-- The legacy GitHub Actions workflow publishing to `circuitlab.app` must be retired before release. Its automatic and manual publishing paths must no longer be relied upon. GAP-001 remains a hard release blocker until the legacy path is disabled/removed and independently verified.
+- The legacy GitHub Actions workflow publishing to `github.com/medissaoui711/DawraLab` must be retired before release. Its automatic and manual publishing paths must no longer be relied upon. GAP-001 remains a hard release blocker until the legacy path is disabled/removed and independently verified.
 - Project data remains local. **User-initiated export and import are required MVP retention/portability capabilities.** No cloud backup or sync.
-- Arabic and RTL remain mandatory first-class requirements. Existing English/Persian support is preserved unless a later owner decision changes release language policy.
+- Arabic and RTL remain mandatory first-class requirements. Existing English/French support is preserved unless a later owner decision changes release language policy.
 
 ### Delivery status vocabulary
 
@@ -36,7 +36,7 @@ This amendment records the owner's latest decisions and takes precedence over an
 | Circuit editor, component catalog, wiring, solver/simulation, instruments and supported 3D models | Existing | Preserve; regression-test core workflows. |
 | Examples, lessons, missions, toolbox and quiz/starter utilities | Existing | Preserve; learner journey must work without AI. |
 | Power, Hydraulics, Telecom and Pipeline labs | Existing | Preserve all; exact MVP launch prominence remains an owner decision, not permission to delete. Pipeline remains simulation-only. |
-| Arabic/RTL, English and Persian localization infrastructure | Existing | Arabic/RTL parity is Required for release; do not defer Arabic. |
+| Arabic/RTL, English and French localization infrastructure | Existing | Arabic/RTL parity is Required for release; do not defer Arabic. |
 | Browser-local persistence | Existing | Preserve; local save/reload behavior is Required for release. |
 | Deterministic board-code generation | Existing | Preserve only where already implemented; educational output only. |
 | Ollama board/chat/planning integration | Deferred | Optional experiment only, off by default, no prompt to start, no core dependency. |
@@ -45,7 +45,7 @@ This amendment records the owner's latest decisions and takes precedence over an
 | User project import | Required for release | Validate before load; reject malformed/unsupported input safely; do not silently overwrite current work. |
 | Learner and practitioner journeys over shared project state | Required for release | Distinct needs and depth; no AI dependency. |
 | Vercel hosting target | Required for release | Configure and verify in a separately authorized deployment phase; not configured here. |
-| Retirement of old circuitlab.app publishing workflow | Required for release | Disable/remove auto and manual legacy publishing paths, verify no accidental release. Not performed in this phase. |
+| Retirement of old github.com/medissaoui711/DawraLab publishing workflow | Required for release | Disable/remove auto and manual legacy publishing paths, verify no accidental release. Not performed in this phase. |
 | Accounts, cloud sync, backend project storage, paid services | Deferred | Explicitly excluded from MVP. |
 
 ### Updated functional requirements and acceptance criteria
@@ -58,7 +58,7 @@ This amendment records the owner's latest decisions and takes precedence over an
 | FR-PORT-01 | Export a project to a portable, versioned file. | Required for release | Export round-trip preserves supported project state without accounts or network. |
 | FR-PORT-02 | Import a project file locally with validation and safe confirmation. | Required for release | Valid file imports; malformed/unsupported/oversized file is rejected; current work is not silently lost. |
 | FR-DEPLOY-01 | Use Vercel as the intended hosting platform. | Required for release | Deployment configuration and preview/production behavior are reviewed and verified in a separately authorized phase. |
-| FR-DEPLOY-02 | Retire the old automatic/manual circuitlab.app publishing workflow. | Required for release | No active push-to-main or manual path can publish the old site or create an unintended legacy release. |
+| FR-DEPLOY-02 | Retire the old automatic/manual github.com/medissaoui711/DawraLab publishing workflow. | Required for release | No active push-to-main or manual path can publish the old site or create an unintended legacy release. |
 | FR-LOCAL-01 | Keep project persistence local; no accounts or cloud sync. | Required for release | Save/reload works locally; no server-side project storage or sync dependency. |
 
 ### Updated non-functional and release acceptance criteria
@@ -66,7 +66,7 @@ This amendment records the owner's latest decisions and takes precedence over an
 - **NFR-AI:** The application remains fully useful when Ollama and all AI services are absent. Optional Ollama is off by default and never requested during onboarding.
 - **NFR-PORT:** Export/import uses a versioned format, validates untrusted files, handles unsupported versions safely, and never silently destroys the currently open project.
 - **NFR-PRIV:** Project content stays in browser-local storage and user-controlled exported files; no account or cloud-sync service is introduced.
-- **NFR-HOST:** Vercel is the target hosting platform. Do not treat GitHub Pages or `circuitlab.app` as the future production target.
+- **NFR-HOST:** Vercel is the target hosting platform. Do not treat GitHub Pages or `github.com/medissaoui711/DawraLab` as the future production target.
 - **NFR-REL:** No release until GAP-001 is closed, legacy auto/manual publication is disabled/removed and verified, and Vercel configuration is separately reviewed and approved.
 
 ### Updated requirements traceability rows
@@ -82,18 +82,18 @@ This amendment records the owner's latest decisions and takes precedence over an
 
 ### Updated risk and release gate
 
-- **RSK-001 / GAP-001 — P0:** Legacy workflow may auto-publish on `main` or publish manually to `circuitlab.app`. Mitigation: do not run it; separately disable/remove both triggers and legacy publication/release behavior; verify before any production release.
+- **RSK-001 / GAP-001 — P0:** Legacy workflow may auto-publish on `main` or publish manually to `github.com/medissaoui711/DawraLab`. Mitigation: do not run it; separately disable/remove both triggers and legacy publication/release behavior; verify before any production release.
 - **RSK-006 — P1:** Local-only storage can be lost with browser data. Mitigation: make export/import a release requirement and communicate local-only retention clearly.
 - **RSK-007 — P2:** Optional Ollama may confuse users or create local-network/privacy exposure. Mitigation: disabled by default, never prompted, outside core UX, with explicit user action only.
 - **RSK-017 — P0:** Vercel target is not yet configured or verified. Mitigation: deployment configuration and verification belong to a separately authorized phase; no deployment in Phase 01.
 
-Phase 01 release acceptance must include: local save/reload; export/import round-trip; core flows with no AI; optional Ollama off by default and not prompted; Arabic/RTL critical-flow parity; simulation/code-generation limitations disclosed; Vercel target documented; legacy circuitlab.app workflow disabled/removed and verified before release. No workflow execution or Vercel deployment is permitted in this phase.
+Phase 01 release acceptance must include: local save/reload; export/import round-trip; core flows with no AI; optional Ollama off by default and not prompted; Arabic/RTL critical-flow parity; simulation/code-generation limitations disclosed; Vercel target documented; legacy github.com/medissaoui711/DawraLab workflow disabled/removed and verified before release. No workflow execution or Vercel deployment is permitted in this phase.
 
 ### Owner decisions still open
 
 1. Confirm whether all four engineering labs are included in first-release navigation/prominence. All remain protected from removal.
 2. Choose audience entry model: explicit Learner/Practitioner selection or adaptive default with persistent switching.
-3. Confirm whether English and Persian require simultaneous parity at first release alongside mandatory Arabic/RTL.
+3. Confirm whether English and French require simultaneous parity at first release alongside mandatory Arabic/RTL.
 4. Confirm whether educators are a first-class target persona or a learner-track use case.
 5. Confirm launch region, privacy/legal owner and support channel before production readiness.
 
@@ -103,7 +103,7 @@ Phase 01 release acceptance must include: local save/reload; export/import round
 
 ## 1. Project Overview
 
-DawraLab is a browser-based interactive engineering learning and simulation environment evolving from the existing Circuit Lab codebase. It combines a circuit workspace, component models, simulation and measurement tools, learning resources, and multiple engineering laboratories.
+DawraLab is a browser-based interactive engineering learning and simulation environment evolving from the existing DawraLab codebase. It combines a circuit workspace, component models, simulation and measurement tools, learning resources, and multiple engineering laboratories.
 
 The approved product direction is to preserve and evolve the existing product under the DawraLab identity for two distinct audience tracks:
 - **Learners:** students, beginners, and self-directed learners who need guided entry, progressive concepts, plain-language explanations, examples, and recoverable experimentation.
@@ -121,7 +121,7 @@ The existing repository already has broad engineering/learning functionality, wh
 - OUT-04 Provide efficient practitioner workflows and technical depth.
 - OUT-05 Distinguish simulated behavior from physical execution.
 - OUT-06 Keep advanced AI out of MVP-critical workflows.
-- OUT-07 Prevent accidental publication to legacy Circuit Lab infrastructure.
+- OUT-07 Prevent accidental publication to legacy DawraLab infrastructure.
 
 ### Existing baseline inventory
 Repository tree, README and developer notes identify:
@@ -138,7 +138,7 @@ Repository tree, README and developer notes identify:
 11. Telecom Lab.
 12. Pipeline Lab parser and educational simulator.
 13. Toolbox, tool references, quiz and starter kit.
-14. English, Arabic and Persian dictionaries; Arabic/Persian RTL support.
+14. English, Arabic and French dictionaries; Arabic/French RTL support.
 15. Zustand/browser-local state persistence.
 16. PWA manifest, service worker, install/offline behavior.
 17. Mobile editor controls, shortcuts, media and sound helpers.
@@ -154,7 +154,7 @@ The README advertises 111 parts, 213 example projects, 69 workshop tools and 15 
 - Example projects, lessons, missions, toolbox and existing educational utilities.
 - Deterministic code generation for supported boards, with explicit statement that code is not flashed to physical hardware.
 - Existing Power, Hydraulics, Telecom and Pipeline laboratories, subject to owner confirmation that each belongs in the first public MVP.
-- Arabic, English and Persian language infrastructure retained; Arabic and RTL must have complete critical-flow parity.
+- Arabic, English and French language infrastructure retained; Arabic and RTL must have complete critical-flow parity.
 - Responsive browser experience and current PWA/local persistence behavior where supported.
 - Separate learner and practitioner journeys over shared project state.
 - Explicit disclosure of model assumptions and simulation limitations.
@@ -187,7 +187,7 @@ No application source code, package files, workflows, assets, branding, UI desig
 | BUS-001 | Preserve current functional value while evolving the product as DawraLab. | Must | Approved inventory mapped to FRs; no unapproved removal. |
 | BUS-002 | Support learner and practitioner audience tracks distinctly. | Must | Validated journeys and separate needs/use cases. |
 | BUS-003 | Arabic and RTL are baseline product requirements. | Must | Arabic critical journey suite passes RTL/content checks. |
-| BUS-004 | Retain English and Persian unless language policy is changed by approval. | Must | Locale smoke and translation completeness checks. |
+| BUS-004 | Retain English and French unless language policy is changed by approval. | Must | Locale smoke and translation completeness checks. |
 | BUS-005 | Core MVP workflows work without AI services. | Must | Core tests pass with Ollama unavailable and no AI credentials. |
 | BUS-006 | Ollama is experimental until security, privacy, reliability and value are evaluated. | Must | Experimental disclosure and graceful failure; not release-critical. |
 | BUS-007 | Distinguish educational simulation from physical hardware or external execution. | Must | Simulation limits visible in relevant labs and use cases. |
@@ -230,7 +230,7 @@ No application source code, package files, workflows, assets, branding, UI desig
 | INV-011 | Telecom Lab | `src/telecom/` | Preserve; MVP inclusion pending approval |
 | INV-012 | Pipeline parser/simulator | `src/pipeline/` | Preserve; simulation only |
 | INV-013 | Toolbox, tool references, quiz, starter kit | `src/toolbox/` | Preserve |
-| INV-014 | English/Arabic/Persian and RTL | `src/i18n/`, direction components | Preserve; Arabic/RTL baseline |
+| INV-014 | English/Arabic/French and RTL | `src/i18n/`, direction components | Preserve; Arabic/RTL baseline |
 | INV-015 | Zustand stores/local persistence | `src/store/`, lab stores | Preserve |
 | INV-016 | PWA manifest/service worker | `public/manifest.webmanifest`, `src/pwa/sw.js` | Preserve |
 | INV-017 | Mobile editor controls/shortcuts | `src/editor/MobileDock.tsx`, `src/hooks/` | Preserve |
@@ -264,8 +264,8 @@ No application source code, package files, workflows, assets, branding, UI desig
 | FR-022 | Provide consistent navigation between workspace and supported labs. | Must | Both | Navigation does not unexpectedly lose supported state. |
 | FR-023 | Provide Arabic for all MVP-critical flows. | Must | Both | No critical UI/content is English-only. |
 | FR-024 | Provide full RTL behavior for layout, controls, menus, mixed-direction technical text and keyboard/touch interactions. | Must | Both | RTL regression suite passes agreed viewport matrix. |
-| FR-025 | Retain English and Persian options unless approved otherwise. | Must | Both | Locale switching and coverage do not regress. |
-| FR-026 | Preserve Arabic/Persian search normalization where implemented. | Should | Both | Equivalent-character search tests pass. |
+| FR-025 | Retain English and French options unless approved otherwise. | Must | Both | Locale switching and coverage do not regress. |
+| FR-026 | Preserve Arabic/French search normalization where implemented. | Should | Both | Equivalent-character search tests pass. |
 | FR-027 | Support declared desktop/tablet/mobile viewport classes. | Must | Both | Core flows have no blocking overflow or inaccessible controls. |
 | FR-028 | Preserve supported PWA installation/offline behavior. | Should | Both | Install/offline test matrix passes; limitations disclosed. |
 | FR-029 | Provide a guided learner entry with progressive tasks and plain-language explanations. | Must | Learner | Beginner completes first task without AI. |
@@ -303,7 +303,7 @@ Numeric targets are proposed thresholds for later measurement, not current perfo
 | NFR-011 | Privacy | Ollama disclosure explains requests go to configured local service and local network settings affect exposure. | Integration/privacy review. | Must |
 | NFR-012 | Localization | Arabic content parity for MVP-critical flows; no critical English-only screens. | Arabic content review. | Must |
 | NFR-013 | RTL | RTL includes navigation, dialogs, inputs, formulas, code, numbers, directional icons and focus order. | Automated/manual RTL suite. | Must |
-| NFR-014 | Localization | English/Persian must not regress without approved language policy. | Locale smoke/dictionary checks. | Must |
+| NFR-014 | Localization | English/French must not regress without approved language policy. | Locale smoke/dictionary checks. | Must |
 | NFR-015 | Accessibility | Target WCAG 2.2 AA for core journeys. | Accessibility audit/assistive tech. | Should |
 | NFR-016 | Accessibility | Core tasks support keyboard and touch; mobile controls have usable targets. | Keyboard-only/touch testing. | Must |
 | NFR-017 | Usability | Learner path explains terminology; practitioner path avoids forced beginner onboarding. | Representative user testing. | Must |
@@ -421,7 +421,7 @@ Actor: advanced learner. Flow: read explanation → open technical detail → in
 |---|---|---|---|---|
 | ASM-001 | Browser-first MVP | Temporary | Current React/Vite/PWA app; changes platform scope if false. | Confirm target platforms. |
 | ASM-002 | Local persistence acceptable for MVP | Owner decision | Zustand/localStorage documented; cloud needs would change architecture. | Confirm local-only or define cloud needs. |
-| ASM-003 | Retain English, Arabic, Persian | Temporary | Existing dictionaries and README. | Confirm simultaneous language policy. |
+| ASM-003 | Retain English, Arabic, French | Temporary | Existing dictionaries and README. | Confirm simultaneous language policy. |
 | ASM-004 | Arabic/RTL critical parity | Fixed user constraint | Explicit instruction. | Treat as baseline. |
 | ASM-005 | Two audience tracks share domain/project state | Approved direction | Audience split confirmed. | Validate journey details in UX phase. |
 | ASM-006 | All current feature groups protected | Fixed user constraint | Explicit preservation instruction. | Change control only. |
@@ -470,7 +470,7 @@ Immediate blockers: RSK-001/GAP-001 and RSK-016. Scope decisions: four lab inclu
 | BUS-001 | Scope preservation | INV-001–018 / all listed modules | All | TST-PRES-001 | Inventory approved; no unapproved removal |
 | BUS-002 | Scope audience tracks | Entry/navigation (TBD) | JNY-001,003,004 | TST-AUD-001 | Two validated tracks |
 | BUS-003 | Scope language | `src/i18n/`, direction components | JNY-002 / UC-005 | TST-RTL-001 | Arabic critical flows pass |
-| BUS-004 | Scope language | locale dictionaries | JNY-002 | TST-I18N-001 | English/Persian regression pass |
+| BUS-004 | Scope language | locale dictionaries | JNY-002 | TST-I18N-001 | English/French regression pass |
 | BUS-005/014 | MVP boundary | core editor/labs/AI boundary | JNY-006 / UC-008 | TST-AI-OPT-001 | Core works with Ollama unavailable |
 | BUS-006 | MVP boundary | `src/ai/ollama.ts`, AI UI | JNY-006 / UC-008 | TST-AI-EXP-001 | Experimental label/disclosure/failure |
 | BUS-007/013 | Scope simulation | solver and lab models | JNY-005,007 / UC-006,007 | TST-SIM-001 | Simulation limits visible; no real execution |
@@ -510,7 +510,7 @@ Architecture component IDs (Phase 04), data entities (Phase 05), API/integration
 1. Confirm whether Power, Hydraulics, Telecom and Pipeline Labs are all included in first MVP (preservation is mandatory regardless).
 2. Confirm local-only persistence is acceptable for MVP, or define a requirement for export/cloud sync.
 3. Choose audience entry model: choose Learner/Practitioner at entry, or adaptive default with persistent switching.
-4. Confirm language policy: Arabic/English/Persian simultaneous MVP parity, or a staged policy that still treats Arabic/RTL as mandatory.
+4. Confirm language policy: Arabic/English/French simultaneous MVP parity, or a staged policy that still treats Arabic/RTL as mandatory.
 5. Confirm whether the Ollama experimental panel remains visible in MVP or is hidden while retained in code; it must not be critical either way.
 6. Confirm the distinction between deterministic board code generation (preserved) and excluded advanced AI-generated engineering features.
 7. Confirm whether educators are a first-class target persona or simply a learner-track use case.
