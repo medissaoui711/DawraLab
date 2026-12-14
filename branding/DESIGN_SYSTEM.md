@@ -6,6 +6,8 @@
 **Related:** BRAND_GUIDELINES.md (BRD-02)  
 **Date:** 2026-12-14
 
+> **Scope clarification:** This remains a draft design reference pending owner approval. Phase 02 references in this document describe the original design-document scope on 2026-12-14, not the full current contents of `rebrand-v1`. Current implementation findings are tracked in `docs/REBRAND_V1_REMAINING_AUDIT.md`.
+
 ## 1. Purpose and scope
 
 This document defines the proposed visual foundations and implementation-facing design tokens for DawraLab. It is a design specification only. It does not authorize or perform changes to `src/`, dependencies, `package.json`, `index.html`, PWA configuration/assets, workflows, Vercel settings or deployment.
@@ -201,7 +203,7 @@ Target WCAG 2.2 AA. Preliminary palette contrast is documented in BRAND_GUIDELIN
 - Status comprehension without color.
 - Contrast verification on actual component states (default, hover, focus, disabled, selected, error).
 
-No runtime accessibility tests were run in Phase 02 because no application code was changed.
+No runtime accessibility tests were recorded for the original Phase 02 document scope. The current `rebrand-v1` implementation still requires the accessibility and visual validation listed in the project audit.
 
 ## 12. CSS token reference
 
@@ -284,4 +286,4 @@ The following is a proposed token contract for a future implementation. It is no
 | DS-007 | Rights and legal caution | Font/icon licensing notes and trademark/domain clearance checklist |
 | DS-008 | Scope integrity | No src, package, HTML, PWA, workflow, Vercel or deployment changes |
 
-**Phase 02 completion boundary:** identity documentation and original SVG source assets only. The owner must review and approve the brand direction before Phase 03 UX/UI work begins.
+**Historical Phase 02 boundary (2026-12-14):** identity documentation and original SVG source assets only. This is not an approval of the current application design or a statement that later implementation work has not occurred. Owner approval and current-branch validation remain pending.
