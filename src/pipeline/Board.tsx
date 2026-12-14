@@ -192,7 +192,7 @@ function Narration() {
     <div className="pointer-events-none absolute inset-x-0 top-3 z-10 flex justify-center px-3">
       <p
         aria-live="polite"
-        // the board itself is left-to-right; a Persian or Arabic sentence that starts with an English job name is not
+        // The board stays left-to-right; RTL text can still begin with an English job name.
         dir={dir}
         className="float-panel flex max-w-[min(40rem,100%)] items-start gap-2 rounded-xl px-3 py-2 text-[13px] leading-snug"
       >
