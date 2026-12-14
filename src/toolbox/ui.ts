@@ -27,7 +27,7 @@ export function useWide() {
 
 export function useBook() {
   const { lang, dir } = useI18n()
-  // Persian counts in its own digits; Arabic in this app uses 0–9
+  // All supported locales use Western digits in measurements.
   const num = (n: number) => String(n)
   return { book: BOOKS[lang], dir, lang, num }
 }
