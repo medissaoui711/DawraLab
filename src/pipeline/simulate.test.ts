@@ -110,7 +110,7 @@ describe("this project's own workflow (.github/workflows/deploy.yml)", () => {
 
   it('a push event does not start the manual-only workflow', () => {
     const s = scenario(workflow)
-    const run = simulate(workflow, { ...s, event: { ...s.event, branch: 'feature/login' } }, noActions)
+    const run = simulate(workflow, { ...s, event: { ...s.event, event: 'push', branch: 'feature/login' } }, noActions)
     expect(run.triggered).toBe(false)
     expect(run.notTriggered).toMatchObject({ code: 'noSuchEvent', event: 'push' })
   })
