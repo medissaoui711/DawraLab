@@ -2,7 +2,7 @@
 
 **Status:** In progress; not approved for merge or release  
 **Branch:** `rebrand-v1`  
-**Latest code-change commit before this audit update:** `90a4d3275fb02466507ff4ade7e4a0643879ea3d`  
+**Latest repository change before this audit update:** `723d31cd8b140f24ffcd5eb20d17cd0b68eec243`  
 **Main branch:** unchanged by this work
 
 ## French localization progress
@@ -68,6 +68,40 @@ A source review after the previous string-count comparison found English copy st
 A follow-up English-phrase scan of these four French dictionaries no longer found untranslated instructional paragraphs. Remaining matches are French prose containing common scan keywords, technical identifiers/abbreviations, or source comments. This is a heuristic source scan, not a linguistic certification.
 
 The English/French file pairs were fetched again after these changes. A delimiter-based lexical comparison reported equal quoted/template-literal counts for all eight pairs; because this is not a TypeScript AST/key comparison, it is evidence of preserved lexical shape only, not proof of key-level parity or runtime validity.
+
+
+## Brand references, metadata and asset review (2026-12-15)
+
+### Verified changes in this review
+
+- `vite.config.ts` — renamed the build-plugin identifier from `circuit-lab-service-worker` to `dawralab-service-worker`; this is an internal build identifier and does not alter service-worker behavior.
+- `src/pwa/sw.js` — the old `circuit-lab-` cache prefix remains only in the activation cleanup branch so an upgrade can remove caches created by the previous product. This is an intentional migration marker, not a current product name; do not remove it without considering existing installations.
+- `public/icons/dawralab-maskable.svg` — changed the maskable icon background to an opaque full-square fill. Previously it reused a rounded-corner background identical to the ordinary icon, leaving transparent corner areas unsuitable for a robust maskable asset.
+- `index.html` — aligned the initial title, description, Open Graph title/description and Twitter description with the default Arabic locale. Removed `og:url` because the GitHub repository URL is not a verified canonical URL for a deployed application.
+- `public/manifest.webmanifest` — localized the manifest description to Arabic, consistent with its `lang: ar` and `dir: rtl` declarations.
+- `README.md`, `README.ar.md`, `README.fr.md` — corrected the distinction between the source repository and a hosted application. The documents no longer present the GitHub repository URL as a live demo or assert that PWA installation/offline use has been verified.
+- `branding/BRAND_GUIDELINES.md` and `branding/DESIGN_SYSTEM.md` — updated stale branch metadata and clarified that their Phase 02 statements are historical document-scope notes, not a description of all current `rebrand-v1` changes.
+- `branding/BRAND_GUIDELINES.md` — aligned the typography description with the implementation: Geist Variable is bundled for Latin text; Arabic CSS requests Noto Sans Arabic with Tahoma/sans-serif fallback, but no Noto Sans Arabic font package or binary is declared in `package.json`.
+
+### Current repository evidence
+
+- The recursive branch tree contains `README.md`, `README.ar.md` and `README.fr.md`; `README.fa.md` is absent (a direct fetch returned 404).
+- The `src/i18n` tree contains Arabic, English and French dictionaries only. `src/i18n/index.ts` declares exactly `ar | en | fr` and falls back to Arabic for unsupported values in older saved settings.
+- `package.json` and `package-lock.json` both identify the package as `dawralab` at version `1.4.1`.
+- DawraLab SVG assets exist for the favicon, logo, app icon, maskable icon and social preview. The standard and maskable PWA icon files previously had identical content; the maskable file now has a full-bleed opaque background.
+- `public/CNAME` exists but is empty. No custom production domain can be derived from it.
+- `.github/workflows/deploy.yml` is explicitly labelled as a legacy GitHub Pages workflow and is configured for manual `workflow_dispatch` only. It is not an approved production deployment path and was not run.
+- `index.html` no longer declares the repository URL as `og:url`. The social preview image is still an SVG served from the `rebrand-v1` raw GitHub path; no PNG/JPEG social-card export is present in `public/`.
+
+### Remaining brand, metadata and release gaps
+
+1. **Production URL / canonical identity:** no approved hosted URL or custom domain is recorded; `public/CNAME` is empty and the existing Pages workflow is legacy/manual-only. Do not invent a canonical URL or enable deployment until the owner selects and authorizes the production target.
+2. **Social preview compatibility:** only `public/og-image.svg` is available. Export and verify a 1200×630 PNG or JPEG for broad social-card crawler compatibility, then update Open Graph and Twitter image references. No preview crawler test has been run.
+3. **Arabic font delivery:** Noto Sans Arabic is named in CSS but is not bundled as a dependency or local font asset. Rendering can therefore fall back to Tahoma or a generic system font. Decide whether to add and license a self-hosted Arabic font, then visually verify Arabic and mixed-script layouts.
+4. **Icon verification:** the maskable SVG now has an opaque square background, but no browser install preview or device-level icon test has been run. The existing `apple-touch-icon.png` path is referenced by HTML and the service worker; its rendered appearance has not been independently inspected in this review.
+5. **Brand approval / legal clearance:** brand and design documents remain drafts. No signed owner approval, trademark clearance, domain ownership check or social-handle clearance is evidenced in the repository.
+6. **Full legacy scan:** this pass verified the locale tree and reviewed the principal metadata, README, branding, PWA and build-config files. It is not a byte-for-byte scan of every tracked file and binary asset. The legacy cache key `circuit-lab-` is intentionally retained for upgrade cleanup; verify any other matches before removal.
+
 
 ## Remaining release blockers
 
