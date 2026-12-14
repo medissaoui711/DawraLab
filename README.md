@@ -1,17 +1,16 @@
 <p align="center">
-  <a href="https://github.com/medissaoui711/DawraLab"><img src="public/logo.svg" width="96" alt="DawraLab logo: a red light bulb with an orange filament"></a>
+  <a href="https://github.com/medissaoui711/DawraLab"><img src="public/logo.svg" width="96" alt="DawraLab circuit-node-wave emblem"></a>
 </p>
 
 <h1 align="center">DawraLab</h1>
 
 <p align="center">
-  <b>A 3D circuit simulator for kids that runs in the browser.</b><br>
+  <b>A browser-based 3D laboratory for electrical circuits and robotics.</b><br>
   Drag parts onto the board, join them with wires and watch lamps glow, motors spin and screens light up.<br>
   Then tell the AI board what to do, in plain words.
 </p>
 
 <p align="center">
-  <a href="https://github.com/medissaoui711/DawraLab"><img src="https://img.shields.io/badge/%E2%96%B6%EF%B8%8E%20Live%20demo-github.com/medissaoui711/DawraLab-e11d48?style=for-the-badge" alt="Open the live demo at github.com/medissaoui711/DawraLab"></a>
   <a href="https://github.com/medissaoui711/DawraLab"><img src="https://img.shields.io/github/stars/medissaoui711/DawraLab?style=for-the-badge&logo=github&label=Star%20on%20GitHub&color=24292f" alt="Star DawraLab on GitHub"></a>
 </p>
 
@@ -29,7 +28,7 @@
   <sub>Build a circuit, then ask the AI board: “Make the light fade in and out slowly.” (The local model's thinking time is cut from the clip.)</sub>
 </p>
 
-## Why kids love it
+## Explore the laboratory
 
 <table>
   <tr>
@@ -53,7 +52,7 @@
     <td width="50%" valign="top">
       <a href="docs/images/lesson.jpg"><img src="docs/images/lesson.jpg" alt="DawraLab in French, with the whole app mirrored right to left"></a>
       <b>English, French and Arabic</b><br>
-      The interface offers Arabic, English and French language options. In Arabic only the whole app mirrors right to left, with a font made for each script.
+      The interface offers Arabic, English and French language options. In Arabic only the whole app mirrors right to left, with Arabic-only right-to-left layout.
     </td>
   </tr>
 </table>
