@@ -2,13 +2,13 @@ import { useSyncExternalStore, type CSSProperties } from 'react'
 import { useI18n, type Lang } from '@/i18n'
 import { arToolbox } from '@/i18n/toolbox/ar'
 import { enToolbox } from '@/i18n/toolbox/en'
-import { faToolbox } from '@/i18n/toolbox/fa'
+import { frToolbox } from '@/i18n/toolbox/fr'
 import type { ToolboxBook } from '@/i18n/toolbox/types'
 import { TOOL_IDS, type ToolId } from './catalog'
 
 /* What every screen of the Toolbox shares: its words, its layout switch and its look. */
 
-const BOOKS: Record<Lang, ToolboxBook> = { en: enToolbox, fa: faToolbox, ar: arToolbox }
+const BOOKS: Record<Lang, ToolboxBook> = { ar: arToolbox, en: enToolbox, fr: frToolbox }
 
 const WIDE = '(min-width: 768px)'
 
