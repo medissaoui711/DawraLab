@@ -650,12 +650,12 @@ export const fr: Dictionary = {
     lineSensor: {
       name: 'Capteur de ligne',
       description: 'Observe le sol. La sortie S s’active au-dessus d’une ligne noire afin qu’un robot puisse la suivre.',
-      working: 'Looking',
+      working: 'Détection',
     },
     forceSensor: {
       name: 'Capteur de pression',
       description: 'Une surface plate qui détecte la pression. Plus vous appuyez fort, plus le signal augmente.',
-      working: 'Feeling',
+      working: 'Détection tactile',
     },
     pulseSensor: {
       name: 'Capteur de rythme cardiaque',
@@ -665,7 +665,7 @@ export const fr: Dictionary = {
     knockSensor: {
       name: 'Capteur de choc',
       description: 'Détecte les chocs et les secousses. La sortie S s’active lorsque vous le tapotez.',
-      working: 'Feeling',
+      working: 'Détection tactile',
     },
     slideSwitch: {
       name: 'Va-et-vient',
@@ -720,7 +720,7 @@ export const fr: Dictionary = {
     tft: {
       name: 'Écran couleur',
       description: 'Un petit écran couleur qui affiche vos photos, vidéos et animations.',
-      working: 'Playing',
+      working: 'Lecture en cours',
     },
     matrix: {
       name: 'Panneau à DEL',
@@ -730,7 +730,7 @@ export const fr: Dictionary = {
     ledwall: {
       name: 'Écran géant urbain',
       description: 'Un grand écran composé de panneaux à DEL, comme ceux des façades d’immeubles. Assemblez les panneaux pour obtenir la taille souhaitée et afficher des photos ou des vidéos.',
-      working: 'Playing',
+      working: 'Lecture en cours',
     },
     powerSupply: {
       name: 'Alimentation',
@@ -747,7 +747,7 @@ export const fr: Dictionary = {
     relay: {
       name: 'Relais',
       description: 'Un interrupteur commandé par un électroaimant. Un faible courant dans la bobine ferme le contact de puissance entre COM et NO. Clic !',
-      working: 'Switch closed',
+      working: 'Contact fermé',
     },
     rgbLed: {
       name: 'DEL RVB',
@@ -757,47 +757,47 @@ export const fr: Dictionary = {
     speaker: {
       name: 'Haut-parleur',
       description: 'Émet une note de musique. Plus la puissance augmente, plus le son est fort. Choisissez la note dans sa fiche.',
-      working: 'Playing',
+      working: 'Lecture en cours',
     },
     vibration: {
       name: 'Moteur vibrant',
       description: 'Un minuscule moteur plat qui vibre, comme celui qui fait vibrer un téléphone.',
-      working: 'Shaking',
+      working: 'Vibration',
     },
     electromagnet: {
       name: 'Électroaimant',
       description: 'Une bobine de fil enroulée autour d’un noyau de fer. Lorsqu’un courant la traverse, elle devient un aimant !',
-      working: 'Magnet on',
+      working: 'Aimant activé',
     },
     regulator: {
       name: 'Régulateur de tension',
       description: 'Un circuit intégré qui convertit une tension de 7 à 12 V en une tension stable de 5 V. Ses broches sont IN, GND et OUT.',
-      working: 'Giving 5 V',
+      working: 'Fournit 5 V',
     },
     notGate: {
-      name: 'NOT gate',
+      name: 'Porte NON',
       description: 'Inverse son entrée : lorsque A est désactivée, Y est activée. Lorsque A est activée, Y est désactivée.',
       working: 'Y is on',
     },
     andGate: {
-      name: 'AND gate',
+      name: 'Porte ET',
       description: 'Y s’active uniquement lorsque A et B sont toutes les deux activées.',
       working: 'Y is on',
     },
     orGate: {
-      name: 'OR gate',
+      name: 'Porte OU',
       description: 'Y s’active lorsque A ou B est activée, ou lorsque les deux le sont.',
       working: 'Y is on',
     },
     xorGate: {
-      name: 'XOR gate',
+      name: 'Porte OU exclusif',
       description: 'Y s’active lorsqu’une seule des entrées A ou B est activée, mais pas les deux.',
       working: 'Y is on',
     },
     timer555: {
-      name: '555 blinker',
+      name: 'Clignoteur 555',
       description: 'Un circuit intégré célèbre qui fait clignoter sa sortie OUT automatiquement. Choisissez la fréquence.',
-      working: 'Blinking',
+      working: 'Clignotement',
     },
     oscilloscope: {
       name: 'Oscilloscope',
@@ -805,12 +805,12 @@ export const fr: Dictionary = {
       working: 'Surveillance',
     },
     zener: {
-      name: 'Zener diode',
+      name: 'Diode Zener',
       description: 'Une diode qui maintient une tension stable de 5,1 V. Reliez son côté repéré à la borne + à travers une résistance, et son côté − à la borne −.',
       working: 'Holds 5.1 V',
     },
     pnp: {
-      name: 'PNP transistor',
+      name: 'Transistor PNP',
       description: 'Le complément du transistor NPN. Reliez E au +. Un faible courant sortant de B permet à un courant plus important de circuler de E vers C.',
       working: 'Activé',
     },
@@ -820,7 +820,7 @@ export const fr: Dictionary = {
       working: 'Activé',
     },
     optocoupler: {
-      name: 'Optocoupler',
+      name: 'Optocoupleur',
       description: 'Une DEL et un interrupteur optique réunis dans une puce. Allumez la DEL pour fermer le contact entre C et E. Aucun fil ne relie les deux côtés !',
       working: 'Switch on',
     },
@@ -835,12 +835,12 @@ export const fr: Dictionary = {
       working: 'Allumée',
     },
     solenoid: {
-      name: 'Solenoid',
+      name: 'Solénoïde',
       description: 'Une bobine contenant une tige métallique. Lorsqu’elle est alimentée, la tige est poussée vers l’extérieur. Clac !',
       working: 'Pushing',
     },
     pump: {
-      name: 'Water pump',
+      name: 'Pompe à eau',
       description: 'Fait circuler l’eau dans un tuyau. Une tension plus élevée augmente la vitesse de pompage.',
       working: 'Pumping',
     },
@@ -855,7 +855,7 @@ export const fr: Dictionary = {
       working: 'Affichage',
     },
     trafficLight: {
-      name: 'Traffic light',
+      name: 'Feu de circulation',
       description: 'Des voyants rouge, jaune et vert avec leurs résistances intégrées. Reliez R, Y ou G au + et le − au −.',
       working: 'Allumée',
     },
@@ -865,12 +865,12 @@ export const fr: Dictionary = {
       working: 'Blowing',
     },
     nandGate: {
-      name: 'NAND gate',
+      name: 'Porte NON-ET',
       description: 'Y est activée, sauf lorsque A et B sont toutes les deux activées.',
       working: 'Y is on',
     },
     norGate: {
-      name: 'NOR gate',
+      name: 'Porte NON-OU',
       description: 'Y est activée uniquement lorsque A et B sont toutes les deux désactivées.',
       working: 'Y is on',
     },
@@ -885,22 +885,22 @@ export const fr: Dictionary = {
       working: 'Counting',
     },
     comparator: {
-      name: 'Comparator',
+      name: 'Comparateur',
       description: 'Compare deux tensions. OUT s’active lorsque IN+ est supérieure à IN−.',
       working: 'OUT is on',
     },
     hBridge: {
-      name: 'Motor driver',
+      name: 'Pilote de moteur',
       description: 'Permet à une carte de commander un moteur dans les deux sens. IN1 activée : marche avant. IN2 activée : marche arrière. Le moteur se branche sur M1 et M2.',
       working: 'Driving',
     },
     multimeter: {
-      name: 'Multimeter',
+      name: 'Multimètre',
       description: 'L’outil indispensable de tout maker. Tournez le sélecteur pour mesurer les volts (V), les ampères (A), les ohms (Ω) ou tester la continuité avec un signal sonore.',
       working: 'Mesure en cours',
     },
     logicProbe: {
-      name: 'Logic probe',
+      name: 'Sonde logique',
       description: 'Posez sa pointe sur un fil pour savoir si le signal est à l’état HAUT, BAS ou s’il pulse. Il est alimenté par votre circuit.',
       working: 'Testing',
     },
@@ -945,12 +945,12 @@ export const fr: Dictionary = {
       working: 'On network',
     },
     wifi: {
-      name: 'Wi-Fi module',
+      name: 'Module Wi-Fi',
       description: 'Se connecte au Wi-Fi et transmet chaque seconde vers le cloud la tension mesurée sur IN, consultable depuis un téléphone où que vous soyez.',
       working: 'En ligne',
     },
     bluetooth: {
-      name: 'Bluetooth module',
+      name: 'Module Bluetooth',
       description: 'Communique sans fil avec un téléphone à proximité. Il lui transmet les mesures reçues sur IN.',
       working: 'Paired',
     },
@@ -960,7 +960,7 @@ export const fr: Dictionary = {
       working: 'Joined',
     },
     gps: {
-      name: 'GPS module',
+      name: 'Module GPS',
       description: 'Reçoit les signaux des satellites pour déterminer sa position sur Terre. Une fois synchronisée, la sortie PPS émet une impulsion chaque seconde.',
       working: 'Fix',
     },
@@ -975,7 +975,7 @@ export const fr: Dictionary = {
       working: 'On the line',
     },
     pressureSensor: {
-      name: 'Pressure sensor',
+      name: 'Capteur de pression',
       description: 'Mesure la pression dans une conduite ou un puits, de 0 à 200 bar. Le signal S augmente avec la pression.',
       working: 'Mesure en cours',
     },
@@ -985,7 +985,7 @@ export const fr: Dictionary = {
       working: 'Flashing',
     },
     heater: {
-      name: 'Heating element',
+      name: 'Élément chauffant',
       description: 'La résistance chauffante d’un grille-pain, d’un fer ou d’un four. Le courant la chauffe jusqu’à ce qu’elle devienne rouge.',
       working: 'Heating',
     },
@@ -1141,7 +1141,7 @@ export const fr: Dictionary = {
     fuseGuard: { name: 'Fuse guard', description: 'Flip the switch and the fuse keeps you safe' },
     solarGarden: { name: 'Solar garden light', description: 'The sun fills it up, it glows after sunset' },
     noiseLight: { name: 'Noise light', description: 'The louder it is, the brighter the lamp' },
-    trafficLight: { name: 'Traffic light', description: 'Red, green, yellow, again and again' },
+    trafficLight: { name: 'Feu de circulation', description: 'Red, green, yellow, again and again' },
     policeLights: { name: 'Police lights', description: 'Red and blue flash with a siren' },
     partyLights: { name: 'Party lights', description: 'Colored lights chase and a sign sparkles' },
     holidayLights: { name: 'Holiday lights', description: 'Twinkling lights run by a Python program' },
@@ -1350,8 +1350,8 @@ export const fr: Dictionary = {
       ai: { name: 'Parler à l’IA', short: 'AI', blurb: 'Indiquez à la carte IA ce qu’elle doit faire : elle configure elle-même ses broches.' },
       iot: { name: 'Connecté', short: 'En ligne', blurb: 'SMS, Wi-Fi, Bluetooth, LoRa et GPS : des projets qui communiquent.' },
       car: { name: 'Automobile', short: 'Automobile', blurb: 'Le calculateur moteur (ECU) et les réseaux électroniques d’un véhicule.' },
-      factory: { name: 'Industrie', short: 'Factory', blurb: 'L’automate programmable commande les convoyeurs, pompes, presses et brûleurs.' },
-      oil: { name: 'Pétrole et gaz', short: 'Oil', blurb: 'L’unité terminale distante surveille un puits éloigné et transmet les données à la salle de contrôle.' },
+      factory: { name: 'Industrie', short: 'Industrie', blurb: 'L’automate programmable commande les convoyeurs, pompes, presses et brûleurs.' },
+      oil: { name: 'Pétrole et gaz', short: 'Pétrole', blurb: 'L’unité terminale distante surveille un puits éloigné et transmet les données à la salle de contrôle.' },
       appliances: { name: 'Appareils domestiques', short: 'Appliances', blurb: 'Découvrez le fonctionnement interne d’un lave-linge, d’un réfrigérateur, d’un micro-ondes et d’autres appareils.' },
     },
     levels: { 1: 'Facile', 2: 'Moyen', 3: 'Difficile' },
@@ -1510,14 +1510,14 @@ export const fr: Dictionary = {
     signal: 'Valeur de S',
     noPower: 'Pas d’alimentation',
     samples: {
-      lcd: 'Hello, world!\nI built this!\nDawraLab\nHave a nice day',
-      oled: 'Hello!',
-      tft: 'Hello, world!',
+      lcd: 'Bonjour !\nJ’ai construit ceci !\nDawraLab\nBonne journée',
+      oled: 'Bonjour !',
+      tft: 'Bonjour !',
       matrix: 'Welcome!\nGold 18K • Best price today',
-      citySign: 'Welcome to our city! • Have a nice day',
-      newsTitle: 'City news',
-      news: 'Big kite show in the park on Friday • Sunny and warm all week • The new library opens today',
-      ad: 'Have a nice day!',
+      citySign: 'Bienvenue dans notre ville ! • Bonne journée',
+      newsTitle: 'Actualités de la ville',
+      news: 'Grand spectacle de cerfs-volants au parc vendredi • Soleil et douceur toute la semaine • La nouvelle bibliothèque ouvre aujourd’hui',
+      ad: 'Bonne journée !',
     },
   },
   statusBar: {
