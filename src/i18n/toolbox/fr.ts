@@ -40,7 +40,7 @@ export const frToolbox: ToolboxBook = {
     label: 'Rechercher un outil',
     placeholder: 'Rechercher un outil…',
     clear: 'Effacer',
-    found: (count) => (count === 1 ? '1 outil trouvé' : `${count} tools found`),
+    found: (count) => (count === 1 ? '1 outil trouvé' : `${count} outils trouvés`),
     none: (query) => `No tool called “${query}”.`,
     hint: 'Essayez un mot plus court, comme « fil », « multimètre » ou « couper ».',
   },
