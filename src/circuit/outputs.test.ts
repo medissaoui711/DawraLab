@@ -1,10 +1,15 @@
 import { describe, expect, it } from 'vitest'
-import { ar } from '@/i18n/ar'
-import { en } from '@/i18n/en'
-import { fa } from '@/i18n/fa'
-import { arLearn } from '@/i18n/learn/ar'
-import { enLearn } from '@/i18n/learn/en'
-import { faLearn } from '@/i18n/learn/fa'
+import { LANGUAGES, type Dictionary } from '@/i18n'
+import type { LearnBook } from '@/i18n/learn/types'
+
+const dictionaryModules = import.meta.glob('../i18n/*.ts', { eager: true }) as Record<string, Record<string, unknown>>
+const learnModules = import.meta.glob('../i18n/learn/*.ts', { eager: true }) as Record<string, Record<string, unknown>>
+const localeBooks = LANGUAGES.map(({ code }) => {
+  const dictionary = dictionaryModules[`../i18n/${code}.ts`]?.[code] as Dictionary | undefined
+  const book = learnModules[`../i18n/learn/${code}.ts`]?.[`${code}Learn`] as LearnBook | undefined
+  if (!dictionary || !book) throw new Error(`Missing locale dictionary or learning book: ${code}`)
+  return [dictionary, book] as const
+})
 import { COUNTER_OUTPUTS, PARTS, PART_ORDER, createPartData, gateOutput, isTimeDependent } from './catalog'
 import { OPEN_LOOP, barsLit, bridgeDirection, latchNext, meterReading, mosfetStep } from './devices'
 import { solveCircuit, type NetPart, type NetWire, type SimResult, type SolveOptions } from './solver'
@@ -596,15 +601,11 @@ const NEW_PARTS: PartType[] = [
 ]
 
 describe('every new part', () => {
-  it('is in the parts tray and speaks English, Persian and Arabic, with a lesson in each', () => {
+  it('is in the parts tray and speaks every shipped language, with a lesson in each', () => {
     for (const type of NEW_PARTS) {
       expect(PART_ORDER).toContain(type)
       expect(Object.keys(PARTS[type].terminals).length).toBeGreaterThan(1)
-      for (const [dictionary, book] of [
-        [en, enLearn],
-        [fa, faLearn],
-        [ar, arLearn],
-      ] as const) {
+      for (const [dictionary, book] of localeBooks) {
         const words = dictionary.parts[type]
         expect(words.name && words.description && words.working, type).toBeTruthy()
         const lesson = book.parts[type]
