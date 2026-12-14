@@ -192,6 +192,6 @@ npm run dev      # http://localhost:5173
 
 ## من نحن
 
-DawraLab من منتجات **DawraLab** · [sbc.om](https://sbc.om) · منشور بموجب [رخصة MIT](LICENSE).
+DawraLab مشروع أُعيد تصميمه وتطويره بشكل مستقل · منشور بموجب [رخصة MIT](LICENSE).
 
 </div>
