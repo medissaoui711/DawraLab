@@ -887,7 +887,7 @@ export const fr: Dictionary = {
     comparator: {
       name: 'Comparateur',
       description: 'Compare deux tensions. OUT s’active lorsque IN+ est supérieure à IN−.',
-      working: 'OUT is on',
+      working: 'OUT est activée',
     },
     hBridge: {
       name: 'Pilote de moteur',
@@ -1077,10 +1077,10 @@ export const fr: Dictionary = {
   },
   sidebar: {
     title: 'Parts',
-    hint: 'Drag a part onto the board',
+    hint: 'Faites glisser un composant sur la carte',
     search: 'Find a part',
     noResults: 'No parts match',
-    tapToAdd: 'Tap a part to add it',
+    tapToAdd: 'Touchez un composant pour l’ajouter',
   },
   toolbar: {
     examples: 'Exemples',
@@ -1109,7 +1109,7 @@ export const fr: Dictionary = {
   confirm: {
     clearTitle: 'Clear the board?',
     clearBody: 'Tous les composants et les fils seront retirés. Vous pourrez les récupérer avec Annuler.',
-    loadTitle: 'Open this example?',
+    loadTitle: 'Ouvrir cet exemple ?',
     loadBody: 'Cet exemple remplacera le contenu actuel de votre carte. Vous pourrez retrouver votre montage avec Annuler.',
     cancel: 'Conserver ma carte',
     clear: 'Effacer',
