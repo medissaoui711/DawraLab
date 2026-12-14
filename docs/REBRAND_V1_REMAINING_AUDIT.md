@@ -2,7 +2,7 @@
 
 **Status:** In progress; not approved for merge or release  
 **Branch:** `rebrand-v1`  
-**Verified branch head at audit time:** `618a09c79df7a9eac6ceae9d9c6ec8cfe5ef29f2`  
+**Latest verified branch head:** pending final verification after this continuation  
 **Main branch:** unchanged by this work
 
 ## Changes completed in this continuation
@@ -19,6 +19,17 @@ The following existing files were updated on `rebrand-v1`:
 - `src/toolbox/Toolbox.tsx` — clarified Arabic numeral keyboard handling.
 - `src/pipeline/Board.tsx` — removed the Persian-specific comment while preserving RTL text handling.
 - `src/i18n/power/en.ts` and `src/i18n/power/fr.ts` — corrected the regional mains-frequency wording.
+
+## French localization work completed in this continuation
+
+The following French locale files received substantial translation updates on `rebrand-v1`:
+
+- `src/i18n/fr.ts` — translated core component descriptions, example-gallery categories and controls, and multiple example titles/descriptions.
+- `src/i18n/learn/fr.ts` — translated the electricity fundamentals, Ohm’s law, resistor colour-code guide, and a first group of component-learning entries.
+- `src/i18n/telecom/fr.ts` — translated many primary navigation labels, call-flow controls, modulation controls, map labels, wave/physics labels and guide headings.
+- `src/i18n/toolbox/fr.ts` — translated the toolbox introduction, safety rules, category labels, search and quiz UI, starter-kit copy, and several measurement/prototyping tool descriptions.
+
+**Important:** these are partial translation passes, not complete French localization. Additional English text remains in all four files, particularly long-form component lessons, telecom explanations, and the remaining toolbox tool entries. The locale files must not be considered complete or release-ready until a full key-by-key and human-language review is performed.
 
 ## Remaining release blockers
 
