@@ -427,7 +427,7 @@ export type Dictionary = {
   units: { volt: string; amp: string; milliamp: string; watt: string; ohm: string }
 }
 
-/** English: the default language. Short, everyday words a young child can read. */
+/** French locale dictionary. */
 export const fr: Dictionary = {
   app: { title: 'DawraLab', subtitle: 'Laboratoire de circuits et de robotique en 3D' },
   parts: {
