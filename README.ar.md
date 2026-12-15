@@ -11,8 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://dawralab.pages.dev/">▶ تشغيل DawraLab</a> ·
-  <a href="https://dawralab.pages.dev/">فتح رابط المنصة</a>
+  <a href="https://dawralab.pages.dev/">▶ تشغيل DawraLab</a>
   <a href="https://github.com/medissaoui711/DawraLab"><img src="https://img.shields.io/badge/GitHub-DawraLab-1A2E1A?style=for-the-badge&logo=github" alt="مستودع DawraLab على GitHub"></a>
   <a href="https://github.com/medissaoui711/DawraLab"><img src="https://img.shields.io/github/stars/medissaoui711/DawraLab?style=for-the-badge&logo=github&label=Star%20on%20GitHub&color=24292f" alt="امنح DawraLab نجمة على GitHub"></a>
 </p>
@@ -23,12 +22,6 @@
 
 <p align="center">
   <a href="README.md">English</a> · <a href="README.fr.md">الفرنسية</a> · <b>العربية</b>
-</p>
-
-<p align="center">
-  <a href="https://github.com/medissaoui711/DawraLab"><img src="docs/images/demo.gif" width="900" alt="بناء دائرة في DawraLab: تُسحب لوحة ذكاء اصطناعي ومقاومة وليد إلى اللوحة وتوصَل بالأسلاك، ثم يُطلب من اللوحة أن تجعل الضوء يخفت ويشتد ببطء، فتفعل"></a>
-  <br>
-  <sub dir="rtl">ابنِ دائرة ثم اطلب من لوحة الذكاء الاصطناعي: «اجعل الضوء يخفت ويشتد ببطء». (حُذف وقت تفكير النموذج المحلي من المقطع.)</sub>
 </p>
 
 <div dir="rtl">
