@@ -23,7 +23,6 @@ One-time setup:
 - **DNS** at the domain registrar:
   - `A` records for `github.com/medissaoui711/DawraLab` → `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
   - `AAAA` records → `2606:50c0:8000::153`, `2606:50c0:8001::153`, `2606:50c0:8002::153`, `2606:50c0:8003::153`
-  - `CNAME` for `www` → `milad-raeisi.github.io`
 - **Recommended:** verify the domain under your GitHub profile → Settings → Pages, so no one else can claim it.
 
 `.app` domains only work over HTTPS, so the site opens once GitHub has issued its certificate (usually minutes, at most a day after DNS is set).
