@@ -11,8 +11,8 @@
 </p>
 
 <p align="center">
-  <a href="https://dawralab.pages.dev/"><img src="https://img.shields.io/badge/تشغيل-DawraLab-176B45?style=for-the-badge" alt="تشغيل منصة DawraLab"></a>
-  <a href="https://dawralab.pages.dev/"><img src="https://img.shields.io/badge/فتح_رابط_المنصة-dawralab.pages.dev-2457A7?style=for-the-badge" alt="فتح رابط منصة DawraLab"></a>
+  <a href="https://dawralab.pages.dev/">▶ تشغيل DawraLab</a> ·
+  <a href="https://dawralab.pages.dev/">فتح رابط المنصة</a>
   <a href="https://github.com/medissaoui711/DawraLab"><img src="https://img.shields.io/badge/GitHub-DawraLab-1A2E1A?style=for-the-badge&logo=github" alt="مستودع DawraLab على GitHub"></a>
   <a href="https://github.com/medissaoui711/DawraLab"><img src="https://img.shields.io/github/stars/medissaoui711/DawraLab?style=for-the-badge&logo=github&label=Star%20on%20GitHub&color=24292f" alt="امنح DawraLab نجمة على GitHub"></a>
 </p>
