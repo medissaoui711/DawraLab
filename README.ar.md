@@ -152,7 +152,6 @@
 ## الوصول والتثبيت
 
 - **الشيفرة المصدرية:** تصفّح [مستودع DawraLab على GitHub](https://github.com/medissaoui711/DawraLab).
-- **المنصة المنشورة:** [تشغيل DawraLab](https://dawralab.pages.dev/) أو [فتح رابط المنصة](https://dawralab.pages.dev/).
 - **دعم PWA والعمل دون اتصال:** ملفات manifest وService Worker موجودة، لكن التثبيت والعمل دون إنترنت يحتاجان إلى التحقق على نسخة منشورة ومعتمدة.
 
 ## شغّله على حاسوبك
