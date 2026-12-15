@@ -10,6 +10,10 @@
 </p>
 
 <p align="center">
+  <a href="https://dawralab.pages.dev/">▶ Ouvrir DawraLab</a>
+</p>
+
+<p align="center">
   <a href="https://github.com/medissaoui711/DawraLab"><img src="https://img.shields.io/github/stars/medissaoui711/DawraLab?style=for-the-badge&logo=github&label=Étoiles%20GitHub&color=1A2E1A" alt="DawraLab sur GitHub"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/Licence-MIT-C9A227?style=for-the-badge" alt="Licence MIT"></a>
 </p>
@@ -86,7 +90,7 @@ La disponibilité dépend du modèle installé, de la configuration locale et de
 ## Accès et installation
 
 - **Code source :** consultez le [dépôt DawraLab sur GitHub](https://github.com/medissaoui711/DawraLab).
-- **Démo publique :** aucune URL publique de l’application hébergée n’est actuellement configurée dans ce dépôt ; le lien GitHub mène au code source, pas à une démo en ligne.
+- **Plateforme en ligne :** ouvrez [DawraLab](https://dawralab.pages.dev/) pour accéder à l’application hébergée.
 - **PWA et mode hors ligne :** le manifeste et le service worker sont présents, mais l’installation et le fonctionnement hors ligne restent à vérifier sur une version déployée et approuvée.
 
 ## Installation locale
