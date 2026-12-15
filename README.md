@@ -11,6 +11,11 @@
 </p>
 
 <p align="center">
+  <a href="https://dawralab.pages.dev/">▶ Launch DawraLab</a> ·
+  <a href="https://dawralab.pages.dev/">Open live platform</a>
+</p>
+
+<p align="center">
   <a href="https://github.com/medissaoui711/DawraLab"><img src="https://img.shields.io/github/stars/medissaoui711/DawraLab?style=for-the-badge&logo=github&label=Star%20on%20GitHub&color=24292f" alt="Star DawraLab on GitHub"></a>
 </p>
 
