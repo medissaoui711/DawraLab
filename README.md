@@ -11,8 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://dawralab.pages.dev/">▶ Launch DawraLab</a> ·
-  <a href="https://dawralab.pages.dev/">Open live platform</a>
+  <a href="https://dawralab.pages.dev/">▶ Launch DawraLab</a>
 </p>
 
 <p align="center">
@@ -25,12 +24,6 @@
 
 <p align="center">
   <b>English</b> · <a href="README.fr.md">Français</a> · <a href="README.ar.md">العربية</a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/medissaoui711/DawraLab"><img src="docs/images/demo.gif" width="900" alt="Building a circuit in DawraLab: an AI board, a resistor and an LED are dragged onto the board and wired up, then the AI board is asked to make the light fade in and out, and it does"></a>
-  <br>
-  <sub>Build a circuit, then ask the AI board: “Make the light fade in and out slowly.” (The local model's thinking time is cut from the clip.)</sub>
 </p>
 
 ## Explore the laboratory
