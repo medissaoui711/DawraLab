@@ -161,8 +161,8 @@ If something is missing, the AI panel shows simple steps to fix it.
 
 ## Access and installation
 
+- **Live platform:** try [DawraLab](https://dawralab.pages.dev/) — the hosted public application.
 - **Source code:** browse the [DawraLab GitHub repository](https://github.com/medissaoui711/DawraLab).
-- **Public demo:** no public application URL is currently configured in this repository; the GitHub link above is the source repository, not a hosted demo.
 - **PWA and offline support:** the manifest and service worker are included, but installation and offline behavior still require verification on an approved deployed build.
 
 ## Run it on your computer
