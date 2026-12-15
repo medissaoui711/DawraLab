@@ -26,6 +26,11 @@
   <a href="README.md">English</a> · <a href="README.ar.md">العربية</a> · <strong>Français</strong>
 </p>
 
+<p align="center">
+  <a href="docs/images/demo.gif"><img src="docs/images/demo.gif" width="900" alt="Création et simulation d’un circuit dans DawraLab"></a><br>
+  <sub>Construisez un circuit et observez le comportement de ses composants pendant la simulation.</sub>
+</p>
+
 ## Présentation
 
 DawraLab réunit un simulateur de circuits électriques en 3D et plusieurs espaces d’expérimentation technique. L’application fonctionne dans le navigateur et conserve les projets localement sur l’appareil. Elle associe un parcours d’apprentissage guidé à un espace de travail destiné à l’exploration technique.
